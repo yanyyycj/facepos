@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.facepos.poweronoff">
+<!--    android:sharedUserId="android.uid.system"-->
+
+    <uses-sdk tools:overrideLibrary="com.loper7.date_time_picker" />
+
+    <!--进程杀死-->
+    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+    <uses-permission android:name="android.permission.POWER_OFF_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"
+        tools:ignore="ExactAlarm" />
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+    <uses-permission android:name="android.permission.SHUTDOWN"
+        tools:ignore="ProtectedPermissions" />
+
+    <application
+        android:name="com.facepos.poweronoff.MyApp"
+        android:allowBackup="false"
+        android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
+        android:icon="@drawable/clocktimer_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/clocktimer_icon"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        android:windowSoftInputMode="adjustPan|stateHidden"
+        tools:ignore="LockedOrientationActivity">
+
+        <activity
+            android:name="com.facepos.poweronoff.activity.MainActivity"
+            android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
+            android:screenOrientation="sensor"
+            android:launchMode="singleInstance"
+            android:exported="true"
+            android:windowSoftInputMode="adjustPan|stateHidden">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--fragment的页面容器-->
+        <activity
+            android:name="com.facepos.poweronoff.core.BaseActivity"
+            android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
+            android:screenOrientation="landscape"
+            android:exported="true"
+            android:windowSoftInputMode="adjustPan|stateHidden" />
+
+        <!--监听广播申明-->
+        <receiver android:exported="true" android:enabled="true"
+            android:name=".receiver.TimerPowerReceiver">
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.ACTION_SHUTDOWN"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="com.android.jni.ssrd.REQUEST_TIMER_POWER_OFF"/>
+                <action android:name="com.android.jni.ssrd.TIMER_POWER_OFF"/>
+                <action android:name="com.android.jni.ssrd.REQUEST_TIMER_POWER_ON"/>
+                <!--                自定义 接收外部数据-->
+                <action android:name="com.tzh.timepoweroff.action.ACTION_SET_TIMER"/>
+                <!--                定时检测-->
+                <action android:name="com.facepos.poweronoff.action.ACTION_SET_CHECK"/>
+                <!--             延迟30分钟提醒   -->
+                <action android:name="com.android.jni.ssrd.REQUEST_DELAY_TIP" />
+            </intent-filter>
+        </receiver>
+
+        <!--屏幕自适应设计图-->
+        <meta-data
+            android:name="design_width_in_dp"
+            android:value="2000" />
+        <meta-data
+            android:name="design_height_in_dp"
+            android:value="1200" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clWeeks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="40dp"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivCycle"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="40dp"
+            android:src="@mipmap/recycle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:text="@string/timer_power_cycle_towice"
+            android:textColor="#383838"
+            android:textSize="30sp"
+            app:layout_constraintStart_toEndOf="@+id/ivCycle"
+            app:layout_constraintTop_toTopOf="@+id/ivCycle"
+            app:layout_constraintBottom_toBottomOf="@+id/ivCycle"
+            />
+
+<!--        启用颜色 #F58711 未启用颜色 808080-->
+
+        <TextView
+            android:id="@+id/tvTitle3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="40dp"
+            android:text="@string/work_days"
+            android:textColor="#F58711"
+            android:textSize="28sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/tvStarted"
+            app:layout_constraintStart_toStartOf="@+id/tvTitle"
+            app:layout_constraintTop_toBottomOf="@+id/tvWeek1" />
+
+        <TextView
+            android:id="@+id/tvStarted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="40dp"
+            android:paddingBottom="100dp"
+            android:text="@string/not_start"
+            android:textColor="#808080"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvTitle" />
+
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toTopOf="@+id/ivWeek1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek1"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek1" />
+
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toBottomOf="@+id/ivSelect1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek2"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek2" />
+
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toBottomOf="@+id/ivSelect1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek3"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek3" />
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toBottomOf="@+id/ivSelect1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek4"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek4" />
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toBottomOf="@+id/ivSelect1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek5"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek5" />
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toBottomOf="@+id/ivSelect1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek6"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek6" />
+        <ImageView android:visibility="invisible"
+            android:id="@+id/ivSelect7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@mipmap/select_select"
+            app:layout_constraintBottom_toBottomOf="@+id/ivSelect1"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek7"
+            app:layout_constraintStart_toStartOf="@+id/ivWeek7" />
+
+        <ImageView
+            android:id="@+id/ivWeek1"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="100dp" android:tag="1"
+            android:background="@drawable/week1"
+            app:layout_constraintEnd_toStartOf="@+id/ivWeek2"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+        <TextView
+            android:id="@+id/tvWeek1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/week1"
+            android:textColor="#808080" android:tag="1"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek1"
+            app:layout_constraintStart_toStartOf="@id/ivWeek1"
+            app:layout_constraintTop_toBottomOf="@+id/ivWeek1" />
+
+        <ImageView
+            android:id="@+id/ivWeek2"
+            android:layout_width="88dp"
+            android:layout_height="88dp" android:tag="2"
+            android:layout_marginEnd="100dp"
+            android:background="@drawable/week2"
+            app:layout_constraintEnd_toStartOf="@+id/ivWeek3"
+            app:layout_constraintTop_toTopOf="@id/ivWeek1" />
+
+        <TextView
+            android:id="@+id/tvWeek2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/week2"
+            android:textColor="#808080" android:tag="2"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek2"
+            app:layout_constraintStart_toStartOf="@id/ivWeek2"
+            app:layout_constraintTop_toTopOf="@id/tvWeek1" />
+
+        <ImageView
+            android:id="@+id/ivWeek3"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_marginEnd="100dp" android:tag="3"
+            android:background="@drawable/week3"
+            app:layout_constraintEnd_toStartOf="@+id/ivWeek4"
+            app:layout_constraintTop_toTopOf="@id/ivWeek1" />
+
+        <TextView
+            android:id="@+id/tvWeek3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/week3" android:tag="3"
+            android:textColor="#808080"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek3"
+            app:layout_constraintStart_toStartOf="@id/ivWeek3"
+            app:layout_constraintTop_toTopOf="@id/tvWeek1" />
+
+        <ImageView
+            android:id="@+id/ivWeek4"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:background="@drawable/week4" android:tag="4"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/ivWeek1" />
+
+        <TextView
+            android:id="@+id/tvWeek4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/week4" android:tag="4"
+            android:textColor="#808080"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek4"
+            app:layout_constraintStart_toStartOf="@id/ivWeek4"
+            app:layout_constraintTop_toTopOf="@id/tvWeek1" />
+
+        <ImageView
+            android:id="@+id/ivWeek5"
+            android:layout_width="88dp"
+            android:layout_height="88dp" android:tag="5"
+            android:layout_marginStart="100dp"
+            android:background="@drawable/week5"
+            app:layout_constraintStart_toEndOf="@+id/ivWeek4"
+            app:layout_constraintTop_toTopOf="@id/ivWeek1" />
+
+        <TextView
+            android:id="@+id/tvWeek5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/week5"
+            android:textColor="#808080" android:tag="5"
+            android:textSize="30sp"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek5"
+            app:layout_constraintStart_toStartOf="@id/ivWeek5"
+            app:layout_constraintTop_toTopOf="@id/tvWeek1" />
+
+        <ImageView
+            android:id="@+id/ivWeek6"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_marginStart="100dp" android:tag="6"
+            android:background="@drawable/week6"
+            app:layout_constraintStart_toEndOf="@+id/ivWeek5"
+            app:layout_constraintTop_toTopOf="@id/ivWeek1" />
+
+        <TextView
+            android:id="@+id/tvWeek6"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/week6"
+            android:textColor="#808080"
+            android:textSize="30sp" android:tag="6"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek6"
+            app:layout_constraintStart_toStartOf="@id/ivWeek6"
+            app:layout_constraintTop_toTopOf="@id/tvWeek1" />
+
+
+        <ImageView
+            android:id="@+id/ivWeek7"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:layout_marginStart="100dp" android:tag="0"
+            android:background="@drawable/week7"
+            app:layout_constraintStart_toEndOf="@+id/ivWeek6"
+            app:layout_constraintTop_toTopOf="@id/ivWeek1" />
+
+        <TextView
+            android:id="@+id/tvWeek7"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/week7"
+            android:textColor="#808080"
+            android:textSize="30sp" android:tag="0"
+            app:layout_constraintEnd_toEndOf="@id/ivWeek7"
+            app:layout_constraintStart_toStartOf="@id/ivWeek7"
+            app:layout_constraintTop_toTopOf="@id/tvWeek1" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clBootTime"
+        android:layout_width="0dp"
+        android:layout_height="191dp"
+        android:layout_marginTop="30dp"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="@+id/clWeeks"
+        app:layout_constraintStart_toStartOf="@+id/clWeeks"
+        app:layout_constraintTop_toBottomOf="@+id/clWeeks">
+
+        <ImageView
+            android:id="@+id/ivBootTimer"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="55dp"
+            android:src="@mipmap/timer"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvBootTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:text="@string/open_machine_time"
+            android:textColor="#383838"
+            android:textSize="30sp"
+            app:layout_constraintBottom_toBottomOf="@+id/ivBootTimer"
+            app:layout_constraintStart_toEndOf="@+id/ivBootTimer"
+            app:layout_constraintTop_toTopOf="@+id/ivBootTimer" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="24dp"
+            android:text="@string/boot_sub_title"
+            android:textColor="#F58711"
+            android:textSize="28sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvBootTime"
+            app:layout_constraintStart_toStartOf="@+id/tvBootTitle"
+            app:layout_constraintTop_toBottomOf="@+id/tvBootTitle" />
+
+        <TextView android:id="@+id/tvBootTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="30dp"
+            android:hint="@string/set_boot_summary"
+            android:textColor="#383838" android:gravity="end"
+            android:textSize="30sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/ivMore1"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivMore1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="40dp"
+            android:src="@mipmap/more"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clStTime"
+        android:layout_width="0dp"
+        android:layout_height="191dp"
+        android:layout_marginTop="30dp"
+        android:background="#FFFFFF"
+        app:layout_constraintEnd_toEndOf="@+id/clWeeks"
+        app:layout_constraintStart_toStartOf="@+id/clWeeks"
+        app:layout_constraintTop_toBottomOf="@+id/clBootTime">
+
+        <ImageView
+            android:id="@+id/ivStTimer"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="55dp"
+            android:src="@mipmap/timer"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvStTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:text="@string/close_machine_time"
+            android:textColor="#383838"
+            android:textSize="30sp"
+            app:layout_constraintBottom_toBottomOf="@+id/ivStTimer"
+            app:layout_constraintStart_toEndOf="@+id/ivStTimer"
+            app:layout_constraintTop_toTopOf="@+id/ivStTimer" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="24dp"
+            android:text="@string/st_sub_title"
+            android:textColor="#F58711"
+            android:textSize="28sp"
+            app:layout_constraintEnd_toStartOf="@+id/tvStTime"
+            app:layout_constraintStart_toStartOf="@+id/tvStTitle"
+            app:layout_constraintTop_toBottomOf="@+id/tvStTitle" />
+
+        <TextView android:id="@+id/tvStTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="30dp"
+            android:hint="@string/set_st_time"
+            android:textColor="#383838" android:gravity="end"
+            android:textSize="30sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/ivMore2"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivMore2"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="40dp"
+            android:src="@mipmap/more"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="76dp" android:paddingStart="10dp" android:paddingEnd="10dp"
+        android:layout_marginStart="30dp"
+        android:background="@drawable/bg_setting"
+        android:gravity="center" android:minWidth="180dp"
+        android:text="@string/save_settings"
+        android:textColor="#ffffff"
+        android:textSize="30sp"
+        android:id="@+id/ivSet"
+        android:layout_marginBottom="50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+<!--   <ImageView-->
+<!--        android:id="@+id/ivSet"-->
+<!--        android:layout_width="100dp"-->
+<!--        android:layout_height="100dp"-->
+<!--        android:layout_marginBottom="50dp"-->
+<!--        android:src="@drawable/set_level"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent" />-->
+
+
+    <TextView android:text="@string/tigao_shouming"
+        android:layout_width="wrap_content"
+        android:textColor="#383838"
+        android:singleLine="true"
+        android:layout_marginBottom="30dp"
+        android:textSize="20sp" android:id="@+id/tvBattary"
+        app:layout_constraintStart_toStartOf="@+id/ivBattary"
+        app:layout_constraintEnd_toEndOf="@id/ivBattary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_height="wrap_content" />
+
+    <ImageView
+        android:id="@+id/ivBattary"
+        android:layout_width="86dp"
+        android:layout_height="86dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginBottom="10dp"
+        android:src="@mipmap/battry_better"
+        app:layout_constraintBottom_toTopOf="@+id/tvBattary"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+
+    <TextView android:text="@string/ditan_huanbao"
+        android:layout_width="wrap_content"
+        android:textColor="#383838"
+        android:textSize="20sp" android:singleLine="true"
+        android:id="@+id/tvHuanbao"
+        app:layout_constraintStart_toStartOf="@+id/ivHuanbao"
+        app:layout_constraintEnd_toEndOf="@+id/ivHuanbao"
+        app:layout_constraintBottom_toBottomOf="@+id/tvBattary"
+        android:layout_height="wrap_content" />
+
+    <ImageView
+        android:id="@+id/ivHuanbao"
+        android:layout_width="86dp"
+        android:layout_height="86dp"
+        android:layout_marginStart="100dp"
+        android:src="@mipmap/huanbao"
+        app:layout_constraintBottom_toBottomOf="@+id/ivBattary"
+        app:layout_constraintStart_toEndOf="@+id/ivBattary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

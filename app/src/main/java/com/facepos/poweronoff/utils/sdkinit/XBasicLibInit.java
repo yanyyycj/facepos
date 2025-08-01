@@ -1,0 +1,95 @@
+package com.facepos.poweronoff.utils.sdkinit;
+
+import android.app.Application;
+import com.facepos.poweronoff.MyApp;
+import com.facepos.poweronoff.R;
+import com.facepos.poweronoff.core.BaseActivity;
+import com.xuexiang.xaop.XAOP;
+import com.xuexiang.xpage.PageConfig;
+import com.xuexiang.xrouter.launcher.XRouter;
+import com.xuexiang.xui.XUI;
+import com.xuexiang.xui.utils.XToastUtils;
+import com.xuexiang.xutil.XUtil;
+import com.xuexiang.xutil.common.StringUtils;
+
+/**
+ * X系列基础库初始化
+ *
+ * @author xzl
+ * @since 2023-08-09
+ */
+public final class XBasicLibInit {
+
+    private XBasicLibInit() {
+        throw new UnsupportedOperationException("u can't instantiate me...");
+    }
+
+    /**
+     * 初始化基础库SDK
+     */
+    public static void init(Application application) {
+        //工具类
+        initXUtil(application);
+
+        //页面框架
+        initXPage(application);
+
+        //切片框架
+        initXAOP(application);
+
+        //UI框架
+        initXUI(application);
+
+        //路由框架
+        initRouter(application);
+    }
+
+    /**
+     * 初始化XUtil工具类
+     */
+    private static void initXUtil(Application application) {
+        XUtil.init(application);
+        XUtil.debug(MyApp.isDebug());
+    }
+
+    /**
+     * 初始化XPage页面框架
+     */
+    private static void initXPage(Application application) {
+        PageConfig.getInstance()
+                .debug(MyApp.isDebug())
+                .setContainActivityClazz(BaseActivity.class)
+                .init(application);
+    }
+
+    /**
+     * 初始化XAOP
+     */
+    private static void initXAOP(Application application) {
+        XAOP.init(application);
+        XAOP.debug(MyApp.isDebug());
+        //设置动态申请权限切片 申请权限被拒绝的事件响应监听
+        XAOP.setOnPermissionDeniedListener(permissionsDenied -> XToastUtils.error(R.string.app_pms_title + StringUtils.listToString(permissionsDenied, ",")));
+    }
+
+    /**
+     * 初始化XUI框架
+     */
+    private static void initXUI(Application application) {
+        XUI.init(application);
+        XUI.debug(MyApp.isDebug());
+    }
+
+    /**
+     * 初始化路由框架
+     */
+    private static void initRouter(Application application) {
+        // 这两行必须写在init之前，否则这些配置在init过程中将无效
+        if (MyApp.isDebug()) {
+            XRouter.openLog();     // 打印日志
+            XRouter.openDebug();   // 开启调试模式(如果在InstantRun模式下运行，必须开启调试模式！线上版本需要关闭,否则有安全风险)
+        }
+        XRouter.init(application);
+    }
+
+}

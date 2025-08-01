@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="@string/power_off_timer_alarm"
+        android:layout="@layout/titlelayout">
+        <com.tzh.timepoweroff.OffCheckPrefrence
+            android:key="@string/POWER_OFF_KEY"/>
+        <Preference
+            android:title="@string/close_machine_time"
+            android:key="@string/POWER_OFF_TIME_KEY"
+            android:summary="@string/timer_alarm_close"
+            android:layout="@layout/textlayout"/>
+        <MultiSelectListPreference
+            android:persistent="false"
+            android:entries="@array/power_timer_cycle_mode"
+            android:title="@string/timer_power_cycle_towice"
+            android:key="@string/POWER_OFF_CYCLE_KEY"
+            android:summary="@string/timer_power_cycle_towice_summary"
+            android:entryValues="@array/power_timer_cycle_mode_value"
+            android:layout="@layout/textlayout"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/power_on_timer_alarm"
+        android:layout="@layout/titlelayout">
+        <com.tzh.timepoweroff.OnCheckPrefrence
+            android:key="@string/POWER_ON_KEY"/>
+        <Preference
+            android:title="@string/open_machine_time"
+            android:key="@string/POWER_ON_TIME_KEY"
+            android:summary="@string/timer_alarm_close"
+            android:layout="@layout/textlayout"/>
+        <MultiSelectListPreference
+            android:persistent="false"
+            android:entries="@array/power_timer_cycle_mode"
+            android:title="@string/timer_power_cycle_towice"
+            android:key="@string/POWER_ON_CYCLE_KEY"
+            android:summary="@string/timer_power_cycle_towice_summary"
+            android:entryValues="@array/power_timer_cycle_mode_value"
+            android:layout="@layout/textlayout"/>
+    </PreferenceCategory>
+
+</PreferenceScreen>

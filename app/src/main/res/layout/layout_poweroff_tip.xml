@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="16dp"
+        android:gravity="center"
+        android:text="@string/please_set_poweroff_ondevice"
+        android:textColor="#383838"
+        android:textSize="28sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView android:id="@+id/tvTip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:textColor="#F58711"
+        android:layout_marginBottom="30dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:text="@string/poweroff_tip_btm"
+        app:layout_constraintStart_toStartOf="@id/llBtm"
+        app:layout_constraintEnd_toEndOf="@+id/llBtm"
+        />
+
+    <LinearLayout android:id="@+id/llBtm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvTip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle">
+
+        <TextView
+            android:id="@+id/tvLater"
+            android:layout_width="180dp"
+            android:layout_height="76dp"
+            android:background="@drawable/bg_later"
+            android:gravity="center"
+            android:text="@string/later"
+            android:textColor="#383838"
+            android:textSize="26sp" />
+
+        <TextView
+            android:id="@+id/tvSetting"
+            android:layout_width="180dp"
+            android:layout_height="76dp"
+            android:layout_marginStart="30dp"
+            android:background="@drawable/bg_setting"
+            android:gravity="center"
+            android:text="@string/go_setting"
+            android:textColor="#ffffff"
+            android:textSize="26sp" />
+
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
