@@ -15,7 +15,7 @@
  *
  */
 
-package com.facepos.poweronoff.utils;
+package com.facepos.poweronoff_test.utils;
 
 public class AlarmConstant {
 
