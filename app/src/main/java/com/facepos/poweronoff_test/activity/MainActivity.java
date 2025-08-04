@@ -1,17 +1,22 @@
 package com.facepos.poweronoff_test.activity;
 
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
+
+import android.app.AlertDialog;
 import android.content.Context;
+import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
-
 import androidx.annotation.Nullable;
 
 import com.facepos.poweronoff_test.R;
 import com.facepos.poweronoff_test.core.BaseActivity;
 import com.facepos.poweronoff_test.fragment.AlarmFragment;
+
 
 /**
  * 程序入口，空壳容器
@@ -30,10 +35,7 @@ public class MainActivity extends BaseActivity {
         actRoot = findViewById(R.id.clRoot);
         openPage(AlarmFragment.class);
 
-
     }
-
-
 
 
     public static void toastShow(Context context, String message) {
@@ -47,6 +49,8 @@ public class MainActivity extends BaseActivity {
         textView.setBackgroundResource(R.drawable.bg_later);
         textView.setPadding(15 , 10 , 15 , 10);
         toast.show();
+
+
     }
 
     public static void toastShowDown(Context context, String message) {
@@ -83,5 +87,6 @@ public class MainActivity extends BaseActivity {
                     View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN);
         }
     }
+
 
 }

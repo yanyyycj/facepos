@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content">
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <TextView
         android:id="@+id/tvTitle"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="100dp"
-        android:layout_marginTop="250dp"
-        android:layout_marginEnd="100dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="20dp"
         android:gravity="center"
         android:textColor="#383838"
         android:textSize="150sp"
@@ -19,20 +19,19 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <TextView
-        android:id="@+id/tvTip"
+    <TextView android:id="@+id/tvTip"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@id/llBtm"
         app:layout_constraintEnd_toEndOf="@+id/llBtm"
-        app:layout_constraintStart_toStartOf="@id/llBtm" />
+        />
 
-    <LinearLayout
-        android:id="@+id/llBtm"
+    <LinearLayout android:id="@+id/llBtm"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="400dp"
-        android:layout_marginBottom="80dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="16dp"
         app:layout_constraintBottom_toTopOf="@+id/tvTip"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -41,40 +40,39 @@
         <TextView
             android:id="@+id/tvSetting"
             android:layout_width="wrap_content"
-            android:layout_height="380dp"
-            android:layout_marginStart="150dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:layout_height="200dp"
+            android:layout_marginStart="30dp"
             android:background="@drawable/bg_later"
             android:gravity="center"
-            android:paddingStart="50dp"
-            android:paddingEnd="50dp"
             android:text="@string/reset_settings"
             android:textColor="#383838"
             android:textSize="150sp" />
 
         <!--立即关机-->
-        <TextView
+        <TextView android:visibility="gone"
             android:id="@+id/tvNow"
             android:layout_width="wrap_content"
-            android:layout_height="380dp"
-            android:layout_marginStart="150dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:layout_height="76dp"
+            android:layout_marginStart="30dp"
             android:background="@drawable/bg_warn"
             android:gravity="center"
-            android:paddingStart="50dp"
-            android:paddingEnd="50dp"
             android:text="@string/shutdown_now"
             android:textColor="@color/white"
-            android:textSize="150sp"
-            android:visibility="gone" />
+            android:textSize="150sp" />
         <!--延迟30分钟-->
         <TextView
             android:id="@+id/tvDelay"
             android:layout_width="wrap_content"
-            android:layout_height="380dp"
-            android:layout_marginStart="150dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:layout_height="200dp"
+            android:layout_marginStart="30dp"
             android:background="@drawable/bg_setting"
             android:gravity="center"
-            android:paddingStart="50dp"
-            android:paddingEnd="50dp"
             android:text="@string/delay_30_min"
             android:textColor="@color/white"
             android:textSize="150sp" />
