@@ -15,11 +15,11 @@
  *
  */
 
-package com.facepos.poweronoff.utils;
+package com.facepos.poweronoff_test.utils;
 
 import android.util.Log;
 
-import com.facepos.poweronoff.BuildConfig;
+import com.facepos.poweronoff_test.BuildConfig;
 
 
 /**

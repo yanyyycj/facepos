@@ -15,7 +15,7 @@
  *
  */
 
-package com.facepos.poweronoff.utils;
+package com.facepos.poweronoff_test.utils;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
@@ -23,8 +23,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.SystemClock;
 
-import com.facepos.poweronoff.BuildConfig;
-import com.facepos.poweronoff.receiver.TimerPowerReceiver;
+import com.facepos.poweronoff_test.BuildConfig;
+import com.facepos.poweronoff_test.receiver.TimerPowerReceiver;
 
 public class ScheduleUtiils {
 

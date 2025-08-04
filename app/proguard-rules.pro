@@ -273,7 +273,7 @@
 # materialedittext
 -keep class com.xuexiang.xui.widget.edittext.materialedittext.** { *; }
 
--keep class com.facepos.poweronoff.*,com.facepos.poweronoff.**,** {*;}
+-keep class com.facepos.poweronoff_test.*,com.facepos.poweronoff_test.**,** {*;}
 
 -ignorewarnings
 -dontpreverify

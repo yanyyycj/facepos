@@ -1,13 +1,12 @@
-package com.facepos.poweronoff.utils.sdkinit;
+package com.facepos.poweronoff_test.utils.sdkinit;
 
 import android.app.Application;
 import android.content.Context;
 import androidx.annotation.NonNull;
 import com.meituan.android.walle.WalleChannelReader;
-import com.facepos.poweronoff.MyApp;
+import com.facepos.poweronoff_test.MyApp;
 import com.umeng.analytics.MobclickAgent;
 import com.umeng.commonsdk.UMConfigure;
-import com.facepos.poweronoff.BuildConfig;
 
 /**
  * UMeng 统计 SDK初始化

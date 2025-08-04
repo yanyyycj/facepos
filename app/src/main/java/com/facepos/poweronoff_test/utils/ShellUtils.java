@@ -15,7 +15,7 @@
  *
  */
 
-package com.facepos.poweronoff.utils;
+package com.facepos.poweronoff_test.utils;
 
 /**
  * Created by YL on 2016/7/2.

@@ -1,4 +1,4 @@
-package com.facepos.poweronoff.core;
+package com.facepos.poweronoff_test.core;
 
 import android.content.Context;
 import android.os.Bundle;

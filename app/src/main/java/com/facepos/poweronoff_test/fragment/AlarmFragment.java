@@ -1,4 +1,4 @@
-package com.facepos.poweronoff.fragment;
+package com.facepos.poweronoff_test.fragment;
 
 import android.annotation.SuppressLint;
 import android.app.AlertDialog;
@@ -20,17 +20,15 @@ import android.widget.TimePicker;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.facepos.poweronoff.BuildConfig;
-import com.facepos.poweronoff.R;
-import com.facepos.poweronoff.activity.MainActivity;
-import com.facepos.poweronoff.core.BaseFragment;
-import com.facepos.poweronoff.databinding.FragmentAlarm2Binding;
-import com.facepos.poweronoff.utils.AlarmConstant;
-import com.facepos.poweronoff.utils.BroadcastUtils;
-import com.facepos.poweronoff.utils.DataAndLogUtil;
-import com.facepos.poweronoff.utils.LogUtils;
-import com.facepos.poweronoff.utils.TimePickerUtils;
-import com.facepos.poweronoff.widget.MyTimePicker;
+import com.facepos.poweronoff_test.BuildConfig;
+import com.facepos.poweronoff_test.R;
+import com.facepos.poweronoff_test.activity.MainActivity;
+import com.facepos.poweronoff_test.core.BaseFragment;
+import com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding;
+import com.facepos.poweronoff_test.utils.AlarmConstant;
+import com.facepos.poweronoff_test.utils.BroadcastUtils;
+import com.facepos.poweronoff_test.utils.DataAndLogUtil;
+import com.facepos.poweronoff_test.utils.TimePickerUtils;
 import com.xuexiang.xpage.annotation.Page;
 import com.xuexiang.xpage.enums.CoreAnim;
 import com.xuexiang.xui.widget.actionbar.TitleBar;

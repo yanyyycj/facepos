@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">定时开关机</string>
+    <string name="app_name">定时开关机设置2</string>
     <string name="app_pms_title">权限申请被拒绝:</string>
     <string name="app_exit_title">再按一次退出程序</string>
     <!--定时开关机TimePowerOff-->

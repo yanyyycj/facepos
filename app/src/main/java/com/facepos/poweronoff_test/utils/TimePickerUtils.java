@@ -15,7 +15,7 @@
  *
  */
 
-package com.facepos.poweronoff.utils;
+package com.facepos.poweronoff_test.utils;
 
 import android.os.Build;
 import android.view.View;
@@ -25,7 +25,6 @@ import android.widget.LinearLayout;
 import android.widget.NumberPicker;
 import android.widget.TextView;
 
-import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.List;
 

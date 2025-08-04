@@ -1,20 +1,17 @@
-package com.facepos.poweronoff.widget;
+package com.facepos.poweronoff_test.widget;
 
 import android.app.AlertDialog;
 import android.content.Context;
-import android.content.DialogInterface;
 import android.os.Build;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.WindowManager;
-import android.widget.LinearLayout;
 import android.widget.NumberPicker;
 
 import androidx.constraintlayout.widget.ConstraintLayout;
 
-import com.facepos.poweronoff.R;
-import com.facepos.poweronoff.databinding.LayoutTimePickerBinding;
+import com.facepos.poweronoff_test.R;
+import com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding;
 import com.xuexiang.xui.utils.KeyboardUtils;
 
 public class MyTimePicker {

@@ -1,10 +1,10 @@
-package com.facepos.poweronoff;
+package com.facepos.poweronoff_test;
 
 import android.app.Application;
 import android.content.Context;
 import androidx.multidex.MultiDex;
-import com.facepos.poweronoff.utils.sdkinit.UMengInit;
-import com.facepos.poweronoff.utils.sdkinit.XBasicLibInit;
+import com.facepos.poweronoff_test.utils.sdkinit.UMengInit;
+import com.facepos.poweronoff_test.utils.sdkinit.XBasicLibInit;
 
 /**
  * @author xzl

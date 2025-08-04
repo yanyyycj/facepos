@@ -1,14 +1,11 @@
-package com.facepos.poweronoff.fragment;
+package com.facepos.poweronoff_test.fragment;
 
 import android.view.KeyEvent;
-import android.view.View;
 
-import com.facepos.poweronoff.R;
-import com.facepos.poweronoff.core.BaseContainerFragment;
-import com.xuexiang.xpage.PageConfig;
+import com.facepos.poweronoff_test.R;
+import com.facepos.poweronoff_test.core.BaseContainerFragment;
 import com.xuexiang.xpage.annotation.Page;
 import com.xuexiang.xpage.enums.CoreAnim;
-import com.xuexiang.xpage.utils.TitleUtils;
 import com.xuexiang.xui.utils.XToastUtils;
 import com.xuexiang.xui.widget.actionbar.TitleBar;
 import com.xuexiang.xutil.XUtil;

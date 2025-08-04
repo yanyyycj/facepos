@@ -1,11 +1,11 @@
-package com.facepos.poweronoff.fragment;
+package com.facepos.poweronoff_test.fragment;
 
 import android.view.LayoutInflater;
 import android.view.ViewGroup;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import com.facepos.poweronoff.core.BaseFragment;
-import com.facepos.poweronoff.databinding.FragmentEmptyBinding;
+import com.facepos.poweronoff_test.core.BaseFragment;
+import com.facepos.poweronoff_test.databinding.FragmentEmptyBinding;
 import com.xuexiang.xpage.annotation.Page;
 
 /**

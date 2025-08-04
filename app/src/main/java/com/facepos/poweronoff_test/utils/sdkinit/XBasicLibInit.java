@@ -1,9 +1,9 @@
-package com.facepos.poweronoff.utils.sdkinit;
+package com.facepos.poweronoff_test.utils.sdkinit;
 
 import android.app.Application;
-import com.facepos.poweronoff.MyApp;
-import com.facepos.poweronoff.R;
-import com.facepos.poweronoff.core.BaseActivity;
+import com.facepos.poweronoff_test.MyApp;
+import com.facepos.poweronoff_test.R;
+import com.facepos.poweronoff_test.core.BaseActivity;
 import com.xuexiang.xaop.XAOP;
 import com.xuexiang.xpage.PageConfig;
 import com.xuexiang.xrouter.launcher.XRouter;

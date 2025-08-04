@@ -1,4 +1,4 @@
-package com.facepos.poweronoff.utils.service;
+package com.facepos.poweronoff_test.utils.service;
 
 import android.content.Context;
 import com.xuexiang.xrouter.annotation.Router;

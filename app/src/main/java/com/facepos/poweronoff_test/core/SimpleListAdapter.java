@@ -1,9 +1,9 @@
-package com.facepos.poweronoff.core;
+package com.facepos.poweronoff_test.core;
 
 import android.content.Context;
 import android.view.View;
 import android.widget.TextView;
-import com.facepos.poweronoff.R;
+import com.facepos.poweronoff_test.R;
 import com.xuexiang.xui.adapter.listview.BaseListAdapter;
 import com.xuexiang.xutil.common.StringUtils;
 import java.util.List;

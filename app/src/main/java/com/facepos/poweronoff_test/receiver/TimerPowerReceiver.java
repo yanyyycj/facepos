@@ -15,14 +15,14 @@
  *
  */
 
-package com.facepos.poweronoff.receiver;
+package com.facepos.poweronoff_test.receiver;
 
-import static com.facepos.poweronoff.utils.AlarmConstant.KEY_POWER_OFF;
-import static com.facepos.poweronoff.utils.AlarmConstant.KEY_POWER_OFF_CYCLE;
-import static com.facepos.poweronoff.utils.AlarmConstant.KEY_POWER_OFF_TIME;
-import static com.facepos.poweronoff.utils.AlarmConstant.KEY_POWER_ON;
-import static com.facepos.poweronoff.utils.AlarmConstant.KEY_POWER_ON_CYCLE;
-import static com.facepos.poweronoff.utils.AlarmConstant.KEY_POWER_ON_TIME;
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF;
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_CYCLE;
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON;
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON_CYCLE;
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON_TIME;
 
 import android.annotation.SuppressLint;
 import android.app.AlarmManager;
@@ -41,14 +41,13 @@ import android.widget.TextView;
 
 import androidx.annotation.RequiresApi;
 
-import com.android.jni.ssrd.AlarmControl;
-import com.facepos.poweronoff.R;
-import com.facepos.poweronoff.activity.MainActivity;
-import com.facepos.poweronoff.utils.AlarmConstant;
-import com.facepos.poweronoff.utils.BroadcastUtils;
-import com.facepos.poweronoff.utils.DataAndLogUtil;
-import com.facepos.poweronoff.utils.LogUtils;
-import com.facepos.poweronoff.utils.ScheduleUtiils;
+import com.facepos.poweronoff_test.R;
+import com.facepos.poweronoff_test.activity.MainActivity;
+import com.facepos.poweronoff_test.utils.AlarmConstant;
+import com.facepos.poweronoff_test.utils.BroadcastUtils;
+import com.facepos.poweronoff_test.utils.DataAndLogUtil;
+import com.facepos.poweronoff_test.utils.LogUtils;
+import com.facepos.poweronoff_test.utils.ScheduleUtiils;
 
 import java.util.Calendar;
 import java.util.Objects;

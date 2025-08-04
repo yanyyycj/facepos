@@ -15,7 +15,7 @@
  *
  */
 
-package com.facepos.poweronoff.fragment;
+package com.facepos.poweronoff_test.fragment;
 
 import android.app.Fragment;
 import android.os.Bundle;
@@ -30,7 +30,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.facepos.poweronoff.R;
+import com.facepos.poweronoff_test.R;
 
 public class FragmentAlarm extends Fragment implements View.OnClickListener{
     private static final String TAG = "xzong FragmentWake";

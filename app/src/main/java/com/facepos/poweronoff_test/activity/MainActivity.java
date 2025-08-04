@@ -1,4 +1,4 @@
-package com.facepos.poweronoff.activity;
+package com.facepos.poweronoff_test.activity;
 
 import android.content.Context;
 import android.graphics.Color;
@@ -9,11 +9,9 @@ import android.widget.Toast;
 
 import androidx.annotation.Nullable;
 
-import com.facepos.poweronoff.R;
-import com.facepos.poweronoff.core.BaseActivity;
-import com.facepos.poweronoff.fragment.AlarmFragment;
-
-import org.w3c.dom.Text;
+import com.facepos.poweronoff_test.R;
+import com.facepos.poweronoff_test.core.BaseActivity;
+import com.facepos.poweronoff_test.fragment.AlarmFragment;
 
 /**
  * 程序入口，空壳容器
@@ -31,7 +29,11 @@ public class MainActivity extends BaseActivity {
         setContentView(R.layout.activity_main);
         actRoot = findViewById(R.id.clRoot);
         openPage(AlarmFragment.class);
+
+
     }
+
+
 
 
     public static void toastShow(Context context, String message) {

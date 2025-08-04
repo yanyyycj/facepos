@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.facepos.poweronoff">
+    package="com.facepos.poweronoff_test">
 <!--    android:sharedUserId="android.uid.system"-->
 
     <uses-sdk tools:overrideLibrary="com.loper7.date_time_picker" />
@@ -18,7 +18,7 @@
         tools:ignore="ProtectedPermissions" />
 
     <application
-        android:name="com.facepos.poweronoff.MyApp"
+        android:name="com.facepos.poweronoff_test.MyApp"
         android:allowBackup="false"
         android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
         android:icon="@drawable/clocktimer_icon"
@@ -30,7 +30,7 @@
         tools:ignore="LockedOrientationActivity">
 
         <activity
-            android:name="com.facepos.poweronoff.activity.MainActivity"
+            android:name="com.facepos.poweronoff_test.activity.MainActivity"
             android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
             android:screenOrientation="sensor"
             android:launchMode="singleInstance"
@@ -45,7 +45,7 @@
 
         <!--fragment的页面容器-->
         <activity
-            android:name="com.facepos.poweronoff.core.BaseActivity"
+            android:name="com.facepos.poweronoff_test.core.BaseActivity"
             android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
             android:screenOrientation="landscape"
             android:exported="true"
@@ -53,7 +53,7 @@
 
         <!--监听广播申明-->
         <receiver android:exported="true" android:enabled="true"
-            android:name=".receiver.TimerPowerReceiver">
+            android:name="com.facepos.poweronoff_test.receiver.TimerPowerReceiver">
             <intent-filter android:priority="999">
                 <action android:name="android.intent.action.ACTION_SHUTDOWN"/>
                 <action android:name="android.intent.action.BOOT_COMPLETED"/>
