@@ -161,10 +161,10 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
                         saveSet();
                         freshSetUI();
                         sendAllRequest();
-                        showShutdownCountdownDialog();
+                        //showShutdownCountdownDialog();
                     }
                 }else {
-                    showShutdownCountdownDialog();
+                    //showShutdownCountdownDialog();
                 }
                 break;
             case R.id.clBootTime:
@@ -250,51 +250,29 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
     }
 
 
-    private void showShutdownCountdownDialog() {
-        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip, null);
-        TextView tvTitle = root.findViewById(R.id.tvTitle);
-        tvTitle.setText("60"); // 固定提示文字
-
-        // 加载自定义标题布局
-        TextView customTitle = (TextView) LayoutInflater.from(requireContext())
-                .inflate(R.layout.dialog_title, null);
-        // 设置标题文本
-        customTitle.setText(R.string.power_off_timer_alarm);
-
-//        // 创建对话框并设置自定义标题
-//        new AlertDialog.Builder(requireContext())
-//                .setCustomTitle(customTitle)  // 使用自定义标题替代默认标题
-//                .setMessage("这是对话框内容")  // 示例内容
-//                .setPositiveButton("确定", null)
-//                .show();
-
-        AlertDialog mDialog = new AlertDialog.Builder(requireContext())
-                .setCustomTitle(customTitle)
-                .setTitle(R.string.power_off_timer_alarm)
-                .setCancelable(false)
-                .setView(root)
-                .create();
-
-        mDialog.show();
-
-        Window window = mDialog.getWindow();
-        window.setLayout(800,500);
-
-
-        // 设置对话框标题文字大小放大5倍
-        mDialog.getWindow().getDecorView().post(() -> {
-            // 找到标题TextView并设置文字大小
-            View titleView = mDialog.findViewById(android.R.id.title);
-            if (titleView instanceof TextView) {
-                TextView titleTextView = (TextView) titleView;
-                titleTextView.setTextSize(75); // 默认大小约15sp，5倍后为75sp
-            }
-        });
-
-
-
-
-    }
+//    private void showShutdownCountdownDialog() {
+//        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip, null);
+//        TextView tvTitle = root.findViewById(R.id.tvTitle);
+//        tvTitle.setText("60"); // 固定提示文字
+//
+//        // 加载自定义标题布局
+//        TextView customTitle = (TextView) LayoutInflater.from(requireContext())
+//                .inflate(R.layout.dialog_title, null);
+//        // 设置标题文本
+//        customTitle.setText(R.string.power_off_timer_alarm);
+//
+//        AlertDialog mDialog = new AlertDialog.Builder(requireContext())
+//                .setCustomTitle(customTitle)
+//                .setTitle(R.string.power_off_timer_alarm)
+//                .setCancelable(false)
+//                .setView(root)
+//                .create();
+//
+//        mDialog.show();
+//
+//        Window window = mDialog.getWindow();
+//        window.setLayout(800,400);
+//    }
 
     //设置关机时间
     private void setShutdownTimeUI(){
