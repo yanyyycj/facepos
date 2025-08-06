@@ -14,7 +14,7 @@
         android:layout_marginEnd="20dp"
         android:gravity="center"
         android:textColor="#383838"
-        android:textSize="150sp"
+        android:textSize="60sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -42,13 +42,13 @@
             android:layout_width="wrap_content"
             android:paddingStart="10dp"
             android:paddingEnd="10dp"
-            android:layout_height="200dp"
+            android:layout_height="80dp"
             android:layout_marginStart="30dp"
             android:background="@drawable/bg_later"
             android:gravity="center"
             android:text="@string/reset_settings"
             android:textColor="#383838"
-            android:textSize="150sp" />
+            android:textSize="60sp" />
 
         <!--立即关机-->
         <TextView android:visibility="gone"
@@ -62,20 +62,20 @@
             android:gravity="center"
             android:text="@string/shutdown_now"
             android:textColor="@color/white"
-            android:textSize="150sp" />
+            android:textSize="60sp" />
         <!--延迟30分钟-->
         <TextView
             android:id="@+id/tvDelay"
             android:layout_width="wrap_content"
             android:paddingStart="10dp"
             android:paddingEnd="10dp"
-            android:layout_height="200dp"
+            android:layout_height="80dp"
             android:layout_marginStart="30dp"
             android:background="@drawable/bg_setting"
             android:gravity="center"
             android:text="@string/delay_30_min"
             android:textColor="@color/white"
-            android:textSize="150sp" />
+            android:textSize="60sp" />
 
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

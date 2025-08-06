@@ -17,6 +17,7 @@
 
 package com.facepos.poweronoff_test.receiver;
 
+import static androidx.core.content.ContentProviderCompat.requireContext;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_CYCLE;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
@@ -36,6 +37,7 @@ import android.os.CountDownTimer;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.view.Window;
 import android.view.WindowManager;
 import android.widget.TextView;
 
@@ -223,7 +225,14 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_shutdown) , delayMillis));
 
+        // 加载自定义标题布局
+        TextView customTitle = (TextView) LayoutInflater.from(context)
+                .inflate(R.layout.dialog_title, null);
+        // 设置标题文本
+        customTitle.setText(R.string.power_off_timer_alarm);
+
         AlertDialog mDialog = new AlertDialog.Builder(context)
+                .setCustomTitle(customTitle)    //设置自定义
                 .setTitle(R.string.power_off_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
@@ -274,6 +283,11 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         cdt.start();
         mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
+
+        Window window = mDialog.getWindow();
+        window.setLayout(400,220);
+
+
     }
 
     //设置关机

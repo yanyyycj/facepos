@@ -39,8 +39,8 @@ public class TimePickerUtils {
         }
         ViewGroup.LayoutParams layoutParams = tp.getLayoutParams();
         tp.setPadding(0 , 20 , 0 , 0);
-        layoutParams.width = 800;
-        layoutParams.height = 500;
+        layoutParams.width = 600;
+        layoutParams.height = 300;
         tp.setLayoutParams(layoutParams);
     }
     /**
@@ -60,7 +60,7 @@ public class TimePickerUtils {
                         return result;
                     }
                 } else if(child instanceof TextView) {
-                    ((TextView) child).setTextSize(30);
+                    ((TextView) child).setTextSize(60);
                 }
             }
         }
@@ -74,13 +74,13 @@ public class TimePickerUtils {
         np.setDescendantFocusability(NumberPicker.FOCUS_BLOCK_DESCENDANTS);
         LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(100, ViewGroup.LayoutParams.WRAP_CONTENT);
         params.setMargins(10,20,10,20);
-        params.width = 300;
-        params.height = 300;
+        params.width = 200;
+        params.height = 200;
         np.setLayoutParams(params);
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             np.setSelectionDividerHeight(1);
             np.setDividerPadding(0);
-            np.setTextSize(40f);
+            np.setTextSize(30f);
         }
 
         np.setOnValueChangedListener((picker, oldVal, newVal) -> {

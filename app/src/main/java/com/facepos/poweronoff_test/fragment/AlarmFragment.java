@@ -1,10 +1,12 @@
 package com.facepos.poweronoff_test.fragment;
 
 import android.annotation.SuppressLint;
+import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
+import android.os.Build;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.LayoutInflater;
@@ -15,8 +17,10 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.widget.Button;
 import android.widget.ImageView;
+import android.widget.NumberPicker;
 import android.widget.TextView;
 import android.widget.TimePicker;
+import com.facepos.poweronoff_test.utils.TimePickerHelper;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -37,8 +41,11 @@ import com.xuexiang.xui.widget.actionbar.TitleBar;
 import com.xuexiang.xutil.XUtil;
 import com.xuexiang.xutil.common.ClickUtils;
 
+import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.TreeSet;
+
+import me.jessyan.autosize.AutoAdaptStrategy;
 
 /**
  * @author xzl
@@ -161,10 +168,11 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
                         saveSet();
                         freshSetUI();
                         sendAllRequest();
+                        //测试关机提醒60倒计时
                         //showShutdownCountdownDialog();
                     }
                 }else {
-                    //showShutdownCountdownDialog();
+                   // showShutdownCountdownDialog();
                 }
                 break;
             case R.id.clBootTime:
@@ -250,6 +258,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
     }
 
 
+    //  测试关机倒计时60s 提醒弹窗
 //    private void showShutdownCountdownDialog() {
 //        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip, null);
 //        TextView tvTitle = root.findViewById(R.id.tvTitle);
@@ -269,9 +278,8 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
 //                .create();
 //
 //        mDialog.show();
-//
 //        Window window = mDialog.getWindow();
-//        window.setLayout(800,400);
+//        window.setLayout(400,220);
 //    }
 
     //设置关机时间
@@ -485,25 +493,34 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         timePickerDialog.setCancelable(false);
 
         WindowManager.LayoutParams p = timePickerDialog.getWindow().getAttributes(); //改变对话框大小
-        p.width = 800;
-        p.height = 500;
+        p.width = 600;
+        p.height = 400;
         timePickerDialog.getWindow().setAttributes(p);
 
-        try {
-            Method method = timePickerDialog.getClass().getMethod("getTimePicker");
-            TimePicker timePicker = (TimePicker) method.invoke(timePickerDialog);
+        //不用反射获取TimePicker对象和对应方法
+        TimePicker timePicker = TimePickerHelper.getTimePicker(timePickerDialog);
+        if (timePicker != null) {
             new TimePickerUtils().resizePicker(timePicker);
-        }catch (Exception e){
-
         }
 
-//        TimePicker timePicker = timePickerDialog.findViewById(0x1000025);
-//        NumberPicker hourPicker = timePicker.findViewById(0x1000241);
-//        NumberPicker minutePicker = timePicker.findViewById(0x1000258);
-//        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-//            hourPicker.setTextSize(30);
-//            minutePicker.setTextSize(30);
+        //源码反射操作抛出异常没有getTimePicker方法
+//        try {
+//            System.out.println("-----------");
+//            System.out.println(timePickerDialog.getClass());
+//            System.out.println("-------------");
+//            Method method = timePickerDialog.getClass().getMethod("getTimePicker");
+//            TimePicker timePicker = (TimePicker) method.invoke(timePickerDialog);
+//            new TimePickerUtils().resizePicker(timePicker);
+//        }catch (NoSuchMethodException e) {
+//            e.printStackTrace();  // 方法不存在
+//        } catch (IllegalAccessException e) {
+//            e.printStackTrace();  // 权限不足
+//        } catch (InvocationTargetException e) {
+//            e.printStackTrace();  // 方法内部抛异常
+//        } catch (ClassCastException e) {
+//            e.printStackTrace();  // 类型转换失败
 //        }
+
 
     }
 
@@ -522,7 +539,8 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         TitleBar titleBar = super.initTitle();
         titleBar.setLeftClickListener(view -> ClickUtils.exitBy2Click(2000, this));
         titleBar.setTitle(getString(R.string.app_name));
-        titleBar.setTitleSize(30);
+        titleBar.setTitleSize(25);
+
 
 //        TitleBar.Action action = new TitleBar.Action() {
 //            @Override

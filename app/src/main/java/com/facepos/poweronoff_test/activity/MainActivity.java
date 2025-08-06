@@ -24,7 +24,7 @@ import com.facepos.poweronoff_test.fragment.AlarmFragment;
  * @author xzl
  * @since 2023-08-09
  */
-public class MainActivity extends BaseActivity {
+public class MainActivity extends BaseActivity  {
     //根view对象，全屏使用
     protected View actRoot = null;
 

@@ -98,13 +98,13 @@ public class MyTimePicker {
     private void setParams(NumberPicker np){
         ConstraintLayout.LayoutParams params = new ConstraintLayout.LayoutParams(100, ViewGroup.LayoutParams.WRAP_CONTENT);
         params.setMargins(10,20,10,20);
-//        params.width = 200;
+        params.width = 200;
         params.height = 300;
         np.setLayoutParams(params);
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             np.setSelectionDividerHeight(1);
             np.setDividerPadding(0);
-            np.setTextSize(40f);
+            np.setTextSize(60f);
         }
     }
 
