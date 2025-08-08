@@ -281,11 +281,12 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             }
         };
         cdt.start();
-        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
-        mDialog.show();
 
         Window window = mDialog.getWindow();
-        window.setLayout(400,220);
+        window.setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        mDialog.show();
+
+        window.setLayout(500,300);
 
 
     }

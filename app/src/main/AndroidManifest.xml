@@ -4,6 +4,8 @@
     package="com.facepos.poweronoff_test">
 <!--    android:sharedUserId="android.uid.system"-->
 
+    <uses-permission android:name="com.facepos.poweronoff_test.RECEIVE_BROADCAST" />
+
     <uses-sdk tools:overrideLibrary="com.loper7.date_time_picker" />
 
     <!--进程杀死-->
@@ -68,16 +70,18 @@
                 <action android:name="com.facepos.poweronoff.action.ACTION_SET_CHECK"/>
                 <!--             延迟30分钟提醒   -->
                 <action android:name="com.android.jni.ssrd.REQUEST_DELAY_TIP" />
+                <!--              定时重启  -->
+                <action android:name="android.intent.action.REBOOT" />
             </intent-filter>
         </receiver>
 
         <!--屏幕自适应设计图-->
         <meta-data
             android:name="design_width_in_dp"
-            android:value="1700" />
+            android:value="1500" />
         <meta-data
             android:name="design_height_in_dp"
-            android:value="2560" />
+            android:value="2000" />
 
     </application>
 
