@@ -50,6 +50,7 @@ import com.facepos.poweronoff_test.utils.BroadcastUtils;
 import com.facepos.poweronoff_test.utils.DataAndLogUtil;
 import com.facepos.poweronoff_test.utils.LogUtils;
 import com.facepos.poweronoff_test.utils.ScheduleUtiils;
+import com.poweronoff_test.receiver.RebootReceiver;
 
 import java.util.Calendar;
 import java.util.Objects;
@@ -118,12 +119,14 @@ public class TimerPowerReceiver extends BroadcastReceiver {
            LogUtils.d(TAG, "onReceive: 时区变化");
             sendOffBroadcast(context, true);
             sendOnBroadcast(context, true);
-        } else if(intent.getAction().equals(AlarmConstant.ACTION_SET_CHECK)){
+        }
+        else if(intent.getAction().equals(AlarmConstant.ACTION_SET_CHECK)){
             LogUtils.d(TAG, "未设置提醒");
             if(checkNotSet()){
                 dialog2Client(context);
             }
-        } else if (intent.getAction().equals("com.tzh.timepoweroff.action.ACTION_SET_TIMER")) {//接收外部数据
+        }
+        else if (intent.getAction().equals("com.tzh.timepoweroff.action.ACTION_SET_TIMER")) {//接收外部数据
             LogUtils.d(TAG, "onReceive: 其他应用设置定时关机或者开机");
             if(intent.hasExtra(KEY_POWER_OFF)){
                 boolean powerOffChecked = intent.getBooleanExtra(KEY_POWER_OFF, false);
@@ -152,6 +155,27 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             }
 
         }
+        else if (intent.getAction().equals("android.intent.action.REBOOT")){
+            LogUtils.d(TAG, "设置每周一重启");
+            Calendar calendar = Calendar.getInstance();
+            calendar.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY);
+            calendar.set(Calendar.HOUR_OF_DAY, 16);
+            calendar.set(Calendar.MINUTE, 0);
+            calendar.set(Calendar.SECOND, 0);
+
+            if (calendar.getTimeInMillis() < System.currentTimeMillis()) {
+                calendar.add(Calendar.WEEK_OF_YEAR, 1);
+            }
+
+            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                flags |= PendingIntent.FLAG_IMMUTABLE;
+            }
+            PendingIntent pi = PendingIntent.getBroadcast(context, 0, intent, flags);
+            AlarmManager am = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
+            am.setRepeating(AlarmManager.RTC_WAKEUP, calendar.getTimeInMillis(), 7 * 24 * 60 * 60 * 1000, pi);
+        }
+
     }
 
     private boolean checkNotSet(){
