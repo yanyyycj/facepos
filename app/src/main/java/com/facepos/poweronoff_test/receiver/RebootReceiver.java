@@ -1,4 +1,4 @@
-package com.poweronoff_test.receiver;
+package com.facepos.poweronoff_test.receiver;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -9,7 +9,7 @@ import android.widget.Toast;
 public class RebootReceiver extends BroadcastReceiver {
     private static final String TAG = "MyBroadcastReceiver";
     // 定义广播动作常量
-    public static final String CUSTOM_ACTION = "com.facepos.poweronoff_test.action.MY_CUSTOM_ACTION";
+    public static final String CUSTOM_ACTION = "666";
 
     @Override
     public void onReceive(Context context, Intent intent) {

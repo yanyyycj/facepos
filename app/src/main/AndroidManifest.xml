@@ -71,9 +71,16 @@
                 <!--             延迟30分钟提醒   -->
                 <action android:name="com.android.jni.ssrd.REQUEST_DELAY_TIP" />
                 <!--              定时重启  -->
-                <action android:name="android.intent.action.REBOOT" />
+                <action android:name="com.facepos.poweronoff.action.REBOOT" />
             </intent-filter>
         </receiver>
+
+        <receiver android:name=".receiver.RebootReceiver" android:exported="true" android:enabled="true">
+            <intent-filter>
+                <action android:name="666"/>
+            </intent-filter>
+        </receiver>
+
 
         <!--屏幕自适应设计图-->
         <meta-data

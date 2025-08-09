@@ -17,7 +17,6 @@
 
 package com.facepos.poweronoff_test.receiver;
 
-import static androidx.core.content.ContentProviderCompat.requireContext;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_CYCLE;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
@@ -50,7 +49,7 @@ import com.facepos.poweronoff_test.utils.BroadcastUtils;
 import com.facepos.poweronoff_test.utils.DataAndLogUtil;
 import com.facepos.poweronoff_test.utils.LogUtils;
 import com.facepos.poweronoff_test.utils.ScheduleUtiils;
-import com.poweronoff_test.receiver.RebootReceiver;
+import com.android.settings.RebootScheduler;
 
 import java.util.Calendar;
 import java.util.Objects;
@@ -155,25 +154,27 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             }
 
         }
-        else if (intent.getAction().equals("android.intent.action.REBOOT")){
+        else if (intent.getAction().equals("com.facepos.poweronoff.action.REBOOT")){
             LogUtils.d(TAG, "设置每周一重启");
-            Calendar calendar = Calendar.getInstance();
-            calendar.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY);
-            calendar.set(Calendar.HOUR_OF_DAY, 16);
-            calendar.set(Calendar.MINUTE, 0);
-            calendar.set(Calendar.SECOND, 0);
-
-            if (calendar.getTimeInMillis() < System.currentTimeMillis()) {
-                calendar.add(Calendar.WEEK_OF_YEAR, 1);
-            }
-
-            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                flags |= PendingIntent.FLAG_IMMUTABLE;
-            }
-            PendingIntent pi = PendingIntent.getBroadcast(context, 0, intent, flags);
-            AlarmManager am = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
-            am.setRepeating(AlarmManager.RTC_WAKEUP, calendar.getTimeInMillis(), 7 * 24 * 60 * 60 * 1000, pi);
+            MainActivity.toastShow(context,"收到了重启广播");
+            RebootScheduler.scheduleWeeklyReboot(context);
+//            Calendar calendar = Calendar.getInstance();
+//            calendar.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY);
+//            calendar.set(Calendar.HOUR_OF_DAY, 16);
+//            calendar.set(Calendar.MINUTE, 0);
+//            calendar.set(Calendar.SECOND, 0);
+//
+//            if (calendar.getTimeInMillis() < System.currentTimeMillis()) {
+//                calendar.add(Calendar.WEEK_OF_YEAR, 1);
+//            }
+//
+//            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
+//            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+//                flags |= PendingIntent.FLAG_IMMUTABLE;
+//            }
+//            PendingIntent pi = PendingIntent.getBroadcast(context, 0, intent, flags);
+//            AlarmManager am = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
+//            am.setRepeating(AlarmManager.RTC_WAKEUP, calendar.getTimeInMillis(), 7 * 24 * 60 * 60 * 1000, pi);
         }
 
     }
