@@ -26,7 +26,7 @@ import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON_TIME;
 
 import android.annotation.SuppressLint;
 import android.app.AlarmManager;
-import android.app.AlertDialog;
+
 import android.app.PendingIntent;
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -41,6 +41,7 @@ import android.view.WindowManager;
 import android.widget.TextView;
 
 import androidx.annotation.RequiresApi;
+import androidx.appcompat.app.AlertDialog;
 
 import com.facepos.poweronoff_test.R;
 import com.facepos.poweronoff_test.activity.MainActivity;
@@ -127,6 +128,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         }
         else if (intent.getAction().equals("com.tzh.timepoweroff.action.ACTION_SET_TIMER")) {//接收外部数据
             LogUtils.d(TAG, "onReceive: 其他应用设置定时关机或者开机");
+            MainActivity.toastShow(context,"收到广播了");
             if(intent.hasExtra(KEY_POWER_OFF)){
                 boolean powerOffChecked = intent.getBooleanExtra(KEY_POWER_OFF, false);
                 dataUtil.setBoolean(KEY_POWER_OFF, powerOffChecked);

@@ -7,7 +7,7 @@ import android.util.Log;
 import android.widget.Toast;
 
 public class RebootReceiver extends BroadcastReceiver {
-    private static final String TAG = "MyBroadcastReceiver";
+    private static final String TAG = "BroadcastReceiver";
     // 定义广播动作常量
     public static final String CUSTOM_ACTION = "666";
 
