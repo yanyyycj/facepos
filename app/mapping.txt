@@ -1,7 +1,7 @@
 # compiler: R8
 # compiler_version: 2.1.62
 # min_api: 19
-# pg_map_id: ffb3de8
+# pg_map_id: 3ec92a8
 # common_typos_disable
 android.support.v4.app.INotificationSideChannel$Default -> android.support.v4.app.INotificationSideChannel$Default:
     1:1:void <init>():14:14 -> <init>
@@ -43294,6 +43294,20 @@ androidx.viewpager2.widget.ViewPager2$SmoothScrollToPosition -> androidx.viewpag
 com.android.jni.ssrd.AlarmControl -> com.android.jni.ssrd.AlarmControl:
     1:1:void <clinit>():5:5 -> <clinit>
     1:1:void <init>():3:3 -> <init>
+com.android.settings.RebootScheduler -> com.android.settings.RebootScheduler:
+    1:1:void <clinit>():13:13 -> <clinit>
+    1:1:void <init>():11:11 -> <init>
+    1:6:void scheduleWeeklyReboot(android.content.Context):17:22 -> scheduleWeeklyReboot
+    7:12:void scheduleWeeklyReboot(android.content.Context):26:31 -> scheduleWeeklyReboot
+    13:14:void scheduleWeeklyReboot(android.content.Context):33:34 -> scheduleWeeklyReboot
+    15:15:void scheduleWeeklyReboot(android.content.Context):38:38 -> scheduleWeeklyReboot
+    16:16:void scheduleWeeklyReboot(android.content.Context):41:41 -> scheduleWeeklyReboot
+    17:17:void scheduleWeeklyReboot(android.content.Context):39:39 -> scheduleWeeklyReboot
+    18:18:void scheduleWeeklyReboot(android.content.Context):44:44 -> scheduleWeeklyReboot
+    19:19:void scheduleWeeklyReboot(android.content.Context):49:49 -> scheduleWeeklyReboot
+    20:20:void scheduleWeeklyReboot(android.content.Context):47:47 -> scheduleWeeklyReboot
+    21:21:void scheduleWeeklyReboot(android.content.Context):52:52 -> scheduleWeeklyReboot
+    22:22:void scheduleWeeklyReboot(android.content.Context):56:56 -> scheduleWeeklyReboot
 com.bumptech.glide.GeneratedAppGlideModule -> com.bumptech.glide.GeneratedAppGlideModule:
     1:1:void <init>():15:15 -> <init>
 com.bumptech.glide.GenericTransitionOptions -> com.bumptech.glide.GenericTransitionOptions:
@@ -49173,31 +49187,31 @@ com.bumptech.glide.util.pool.StateVerifier$DefaultStateVerifier -> com.bumptech.
     1:1:void <init>():35:35 -> <init>
     1:1:void setRecycled(boolean):46:46 -> setRecycled
     1:2:void throwIfRecycled():39:40 -> throwIfRecycled
-com.facepos.poweronoff.BuildConfig -> com.facepos.poweronoff.BuildConfig:
+com.facepos.poweronoff_test.BuildConfig -> com.facepos.poweronoff_test.BuildConfig:
     1:1:void <init>():6:6 -> <init>
-com.facepos.poweronoff.MyApp -> com.facepos.poweronoff.MyApp:
+com.facepos.poweronoff_test.MyApp -> com.facepos.poweronoff_test.MyApp:
     1:1:void <init>():13:13 -> <init>
     1:1:void attachBaseContext(android.content.Context):17:17 -> attachBaseContext
     2:2:void attachBaseContext(android.content.Context):19:19 -> attachBaseContext
     1:2:void initLibs():34:35 -> initLibs
     1:2:void onCreate():24:25 -> onCreate
-com.facepos.poweronoff.activity.MainActivity -> com.facepos.poweronoff.activity.MainActivity:
-    1:1:void <init>():24:24 -> <init>
-    2:2:void <init>():26:26 -> <init>
-    1:2:void fullScreen():73:74 -> fullScreen
-    1:2:void onAttachedToWindow():62:63 -> onAttachedToWindow
-    1:4:void onCreate(android.os.Bundle):30:33 -> onCreate
-    1:2:void onPostCreate(android.os.Bundle):56:57 -> onPostCreate
-    1:2:void onWindowFocusChanged(boolean):68:69 -> onWindowFocusChanged
-    1:10:void toastShow(android.content.Context,java.lang.String):38:47 -> toastShow
-    1:1:void toastShowDown(android.content.Context,java.lang.String):51:51 -> toastShowDown
-com.facepos.poweronoff.core.-$$Lambda$BaseContainerFragment$-dGzc06SF6qvWQNcsAZ8dhGA-cY -> com.facepos.poweronoff.core.a:
-    com.facepos.poweronoff.core.BaseContainerFragment f$0 -> a
-com.facepos.poweronoff.core.-$$Lambda$BaseFragment$2a_2huuNBi0REDPG2ctzZ_7OtmE -> com.facepos.poweronoff.core.b:
-    com.facepos.poweronoff.core.BaseFragment f$0 -> a
-com.facepos.poweronoff.core.-$$Lambda$BaseSimpleListFragment$LWIaTp72hUs_yLuj5uKGuCKUiHI -> com.facepos.poweronoff.core.c:
-    com.facepos.poweronoff.core.BaseSimpleListFragment f$0 -> a
-com.facepos.poweronoff.core.BaseActivity -> com.facepos.poweronoff.core.BaseActivity:
+com.facepos.poweronoff_test.activity.MainActivity -> com.facepos.poweronoff_test.activity.MainActivity:
+    1:1:void <init>():27:27 -> <init>
+    2:2:void <init>():29:29 -> <init>
+    1:2:void fullScreen():79:80 -> fullScreen
+    1:2:void onAttachedToWindow():68:69 -> onAttachedToWindow
+    1:4:void onCreate(android.os.Bundle):33:36 -> onCreate
+    1:2:void onPostCreate(android.os.Bundle):62:63 -> onPostCreate
+    1:2:void onWindowFocusChanged(boolean):74:75 -> onWindowFocusChanged
+    1:10:void toastShow(android.content.Context,java.lang.String):42:51 -> toastShow
+    1:1:void toastShowDown(android.content.Context,java.lang.String):57:57 -> toastShowDown
+com.facepos.poweronoff_test.core.-$$Lambda$BaseContainerFragment$xJ8uSjVNL96vBKR3HlhR01FkmpQ -> com.facepos.poweronoff_test.core.a:
+    com.facepos.poweronoff_test.core.BaseContainerFragment f$0 -> a
+com.facepos.poweronoff_test.core.-$$Lambda$BaseFragment$Wo0Y2zKcuB5HoFuqwNl7o4Vi4Is -> com.facepos.poweronoff_test.core.b:
+    com.facepos.poweronoff_test.core.BaseFragment f$0 -> a
+com.facepos.poweronoff_test.core.-$$Lambda$BaseSimpleListFragment$OcbGvZNttyL_skDY52hfonq61vo -> com.facepos.poweronoff_test.core.c:
+    com.facepos.poweronoff_test.core.BaseSimpleListFragment f$0 -> a
+com.facepos.poweronoff_test.core.BaseActivity -> com.facepos.poweronoff_test.core.BaseActivity:
     1:1:void <init>():22:22 -> <init>
     1:1:void attachBaseContext(android.content.Context):32:32 -> attachBaseContext
     1:1:androidx.viewbinding.ViewBinding getBinding():64:64 -> getBinding
@@ -49207,7 +49221,7 @@ com.facepos.poweronoff.core.BaseActivity -> com.facepos.poweronoff.core.BaseActi
     1:3:com.xuexiang.xpage.base.XPageFragment openPage(java.lang.Class,boolean):82:84 -> openPage
     1:1:java.lang.String serializeObject(java.lang.Object):115:115 -> serializeObject
     1:1:com.xuexiang.xpage.base.XPageFragment switchPage(java.lang.Class):105:105 -> switchPage
-com.facepos.poweronoff.core.BaseContainerFragment -> com.facepos.poweronoff.core.BaseContainerFragment:
+com.facepos.poweronoff_test.core.BaseContainerFragment -> com.facepos.poweronoff_test.core.BaseContainerFragment:
     1:1:void <clinit>() -> <clinit>
     1:1:void <init>():23:23 -> <init>
     1:1:void lambda$initTitle$0(android.view.View):34:34 -> a
@@ -49226,14 +49240,14 @@ com.facepos.poweronoff.core.BaseContainerFragment -> com.facepos.poweronoff.core
     1:2:void onDestroyView():78:79 -> onDestroyView
     1:1:void onItemClick(android.widget.AdapterView,android.view.View,int,long):68:68 -> onItemClick
     2:2:void onItemClick(android.view.View,int):73:73 -> onItemClick
-    1:1:void onItemClick_aroundBody0(com.facepos.poweronoff.core.BaseContainerFragment,android.view.View,int,org.aspectj.lang.JoinPoint):73:73 -> onItemClick_aroundBody0
+    1:1:void onItemClick_aroundBody0(com.facepos.poweronoff_test.core.BaseContainerFragment,android.view.View,int,org.aspectj.lang.JoinPoint):73:73 -> onItemClick_aroundBody0
     1:2:void onPause():101:102 -> onPause
     1:2:void onResume():95:96 -> onResume
     1:1:void setTitle(java.lang.String):38:38 -> setTitle
-com.facepos.poweronoff.core.BaseContainerFragment$AjcClosure1 -> com.facepos.poweronoff.core.BaseContainerFragment$AjcClosure1:
+com.facepos.poweronoff_test.core.BaseContainerFragment$AjcClosure1 -> com.facepos.poweronoff_test.core.BaseContainerFragment$AjcClosure1:
     1:1:void <init>(java.lang.Object[]) -> <init>
     1:1:java.lang.Object run(java.lang.Object[]) -> run
-com.facepos.poweronoff.core.BaseFragment -> com.facepos.poweronoff.core.BaseFragment:
+com.facepos.poweronoff_test.core.BaseFragment -> com.facepos.poweronoff_test.core.BaseFragment:
     1:1:void <init>():33:33 -> <init>
     1:1:void lambda$initTitle$0(android.view.View):76:76 -> a
     void lambda$initTitle$0$BaseFragment(android.view.View) -> b
@@ -49269,7 +49283,7 @@ com.facepos.poweronoff.core.BaseFragment -> com.facepos.poweronoff.core.BaseFrag
     3:6:androidx.fragment.app.Fragment openPageForResult(java.lang.Class,java.lang.String,java.lang.String,int):302:305 -> openPageForResult
     7:9:androidx.fragment.app.Fragment openPageForResult(java.lang.Class,int):317:319 -> openPageForResult
     1:1:java.lang.String serializeObject(java.lang.Object):329:329 -> serializeObject
-com.facepos.poweronoff.core.BaseSimpleListFragment -> com.facepos.poweronoff.core.BaseSimpleListFragment:
+com.facepos.poweronoff_test.core.BaseSimpleListFragment -> com.facepos.poweronoff_test.core.BaseSimpleListFragment:
     1:1:void <init>():24:24 -> <init>
     1:1:void lambda$initTitle$0(android.view.View):34:34 -> a
     void lambda$initTitle$0$BaseSimpleListFragment(android.view.View) -> b
@@ -49293,475 +49307,504 @@ com.facepos.poweronoff.core.BaseSimpleListFragment -> com.facepos.poweronoff.cor
     3:6:androidx.fragment.app.Fragment openPageForResult(java.lang.Class,java.lang.String,java.lang.String,int):228:231 -> openPageForResult
     7:9:androidx.fragment.app.Fragment openPageForResult(java.lang.Class,int):243:245 -> openPageForResult
     1:1:java.lang.String serializeObject(java.lang.Object):255:255 -> serializeObject
-com.facepos.poweronoff.core.SimpleListAdapter -> com.facepos.poweronoff.core.SimpleListAdapter:
+com.facepos.poweronoff_test.core.SimpleListAdapter -> com.facepos.poweronoff_test.core.SimpleListAdapter:
     1:1:void <init>(android.content.Context,java.util.List):24:24 -> <init>
     1:1:void convert(java.lang.Object,java.lang.Object,int):18:18 -> convert
-    2:5:void convert(com.facepos.poweronoff.core.SimpleListAdapter$ViewHolder,java.util.Map,int):42:45 -> convert
-    6:6:void convert(com.facepos.poweronoff.core.SimpleListAdapter$ViewHolder,java.util.Map,int):47:47 -> convert
+    2:5:void convert(com.facepos.poweronoff_test.core.SimpleListAdapter$ViewHolder,java.util.Map,int):42:45 -> convert
+    6:6:void convert(com.facepos.poweronoff_test.core.SimpleListAdapter$ViewHolder,java.util.Map,int):47:47 -> convert
     1:1:java.lang.Object newViewHolder(android.view.View):18:18 -> newViewHolder
-    2:4:com.facepos.poweronoff.core.SimpleListAdapter$ViewHolder newViewHolder(android.view.View):29:31 -> newViewHolder
-com.facepos.poweronoff.core.SimpleListAdapter$ViewHolder -> com.facepos.poweronoff.core.SimpleListAdapter$ViewHolder:
+    2:4:com.facepos.poweronoff_test.core.SimpleListAdapter$ViewHolder newViewHolder(android.view.View):29:31 -> newViewHolder
+com.facepos.poweronoff_test.core.SimpleListAdapter$ViewHolder -> com.facepos.poweronoff_test.core.SimpleListAdapter$ViewHolder:
     1:1:void <init>():51:51 -> <init>
-com.facepos.poweronoff.databinding.ActivityMainBinding -> com.facepos.poweronoff.databinding.ActivityMainBinding:
+com.facepos.poweronoff_test.databinding.ActivityMainBinding -> com.facepos.poweronoff_test.databinding.ActivityMainBinding:
     1:4:void <init>(androidx.constraintlayout.widget.ConstraintLayout,androidx.constraintlayout.widget.ConstraintLayout,android.widget.FrameLayout):28:31 -> <init>
-    1:1:com.facepos.poweronoff.databinding.ActivityMainBinding bind(android.view.View):61:61 -> bind
-    2:2:com.facepos.poweronoff.databinding.ActivityMainBinding bind(android.view.View):64:64 -> bind
-    3:3:com.facepos.poweronoff.databinding.ActivityMainBinding bind(android.view.View):69:69 -> bind
-    4:5:com.facepos.poweronoff.databinding.ActivityMainBinding bind(android.view.View):71:72 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.ActivityMainBinding bind(android.view.View):61:61 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.ActivityMainBinding bind(android.view.View):64:64 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.ActivityMainBinding bind(android.view.View):69:69 -> bind
+    4:5:com.facepos.poweronoff_test.databinding.ActivityMainBinding bind(android.view.View):71:72 -> bind
     1:1:android.view.View getRoot():17:17 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():37:37 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.ActivityMainBinding inflate(android.view.LayoutInflater):42:42 -> inflate
-    2:2:com.facepos.poweronoff.databinding.ActivityMainBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
-    3:3:com.facepos.poweronoff.databinding.ActivityMainBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
-    4:4:com.facepos.poweronoff.databinding.ActivityMainBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
-com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding -> com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding:
+    1:1:com.facepos.poweronoff_test.databinding.ActivityMainBinding inflate(android.view.LayoutInflater):42:42 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.ActivityMainBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.ActivityMainBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.ActivityMainBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
+com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding -> com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding:
     1:4:void <init>(android.widget.LinearLayout,android.widget.TextView,android.widget.TextView):28:31 -> <init>
-    1:1:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding bind(android.view.View):62:62 -> bind
-    2:2:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding bind(android.view.View):68:68 -> bind
-    3:3:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding bind(android.view.View):73:73 -> bind
-    4:5:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding bind(android.view.View):75:76 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding bind(android.view.View):62:62 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding bind(android.view.View):68:68 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding bind(android.view.View):73:73 -> bind
+    4:5:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding bind(android.view.View):75:76 -> bind
     1:1:android.view.View getRoot():17:17 -> getRoot
     2:2:android.widget.LinearLayout getRoot():37:37 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater):42:42 -> inflate
-    2:2:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
-    3:3:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
-    4:4:com.facepos.poweronoff.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
-com.facepos.poweronoff.databinding.CheckboxlayoutBinding -> com.facepos.poweronoff.databinding.CheckboxlayoutBinding:
+    1:1:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater):42:42 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.AdapterItemSimpleList2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
+com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding -> com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding:
     1:5:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.CheckBox,android.widget.TextView,android.widget.TextView):32:36 -> <init>
-    1:1:com.facepos.poweronoff.databinding.CheckboxlayoutBinding bind(android.view.View):67:67 -> bind
-    2:2:com.facepos.poweronoff.databinding.CheckboxlayoutBinding bind(android.view.View):73:73 -> bind
-    3:3:com.facepos.poweronoff.databinding.CheckboxlayoutBinding bind(android.view.View):79:79 -> bind
-    4:4:com.facepos.poweronoff.databinding.CheckboxlayoutBinding bind(android.view.View):84:84 -> bind
-    5:6:com.facepos.poweronoff.databinding.CheckboxlayoutBinding bind(android.view.View):86:87 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding bind(android.view.View):67:67 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding bind(android.view.View):73:73 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding bind(android.view.View):79:79 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding bind(android.view.View):84:84 -> bind
+    5:6:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding bind(android.view.View):86:87 -> bind
     1:1:android.view.View getRoot():18:18 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():42:42 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater):47:47 -> inflate
-    2:2:com.facepos.poweronoff.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):53:53 -> inflate
-    3:3:com.facepos.poweronoff.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):55:55 -> inflate
-    4:4:com.facepos.poweronoff.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):57:57 -> inflate
-com.facepos.poweronoff.databinding.FragmentAlarm2Binding -> com.facepos.poweronoff.databinding.FragmentAlarm2Binding:
+    1:1:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater):47:47 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):53:53 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):55:55 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.CheckboxlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):57:57 -> inflate
+com.facepos.poweronoff_test.databinding.DialogTitleBinding -> com.facepos.poweronoff_test.databinding.DialogTitleBinding:
+    1:3:void <init>(android.widget.TextView,android.widget.TextView):22:24 -> <init>
+    1:1:com.facepos.poweronoff_test.databinding.DialogTitleBinding bind(android.view.View):51:51 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.DialogTitleBinding bind(android.view.View):54:54 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.DialogTitleBinding bind(android.view.View):56:56 -> bind
+    1:1:android.view.View getRoot():15:15 -> getRoot
+    2:2:android.widget.TextView getRoot():30:30 -> getRoot
+    1:1:com.facepos.poweronoff_test.databinding.DialogTitleBinding inflate(android.view.LayoutInflater):35:35 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.DialogTitleBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):41:41 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.DialogTitleBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):43:43 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.DialogTitleBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):45:45 -> inflate
+com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding -> com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding:
     1:43:void <init>(androidx.constraintlayout.widget.ConstraintLayout,androidx.constraintlayout.widget.ConstraintLayout,androidx.constraintlayout.widget.ConstraintLayout,androidx.constraintlayout.widget.ConstraintLayout,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.TextView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.ImageView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView):160:202 -> <init>
-    1:1:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):233:233 -> bind
-    2:2:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):239:239 -> bind
-    3:3:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):245:245 -> bind
-    4:4:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):251:251 -> bind
-    5:5:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):257:257 -> bind
-    6:6:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):263:263 -> bind
-    7:7:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):269:269 -> bind
-    8:8:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):275:275 -> bind
-    9:9:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):281:281 -> bind
-    10:10:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):287:287 -> bind
-    11:11:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):293:293 -> bind
-    12:12:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):299:299 -> bind
-    13:13:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):305:305 -> bind
-    14:14:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):311:311 -> bind
-    15:15:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):317:317 -> bind
-    16:16:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):323:323 -> bind
-    17:17:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):329:329 -> bind
-    18:18:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):335:335 -> bind
-    19:19:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):341:341 -> bind
-    20:20:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):347:347 -> bind
-    21:21:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):353:353 -> bind
-    22:22:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):359:359 -> bind
-    23:23:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):365:365 -> bind
-    24:24:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):371:371 -> bind
-    25:25:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):377:377 -> bind
-    26:26:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):383:383 -> bind
-    27:27:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):389:389 -> bind
-    28:28:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):395:395 -> bind
-    29:29:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):401:401 -> bind
-    30:30:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):407:407 -> bind
-    31:31:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):413:413 -> bind
-    32:32:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):419:419 -> bind
-    33:33:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):425:425 -> bind
-    34:34:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):431:431 -> bind
-    35:35:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):437:437 -> bind
-    36:36:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):443:443 -> bind
-    37:37:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):449:449 -> bind
-    38:38:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):455:455 -> bind
-    39:39:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):461:461 -> bind
-    40:40:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):467:467 -> bind
-    41:41:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):473:473 -> bind
-    42:42:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):478:478 -> bind
-    43:44:com.facepos.poweronoff.databinding.FragmentAlarm2Binding bind(android.view.View):485:486 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):233:233 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):239:239 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):245:245 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):251:251 -> bind
+    5:5:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):257:257 -> bind
+    6:6:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):263:263 -> bind
+    7:7:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):269:269 -> bind
+    8:8:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):275:275 -> bind
+    9:9:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):281:281 -> bind
+    10:10:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):287:287 -> bind
+    11:11:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):293:293 -> bind
+    12:12:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):299:299 -> bind
+    13:13:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):305:305 -> bind
+    14:14:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):311:311 -> bind
+    15:15:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):317:317 -> bind
+    16:16:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):323:323 -> bind
+    17:17:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):329:329 -> bind
+    18:18:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):335:335 -> bind
+    19:19:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):341:341 -> bind
+    20:20:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):347:347 -> bind
+    21:21:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):353:353 -> bind
+    22:22:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):359:359 -> bind
+    23:23:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):365:365 -> bind
+    24:24:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):371:371 -> bind
+    25:25:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):377:377 -> bind
+    26:26:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):383:383 -> bind
+    27:27:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):389:389 -> bind
+    28:28:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):395:395 -> bind
+    29:29:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):401:401 -> bind
+    30:30:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):407:407 -> bind
+    31:31:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):413:413 -> bind
+    32:32:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):419:419 -> bind
+    33:33:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):425:425 -> bind
+    34:34:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):431:431 -> bind
+    35:35:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):437:437 -> bind
+    36:36:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):443:443 -> bind
+    37:37:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):449:449 -> bind
+    38:38:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):455:455 -> bind
+    39:39:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):461:461 -> bind
+    40:40:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):467:467 -> bind
+    41:41:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):473:473 -> bind
+    42:42:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):478:478 -> bind
+    43:44:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding bind(android.view.View):485:486 -> bind
     1:1:android.view.View getRoot():18:18 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():208:208 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater):213:213 -> inflate
-    2:2:com.facepos.poweronoff.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):219:219 -> inflate
-    3:3:com.facepos.poweronoff.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):221:221 -> inflate
-    4:4:com.facepos.poweronoff.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):223:223 -> inflate
-com.facepos.poweronoff.databinding.FragmentAlarmBinding -> com.facepos.poweronoff.databinding.FragmentAlarmBinding:
+    1:1:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater):213:213 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):219:219 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):221:221 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):223:223 -> inflate
+com.facepos.poweronoff_test.databinding.FragmentAlarmBinding -> com.facepos.poweronoff_test.databinding.FragmentAlarmBinding:
     1:7:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.LinearLayout,android.widget.Button,android.widget.TextView,android.widget.FrameLayout,android.widget.TextView):42:48 -> <init>
-    1:1:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):79:79 -> bind
-    2:2:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):85:85 -> bind
-    3:3:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):91:91 -> bind
-    4:4:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):97:97 -> bind
-    5:5:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):103:103 -> bind
-    6:6:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):108:108 -> bind
-    7:8:com.facepos.poweronoff.databinding.FragmentAlarmBinding bind(android.view.View):111:112 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):79:79 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):85:85 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):91:91 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):97:97 -> bind
+    5:5:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):103:103 -> bind
+    6:6:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):108:108 -> bind
+    7:8:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding bind(android.view.View):111:112 -> bind
     1:1:android.view.View getRoot():20:20 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():54:54 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater):59:59 -> inflate
-    2:2:com.facepos.poweronoff.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):65:65 -> inflate
-    3:3:com.facepos.poweronoff.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):67:67 -> inflate
-    4:4:com.facepos.poweronoff.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):69:69 -> inflate
-com.facepos.poweronoff.databinding.FragmentEmptyBinding -> com.facepos.poweronoff.databinding.FragmentEmptyBinding:
+    1:1:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater):59:59 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):65:65 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):67:67 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.FragmentAlarmBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):69:69 -> inflate
+com.facepos.poweronoff_test.databinding.FragmentEmptyBinding -> com.facepos.poweronoff_test.databinding.FragmentEmptyBinding:
     1:2:void <init>(android.widget.LinearLayout):19:20 -> <init>
-    1:1:com.facepos.poweronoff.databinding.FragmentEmptyBinding bind(android.view.View):47:47 -> bind
-    2:2:com.facepos.poweronoff.databinding.FragmentEmptyBinding bind(android.view.View):50:50 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding bind(android.view.View):47:47 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding bind(android.view.View):50:50 -> bind
     1:1:android.view.View getRoot():15:15 -> getRoot
     2:2:android.widget.LinearLayout getRoot():26:26 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater):31:31 -> inflate
-    2:2:com.facepos.poweronoff.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):37:37 -> inflate
-    3:3:com.facepos.poweronoff.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):39:39 -> inflate
-    4:4:com.facepos.poweronoff.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):41:41 -> inflate
-com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding -> com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding:
+    1:1:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater):31:31 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):37:37 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):39:39 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):41:41 -> inflate
+com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding -> com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding:
     1:7:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.LinearLayout,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView):39:45 -> <init>
-    1:1:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):76:76 -> bind
-    2:2:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):82:82 -> bind
-    3:3:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):88:88 -> bind
-    4:4:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):94:94 -> bind
-    5:5:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):100:100 -> bind
-    6:6:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):105:105 -> bind
-    7:8:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding bind(android.view.View):108:109 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):76:76 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):82:82 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):88:88 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):94:94 -> bind
+    5:5:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):100:100 -> bind
+    6:6:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):105:105 -> bind
+    7:8:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding bind(android.view.View):108:109 -> bind
     1:1:android.view.View getRoot():18:18 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():51:51 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater):56:56 -> inflate
-    2:2:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):62:62 -> inflate
-    3:3:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):64:64 -> inflate
-    4:4:com.facepos.poweronoff.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):66:66 -> inflate
-com.facepos.poweronoff.databinding.LayoutShutdownTipBinding -> com.facepos.poweronoff.databinding.LayoutShutdownTipBinding:
+    1:1:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater):56:56 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):62:62 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):64:64 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):66:66 -> inflate
+com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding -> com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding:
     1:8:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.LinearLayout,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView):42:49 -> <init>
-    1:1:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):80:80 -> bind
-    2:2:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):86:86 -> bind
-    3:3:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):92:92 -> bind
-    4:4:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):98:98 -> bind
-    5:5:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):104:104 -> bind
-    6:6:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):110:110 -> bind
-    7:7:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):115:115 -> bind
-    8:9:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding bind(android.view.View):118:119 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):80:80 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):86:86 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):92:92 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):98:98 -> bind
+    5:5:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):104:104 -> bind
+    6:6:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):110:110 -> bind
+    7:7:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):115:115 -> bind
+    8:9:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):118:119 -> bind
     1:1:android.view.View getRoot():18:18 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():55:55 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater):60:60 -> inflate
-    2:2:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):66:66 -> inflate
-    3:3:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):68:68 -> inflate
-    4:4:com.facepos.poweronoff.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):70:70 -> inflate
-com.facepos.poweronoff.databinding.LayoutTimePickerBinding -> com.facepos.poweronoff.databinding.LayoutTimePickerBinding:
+    1:1:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater):60:60 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):66:66 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):68:68 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):70:70 -> inflate
+com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding -> com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding:
     1:9:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.LinearLayout,android.widget.NumberPicker,android.widget.NumberPicker,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView):46:54 -> <init>
-    1:1:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):85:85 -> bind
-    2:2:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):91:91 -> bind
-    3:3:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):97:97 -> bind
-    4:4:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):103:103 -> bind
-    5:5:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):109:109 -> bind
-    6:6:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):115:115 -> bind
-    7:7:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):121:121 -> bind
-    8:8:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):126:126 -> bind
-    9:10:com.facepos.poweronoff.databinding.LayoutTimePickerBinding bind(android.view.View):129:130 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):85:85 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):91:91 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):97:97 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):103:103 -> bind
+    5:5:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):109:109 -> bind
+    6:6:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):115:115 -> bind
+    7:7:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):121:121 -> bind
+    8:8:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):126:126 -> bind
+    9:10:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding bind(android.view.View):129:130 -> bind
     1:1:android.view.View getRoot():19:19 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():60:60 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater):65:65 -> inflate
-    2:2:com.facepos.poweronoff.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):71:71 -> inflate
-    3:3:com.facepos.poweronoff.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):73:73 -> inflate
-    4:4:com.facepos.poweronoff.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):75:75 -> inflate
-com.facepos.poweronoff.databinding.TextlayoutBinding -> com.facepos.poweronoff.databinding.TextlayoutBinding:
+    1:1:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater):65:65 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):71:71 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):73:73 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):75:75 -> inflate
+com.facepos.poweronoff_test.databinding.TextlayoutBinding -> com.facepos.poweronoff_test.databinding.TextlayoutBinding:
     1:4:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.TextView,android.widget.TextView):28:31 -> <init>
-    1:1:com.facepos.poweronoff.databinding.TextlayoutBinding bind(android.view.View):62:62 -> bind
-    2:2:com.facepos.poweronoff.databinding.TextlayoutBinding bind(android.view.View):68:68 -> bind
-    3:3:com.facepos.poweronoff.databinding.TextlayoutBinding bind(android.view.View):73:73 -> bind
-    4:5:com.facepos.poweronoff.databinding.TextlayoutBinding bind(android.view.View):75:76 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.TextlayoutBinding bind(android.view.View):62:62 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.TextlayoutBinding bind(android.view.View):68:68 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.TextlayoutBinding bind(android.view.View):73:73 -> bind
+    4:5:com.facepos.poweronoff_test.databinding.TextlayoutBinding bind(android.view.View):75:76 -> bind
     1:1:android.view.View getRoot():17:17 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():37:37 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.TextlayoutBinding inflate(android.view.LayoutInflater):42:42 -> inflate
-    2:2:com.facepos.poweronoff.databinding.TextlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
-    3:3:com.facepos.poweronoff.databinding.TextlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
-    4:4:com.facepos.poweronoff.databinding.TextlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
-com.facepos.poweronoff.databinding.TitlelayoutBinding -> com.facepos.poweronoff.databinding.TitlelayoutBinding:
+    1:1:com.facepos.poweronoff_test.databinding.TextlayoutBinding inflate(android.view.LayoutInflater):42:42 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.TextlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.TextlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.TextlayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
+com.facepos.poweronoff_test.databinding.TitlelayoutBinding -> com.facepos.poweronoff_test.databinding.TitlelayoutBinding:
     1:4:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.TextView,android.widget.TextView):28:31 -> <init>
-    1:1:com.facepos.poweronoff.databinding.TitlelayoutBinding bind(android.view.View):62:62 -> bind
-    2:2:com.facepos.poweronoff.databinding.TitlelayoutBinding bind(android.view.View):68:68 -> bind
-    3:3:com.facepos.poweronoff.databinding.TitlelayoutBinding bind(android.view.View):73:73 -> bind
-    4:5:com.facepos.poweronoff.databinding.TitlelayoutBinding bind(android.view.View):75:76 -> bind
+    1:1:com.facepos.poweronoff_test.databinding.TitlelayoutBinding bind(android.view.View):62:62 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.TitlelayoutBinding bind(android.view.View):68:68 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.TitlelayoutBinding bind(android.view.View):73:73 -> bind
+    4:5:com.facepos.poweronoff_test.databinding.TitlelayoutBinding bind(android.view.View):75:76 -> bind
     1:1:android.view.View getRoot():17:17 -> getRoot
     2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():37:37 -> getRoot
-    1:1:com.facepos.poweronoff.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater):42:42 -> inflate
-    2:2:com.facepos.poweronoff.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
-    3:3:com.facepos.poweronoff.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
-    4:4:com.facepos.poweronoff.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
-com.facepos.poweronoff.fragment.-$$Lambda$AlarmFragment$HFS-TRvgAJ4BJZbdETeirvZqFTU -> com.facepos.poweronoff.fragment.a:
-    com.facepos.poweronoff.fragment.AlarmFragment f$0 -> a
+    1:1:com.facepos.poweronoff_test.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater):42:42 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):48:48 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):50:50 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.TitlelayoutBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):52:52 -> inflate
+com.facepos.poweronoff_test.fragment.-$$Lambda$AlarmFragment$aw9ogGR9Zga_N4lHRrdYopEyLNc -> com.facepos.poweronoff_test.fragment.a:
+    com.facepos.poweronoff_test.fragment.AlarmFragment f$0 -> a
     int f$1 -> b
-com.facepos.poweronoff.fragment.-$$Lambda$AlarmFragment$VAequhaLxfHfkvRoLhTlOfxPxj8 -> com.facepos.poweronoff.fragment.b:
-    com.facepos.poweronoff.fragment.AlarmFragment f$0 -> a
-com.facepos.poweronoff.fragment.-$$Lambda$AlarmFragment$VgHD6T_q5Tx1WspQVyFB6u3jhCc -> com.facepos.poweronoff.fragment.c:
-    com.facepos.poweronoff.fragment.AlarmFragment f$0 -> a
+com.facepos.poweronoff_test.fragment.-$$Lambda$AlarmFragment$ma90TYWxZmxKMb14MnzTeWIG75E -> com.facepos.poweronoff_test.fragment.b:
+    com.facepos.poweronoff_test.fragment.AlarmFragment f$0 -> a
+com.facepos.poweronoff_test.fragment.-$$Lambda$AlarmFragment$rnGEmFdbm5htPHgjpXMxlkeKEh8 -> com.facepos.poweronoff_test.fragment.c:
+    com.facepos.poweronoff_test.fragment.AlarmFragment f$0 -> a
+com.facepos.poweronoff_test.fragment.-$$Lambda$AlarmFragment$wQO0L5WwBe8wt3xvofVjYs5BSyk -> com.facepos.poweronoff_test.fragment.d:
+    com.facepos.poweronoff_test.fragment.AlarmFragment f$0 -> a
     int f$1 -> b
-com.facepos.poweronoff.fragment.-$$Lambda$AlarmFragment$jyuqy0ZGFj1OMRUmpzWTMPrE39s -> com.facepos.poweronoff.fragment.d:
-    com.facepos.poweronoff.fragment.AlarmFragment f$0 -> a
-com.facepos.poweronoff.fragment.-$$Lambda$MainFragment$ZUet8CYGjLE3CdI0c5FHjlar78Q -> com.facepos.poweronoff.fragment.e:
-    com.facepos.poweronoff.fragment.MainFragment f$0 -> a
-com.facepos.poweronoff.fragment.AlarmFragment -> com.facepos.poweronoff.fragment.AlarmFragment:
-    1:1:void <init>():48:48 -> <init>
-    2:4:void <init>():52:54 -> <init>
-    5:5:void <init>():56:56 -> <init>
-    6:6:void <init>():60:60 -> <init>
-    1:1:com.facepos.poweronoff.fragment.AlarmFragment$AlarmData access$000(com.facepos.poweronoff.fragment.AlarmFragment):48:48 -> access$000
-    1:1:void access$100(com.facepos.poweronoff.fragment.AlarmFragment):48:48 -> access$100
-    1:1:void access$200(com.facepos.poweronoff.fragment.AlarmFragment):48:48 -> access$200
-    1:1:void access$300(com.facepos.poweronoff.fragment.AlarmFragment):48:48 -> access$300
-    1:1:void lambda$initTitle$3(android.view.View):495:495 -> c
+com.facepos.poweronoff_test.fragment.-$$Lambda$MainFragment$56jG1O6GBZ0WeMeDIJ12wqfovsY -> com.facepos.poweronoff_test.fragment.e:
+    com.facepos.poweronoff_test.fragment.MainFragment f$0 -> a
+com.facepos.poweronoff_test.fragment.AlarmFragment -> com.facepos.poweronoff_test.fragment.AlarmFragment:
+    1:1:void <init>():56:56 -> <init>
+    2:4:void <init>():60:62 -> <init>
+    5:5:void <init>():64:64 -> <init>
+    6:6:void <init>():68:68 -> <init>
+    1:1:com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData access$000(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$000
+    1:1:void access$100(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$100
+    1:1:void access$200(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$200
+    1:1:void access$300(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$300
+    1:1:void lambda$initTitle$3(android.view.View):541:541 -> c
     void lambda$initTitle$3$AlarmFragment(android.view.View) -> d
-    1:3:void lambda$onClick$0(int,android.widget.TimePicker,int,int):173:175 -> e
-    4:8:void lambda$onClick$0(int,android.widget.TimePicker,int,int):178:182 -> e
+    1:3:void lambda$onClick$0(int,android.widget.TimePicker,int,int):185:187 -> e
+    4:8:void lambda$onClick$0(int,android.widget.TimePicker,int,int):190:194 -> e
     void lambda$onClick$0$AlarmFragment(int,android.widget.TimePicker,int,int) -> f
-    1:7:void freshSetUI():137:143 -> freshSetUI
-    8:9:void freshSetUI():145:146 -> freshSetUI
-    1:2:void freshWorkDays():294:295 -> freshWorkDays
-    1:6:void lambda$onClick$1(android.content.DialogInterface,int):186:191 -> g
+    1:7:void freshSetUI():145:151 -> freshSetUI
+    8:9:void freshSetUI():153:154 -> freshSetUI
+    1:2:void freshWorkDays():331:332 -> freshWorkDays
+    1:6:void lambda$onClick$1(android.content.DialogInterface,int):198:203 -> g
     void lambda$onClick$1$AlarmFragment(android.content.DialogInterface,int) -> h
-    1:3:void lambda$onClick$2(int,android.widget.TimePicker,int,int):204:206 -> i
-    4:8:void lambda$onClick$2(int,android.widget.TimePicker,int,int):209:213 -> i
-    1:4:void initAlarmData():300:303 -> initAlarmData
-    5:5:void initAlarmData():305:305 -> initAlarmData
-    6:7:void initAlarmData():307:308 -> initAlarmData
-    8:8:void initAlarmData():311:311 -> initAlarmData
-    9:10:void initAlarmData():314:315 -> initAlarmData
-    11:12:void initAlarmData():317:318 -> initAlarmData
-    13:14:void initAlarmData():320:321 -> initAlarmData
-    1:7:void initData():325:331 -> initData
-    1:4:com.xuexiang.xui.widget.actionbar.TitleBar initTitle():494:497 -> initTitle
-    1:1:void initViews():340:340 -> initViews
-    2:3:void initViews():342:343 -> initViews
-    4:5:void initViews():350:351 -> initViews
-    6:6:void initViews():373:373 -> initViews
-    7:7:void initViews():426:426 -> initViews
-    8:8:void initViews():428:428 -> initViews
+    1:3:void lambda$onClick$2(int,android.widget.TimePicker,int,int):216:218 -> i
+    4:8:void lambda$onClick$2(int,android.widget.TimePicker,int,int):221:225 -> i
+    1:4:void initAlarmData():337:340 -> initAlarmData
+    5:5:void initAlarmData():342:342 -> initAlarmData
+    6:7:void initAlarmData():344:345 -> initAlarmData
+    8:8:void initAlarmData():348:348 -> initAlarmData
+    9:10:void initAlarmData():351:352 -> initAlarmData
+    11:12:void initAlarmData():354:355 -> initAlarmData
+    13:14:void initAlarmData():357:358 -> initAlarmData
+    1:7:void initData():362:368 -> initData
+    1:4:com.xuexiang.xui.widget.actionbar.TitleBar initTitle():540:543 -> initTitle
+    1:1:void initViews():377:377 -> initViews
+    2:3:void initViews():379:380 -> initViews
+    4:5:void initViews():387:388 -> initViews
+    6:6:void initViews():410:410 -> initViews
+    7:7:void initViews():463:463 -> initViews
+    8:8:void initViews():465:465 -> initViews
     void lambda$onClick$2$AlarmFragment(int,android.widget.TimePicker,int,int) -> j
-    1:1:void onClick(android.view.View):156:156 -> onClick
-    2:2:void onClick(android.view.View):220:220 -> onClick
-    3:10:void onClick(android.view.View):222:229 -> onClick
-    11:13:void onClick(android.view.View):231:233 -> onClick
-    14:14:void onClick(android.view.View):235:235 -> onClick
-    15:16:void onClick(android.view.View):237:238 -> onClick
-    17:17:void onClick(android.view.View):240:240 -> onClick
-    18:18:void onClick(android.view.View):242:242 -> onClick
-    19:24:void onClick(android.view.View):158:163 -> onClick
-    25:28:void onClick(android.view.View):200:203 -> onClick
-    29:30:void onClick(android.view.View):216:217 -> onClick
-    31:33:void onClick(android.view.View):168:170 -> onClick
-    34:34:void onClick(android.view.View):172:172 -> onClick
-    35:35:void onClick(android.view.View):185:185 -> onClick
-    36:37:void onClick(android.view.View):195:196 -> onClick
-    1:1:void onExit():556:556 -> onExit
-    1:1:boolean onKeyDown(int,android.view.KeyEvent):540:540 -> onKeyDown
-    1:2:void onRetry():547:548 -> onRetry
-    3:3:void onRetry():550:550 -> onRetry
-    1:1:void requestPowerOff():484:484 -> requestPowerOff
-    1:1:void requestPowerOn():489:489 -> requestPowerOn
-    1:4:void saveSet():70:73 -> saveSet
-    5:8:void saveSet():75:78 -> saveSet
-    9:9:void saveSet():80:80 -> saveSet
-    1:1:void send2AppStore():93:93 -> send2AppStore
-    2:8:void send2AppStore():95:95 -> send2AppStore
-    1:2:void sendAllRequest():85:86 -> sendAllRequest
-    3:3:void sendAllRequest():88:88 -> sendAllRequest
-    1:2:void setBootTimeUI():262:263 -> setBootTimeUI
-    3:5:void setBootTimeUI():265:267 -> setBootTimeUI
-    6:6:void setBootTimeUI():269:269 -> setBootTimeUI
-    1:2:void setShutdownTimeUI():251:252 -> setShutdownTimeUI
-    3:5:void setShutdownTimeUI():254:256 -> setShutdownTimeUI
-    1:4:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):439:442 -> setTimerPickDialog
-    5:8:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):444:447 -> setTimerPickDialog
-    9:9:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):449:449 -> setTimerPickDialog
-    10:12:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):451:453 -> setTimerPickDialog
-    13:13:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):455:455 -> setTimerPickDialog
-    14:14:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):457:457 -> setTimerPickDialog
-    15:18:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):459:462 -> setTimerPickDialog
-    19:21:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):465:467 -> setTimerPickDialog
-    1:1:void setWeeksUI():275:275 -> setWeeksUI
-    2:4:void setWeeksUI():280:282 -> setWeeksUI
-    1:2:boolean settingCheck():106:107 -> settingCheck
-    3:4:boolean settingCheck():114:115 -> settingCheck
-    5:5:boolean settingCheck():119:119 -> settingCheck
-    1:2:boolean spaceTimeShort():125:126 -> spaceTimeShort
-    3:3:boolean spaceTimeShort():128:128 -> spaceTimeShort
-    1:1:void toast(java.lang.String):151:151 -> toast
-    1:1:androidx.viewbinding.ViewBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):47:47 -> viewBindingInflate
-    2:2:com.facepos.poweronoff.databinding.FragmentAlarm2Binding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):64:64 -> viewBindingInflate
-com.facepos.poweronoff.fragment.AlarmFragment$1 -> com.facepos.poweronoff.fragment.AlarmFragment$1:
-    1:3:void <init>(com.facepos.poweronoff.fragment.AlarmFragment):373:375 -> <init>
-    1:4:boolean onTouch(android.view.View,android.view.MotionEvent):394:397 -> onTouch
-    5:14:boolean onTouch(android.view.View,android.view.MotionEvent):405:414 -> onTouch
-com.facepos.poweronoff.fragment.AlarmFragment$AlarmData -> com.facepos.poweronoff.fragment.AlarmFragment$AlarmData:
-    1:1:void <init>():576:576 -> <init>
-    2:2:void <init>():562:562 -> <init>
-    3:3:void <init>(int,int,int):579:579 -> <init>
-    4:4:void <init>(int,int,int):562:562 -> <init>
-    5:7:void <init>(int,int,int):580:582 -> <init>
-    1:1:int getBootTime():618:618 -> getBootTime
-    1:1:int getCycle():602:602 -> getCycle
-    1:1:java.util.TreeSet getCycleSet():594:594 -> getCycleSet
-    1:1:int getShutdownTime():610:610 -> getShutdownTime
-    1:1:boolean isSetted():586:586 -> isSetted
-    1:1:void setBootTime(int):622:622 -> setBootTime
-    1:1:void setCycle(int):606:606 -> setCycle
-    1:1:void setCycleSet(java.util.TreeSet):598:598 -> setCycleSet
-    1:1:void setSetted(boolean):590:590 -> setSetted
-    1:1:void setShutdownTime(int):614:614 -> setShutdownTime
-com.facepos.poweronoff.fragment.EmptyFragment -> com.facepos.poweronoff.fragment.EmptyFragment:
+    1:1:void onClick(android.view.View):164:164 -> onClick
+    2:2:void onClick(android.view.View):232:232 -> onClick
+    3:10:void onClick(android.view.View):234:241 -> onClick
+    11:13:void onClick(android.view.View):243:245 -> onClick
+    14:14:void onClick(android.view.View):247:247 -> onClick
+    15:16:void onClick(android.view.View):249:250 -> onClick
+    17:17:void onClick(android.view.View):252:252 -> onClick
+    18:18:void onClick(android.view.View):254:254 -> onClick
+    19:24:void onClick(android.view.View):166:171 -> onClick
+    25:28:void onClick(android.view.View):212:215 -> onClick
+    29:30:void onClick(android.view.View):228:229 -> onClick
+    31:33:void onClick(android.view.View):180:182 -> onClick
+    34:34:void onClick(android.view.View):184:184 -> onClick
+    35:35:void onClick(android.view.View):197:197 -> onClick
+    36:37:void onClick(android.view.View):207:208 -> onClick
+    1:1:void onExit():603:603 -> onExit
+    1:1:boolean onKeyDown(int,android.view.KeyEvent):587:587 -> onKeyDown
+    1:2:void onRetry():594:595 -> onRetry
+    3:3:void onRetry():597:597 -> onRetry
+    1:1:void requestPowerOff():530:530 -> requestPowerOff
+    1:1:void requestPowerOn():535:535 -> requestPowerOn
+    1:4:void saveSet():78:81 -> saveSet
+    5:8:void saveSet():83:86 -> saveSet
+    9:9:void saveSet():88:88 -> saveSet
+    1:1:void send2AppStore():101:101 -> send2AppStore
+    2:8:void send2AppStore():103:103 -> send2AppStore
+    1:2:void sendAllRequest():93:94 -> sendAllRequest
+    3:3:void sendAllRequest():96:96 -> sendAllRequest
+    1:2:void setBootTimeUI():299:300 -> setBootTimeUI
+    3:5:void setBootTimeUI():302:304 -> setBootTimeUI
+    6:6:void setBootTimeUI():306:306 -> setBootTimeUI
+    1:2:void setShutdownTimeUI():288:289 -> setShutdownTimeUI
+    3:5:void setShutdownTimeUI():291:293 -> setShutdownTimeUI
+    1:4:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):476:479 -> setTimerPickDialog
+    5:8:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):481:484 -> setTimerPickDialog
+    9:9:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):486:486 -> setTimerPickDialog
+    10:12:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):488:490 -> setTimerPickDialog
+    13:13:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):492:492 -> setTimerPickDialog
+    14:14:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):494:494 -> setTimerPickDialog
+    15:18:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):496:499 -> setTimerPickDialog
+    19:19:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):502:502 -> setTimerPickDialog
+    20:20:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):504:504 -> setTimerPickDialog
+    1:1:void setWeeksUI():312:312 -> setWeeksUI
+    2:4:void setWeeksUI():317:319 -> setWeeksUI
+    1:2:boolean settingCheck():114:115 -> settingCheck
+    3:4:boolean settingCheck():122:123 -> settingCheck
+    5:5:boolean settingCheck():127:127 -> settingCheck
+    1:3:void showShutdownCountdownDialog():264:266 -> showShutdownCountdownDialog
+    4:5:void showShutdownCountdownDialog():269:270 -> showShutdownCountdownDialog
+    6:6:void showShutdownCountdownDialog():272:272 -> showShutdownCountdownDialog
+    7:12:void showShutdownCountdownDialog():274:279 -> showShutdownCountdownDialog
+    13:15:void showShutdownCountdownDialog():281:283 -> showShutdownCountdownDialog
+    1:2:boolean spaceTimeShort():133:134 -> spaceTimeShort
+    3:3:boolean spaceTimeShort():136:136 -> spaceTimeShort
+    1:1:void toast(java.lang.String):159:159 -> toast
+    1:1:androidx.viewbinding.ViewBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):55:55 -> viewBindingInflate
+    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):72:72 -> viewBindingInflate
+com.facepos.poweronoff_test.fragment.AlarmFragment$1 -> com.facepos.poweronoff_test.fragment.AlarmFragment$1:
+    1:3:void <init>(com.facepos.poweronoff_test.fragment.AlarmFragment):410:412 -> <init>
+    1:4:boolean onTouch(android.view.View,android.view.MotionEvent):431:434 -> onTouch
+    5:14:boolean onTouch(android.view.View,android.view.MotionEvent):442:451 -> onTouch
+com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData -> com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData:
+    1:1:void <init>():623:623 -> <init>
+    2:2:void <init>():609:609 -> <init>
+    3:3:void <init>(int,int,int):626:626 -> <init>
+    4:4:void <init>(int,int,int):609:609 -> <init>
+    5:7:void <init>(int,int,int):627:629 -> <init>
+    1:1:int getBootTime():665:665 -> getBootTime
+    1:1:int getCycle():649:649 -> getCycle
+    1:1:java.util.TreeSet getCycleSet():641:641 -> getCycleSet
+    1:1:int getShutdownTime():657:657 -> getShutdownTime
+    1:1:boolean isSetted():633:633 -> isSetted
+    1:1:void setBootTime(int):669:669 -> setBootTime
+    1:1:void setCycle(int):653:653 -> setCycle
+    1:1:void setCycleSet(java.util.TreeSet):645:645 -> setCycleSet
+    1:1:void setSetted(boolean):637:637 -> setSetted
+    1:1:void setShutdownTime(int):661:661 -> setShutdownTime
+com.facepos.poweronoff_test.fragment.EmptyFragment -> com.facepos.poweronoff_test.fragment.EmptyFragment:
     1:1:void <init>():18:18 -> <init>
     1:1:androidx.viewbinding.ViewBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):17:17 -> viewBindingInflate
-    2:2:com.facepos.poweronoff.databinding.FragmentEmptyBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):23:23 -> viewBindingInflate
-com.facepos.poweronoff.fragment.FragmentAlarm -> com.facepos.poweronoff.fragment.FragmentAlarm:
+    2:2:com.facepos.poweronoff_test.databinding.FragmentEmptyBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):23:23 -> viewBindingInflate
+com.facepos.poweronoff_test.fragment.FragmentAlarm -> com.facepos.poweronoff_test.fragment.FragmentAlarm:
     1:1:void <init>():35:35 -> <init>
     1:5:void initViewAndTest():64:68 -> initViewAndTest
     1:1:void onActivityCreated(android.os.Bundle):56:56 -> onActivityCreated
     2:3:void onActivityCreated(android.os.Bundle):58:59 -> onActivityCreated
     1:1:void onClick(android.view.View):73:73 -> onClick
     1:1:android.view.View onCreateView(android.view.LayoutInflater,android.view.ViewGroup,android.os.Bundle):51:51 -> onCreateView
-com.facepos.poweronoff.fragment.FragmentAlarm$MyHandler -> com.facepos.poweronoff.fragment.FragmentAlarm$MyHandler:
-    1:1:void <init>(com.facepos.poweronoff.fragment.FragmentAlarm):79:79 -> <init>
+com.facepos.poweronoff_test.fragment.FragmentAlarm$MyHandler -> com.facepos.poweronoff_test.fragment.FragmentAlarm$MyHandler:
+    1:1:void <init>(com.facepos.poweronoff_test.fragment.FragmentAlarm):79:79 -> <init>
     1:2:void handleMessage(android.os.Message):82:83 -> handleMessage
-com.facepos.poweronoff.fragment.MainFragment -> com.facepos.poweronoff.fragment.MainFragment:
-    1:1:void <init>():22:22 -> <init>
-    1:1:void lambda$initTitle$0(android.view.View):46:46 -> a
+com.facepos.poweronoff_test.fragment.MainFragment -> com.facepos.poweronoff_test.fragment.MainFragment:
+    1:1:void <init>():19:19 -> <init>
+    1:1:void lambda$initTitle$0(android.view.View):43:43 -> a
     void lambda$initTitle$0$MainFragment(android.view.View) -> c
-    1:2:void initPage():39:40 -> initPage
-    1:1:com.xuexiang.xui.widget.actionbar.TitleBar initTitle():46:46 -> initTitle
-    1:1:void initViews():34:34 -> initViews
-    1:1:void onExit():68:68 -> onExit
-    1:1:boolean onKeyDown(int,android.view.KeyEvent):56:56 -> onKeyDown
-    1:1:void onRetry():63:63 -> onRetry
-com.facepos.poweronoff.receiver.-$$Lambda$TimerPowerReceiver$Glri4x3dhIEJgbwz31D9s0KQgd0 -> com.facepos.poweronoff.receiver.a:
-    com.facepos.poweronoff.receiver.TimerPowerReceiver f$0 -> a
-    android.content.Context f$2 -> c
-    android.app.AlertDialog f$1 -> b
-com.facepos.poweronoff.receiver.-$$Lambda$TimerPowerReceiver$KkdWmSn9HutOv2i5CLVJPpGKhFg -> com.facepos.poweronoff.receiver.b:
+    1:2:void initPage():36:37 -> initPage
+    1:1:com.xuexiang.xui.widget.actionbar.TitleBar initTitle():43:43 -> initTitle
+    1:1:void initViews():31:31 -> initViews
+    1:1:void onExit():65:65 -> onExit
+    1:1:boolean onKeyDown(int,android.view.KeyEvent):53:53 -> onKeyDown
+    1:1:void onRetry():60:60 -> onRetry
+com.facepos.poweronoff_test.receiver.-$$Lambda$TimerPowerReceiver$AT8QuYJDA15jmsESG4HOSkhhHU0 -> com.facepos.poweronoff_test.receiver.a:
+    androidx.appcompat.app.AlertDialog f$0 -> a
     android.content.Context f$1 -> b
-    android.app.AlertDialog f$0 -> a
-com.facepos.poweronoff.receiver.-$$Lambda$TimerPowerReceiver$jEWzRu3PZEKVShtm-SfD6A1rmqc -> com.facepos.poweronoff.receiver.c:
-    com.facepos.poweronoff.receiver.TimerPowerReceiver f$0 -> a
+com.facepos.poweronoff_test.receiver.-$$Lambda$TimerPowerReceiver$MNX94A13ZIY0Hm0YC8RklwOLOoo -> com.facepos.poweronoff_test.receiver.b:
+    com.facepos.poweronoff_test.receiver.TimerPowerReceiver f$0 -> a
+com.facepos.poweronoff_test.receiver.-$$Lambda$TimerPowerReceiver$ROvirKAwPJaQ84l-fV6S26xpob8 -> com.facepos.poweronoff_test.receiver.c:
+    androidx.appcompat.app.AlertDialog f$1 -> b
+    com.facepos.poweronoff_test.receiver.TimerPowerReceiver f$0 -> a
     android.content.Context f$2 -> c
-    android.app.AlertDialog f$1 -> b
-com.facepos.poweronoff.receiver.-$$Lambda$TimerPowerReceiver$nPkpxDc2DAai7ihLYkG0bUmN338 -> com.facepos.poweronoff.receiver.d:
+com.facepos.poweronoff_test.receiver.-$$Lambda$TimerPowerReceiver$pKwCliUPBBZ9ryH2ijqV2xjFNWU -> com.facepos.poweronoff_test.receiver.d:
+    androidx.appcompat.app.AlertDialog f$1 -> b
+    com.facepos.poweronoff_test.receiver.TimerPowerReceiver f$0 -> a
+    android.content.Context f$2 -> c
+com.facepos.poweronoff_test.receiver.-$$Lambda$TimerPowerReceiver$yEqA04dq4vJtYe-GhVkOjX_7njs -> com.facepos.poweronoff_test.receiver.e:
+    androidx.appcompat.app.AlertDialog f$1 -> b
+    com.facepos.poweronoff_test.receiver.TimerPowerReceiver f$0 -> a
+    android.content.Context f$2 -> c
+com.facepos.poweronoff_test.receiver.-$$Lambda$TimerPowerReceiver$yxqqcQTU9zZBV9WqrHtkklUHMxo -> com.facepos.poweronoff_test.receiver.f:
+    androidx.appcompat.app.AlertDialog f$0 -> a
     android.content.Context f$1 -> b
-    android.app.AlertDialog f$0 -> a
-com.facepos.poweronoff.receiver.-$$Lambda$TimerPowerReceiver$t-Rki0qFywGB56bnvzOSoD8p7w4 -> com.facepos.poweronoff.receiver.e:
-    com.facepos.poweronoff.receiver.TimerPowerReceiver f$0 -> a
-com.facepos.poweronoff.receiver.-$$Lambda$TimerPowerReceiver$v0PyvXICsf_ObyImJ6gLFjK-6H0 -> com.facepos.poweronoff.receiver.f:
-    com.facepos.poweronoff.receiver.TimerPowerReceiver f$0 -> a
-    android.content.Context f$2 -> c
-    android.app.AlertDialog f$1 -> b
-com.facepos.poweronoff.receiver.TimerPowerReceiver -> com.facepos.poweronoff.receiver.TimerPowerReceiver:
-    1:1:void <init>():58:58 -> <init>
-    2:2:void <init>():219:219 -> <init>
-    1:4:void PowerOn(android.content.Context,boolean):376:379 -> PowerOn
-    5:7:void PowerOn(android.content.Context,boolean):381:383 -> PowerOn
-    8:23:void PowerOn(android.content.Context,boolean):385:400 -> PowerOn
-    24:24:void PowerOn(android.content.Context,boolean):403:403 -> PowerOn
-    25:25:void PowerOn(android.content.Context,boolean):405:405 -> PowerOn
-    26:27:void PowerOn(android.content.Context,boolean):412:413 -> PowerOn
-    28:29:void PowerOn(android.content.Context,boolean):418:419 -> PowerOn
-    30:30:void PowerOn(android.content.Context,boolean):423:423 -> PowerOn
-    31:31:void PowerOn(android.content.Context,boolean):435:435 -> PowerOn
-    32:33:void PowerOn(android.content.Context,boolean):437:438 -> PowerOn
-    34:34:void PowerOn(android.content.Context,boolean):444:444 -> PowerOn
-    35:40:void PowerOn(android.content.Context,boolean):448:453 -> PowerOn
-    41:41:void PowerOn(android.content.Context,boolean):455:455 -> PowerOn
-    42:43:void PowerOn(android.content.Context,boolean):459:460 -> PowerOn
-    44:44:void PowerOn(android.content.Context,boolean):462:462 -> PowerOn
-    45:49:void PowerOn(android.content.Context,boolean):466:470 -> PowerOn
-    50:50:void PowerOn(android.content.Context,boolean):482:482 -> PowerOn
-    1:3:void ShutDown(android.content.Context,boolean):285:287 -> ShutDown
-    4:6:void ShutDown(android.content.Context,boolean):289:291 -> ShutDown
-    7:10:void ShutDown(android.content.Context,boolean):294:297 -> ShutDown
-    11:15:void ShutDown(android.content.Context,boolean):300:304 -> ShutDown
-    16:16:void ShutDown(android.content.Context,boolean):307:307 -> ShutDown
-    17:17:void ShutDown(android.content.Context,boolean):316:316 -> ShutDown
-    18:18:void ShutDown(android.content.Context,boolean):321:321 -> ShutDown
-    19:19:void ShutDown(android.content.Context,boolean):325:325 -> ShutDown
-    20:22:void ShutDown(android.content.Context,boolean):328:330 -> ShutDown
-    23:24:void ShutDown(android.content.Context,boolean):332:333 -> ShutDown
-    25:25:void ShutDown(android.content.Context,boolean):335:335 -> ShutDown
-    26:30:void ShutDown(android.content.Context,boolean):339:343 -> ShutDown
-    31:31:void ShutDown(android.content.Context,boolean):357:357 -> ShutDown
-    32:34:void ShutDown(android.content.Context,boolean):360:362 -> ShutDown
-    35:36:void ShutDown(android.content.Context,boolean):364:365 -> ShutDown
-    37:37:void ShutDown(android.content.Context,boolean):367:367 -> ShutDown
-    1:1:void lambda$dialog2Client$0(android.app.AlertDialog,android.content.Context,android.view.View):179:179 -> a
-    2:2:void lambda$dialog2Client$0(android.app.AlertDialog,android.content.Context,android.view.View):181:181 -> a
-    1:1:void access$000(com.facepos.poweronoff.receiver.TimerPowerReceiver,android.content.Context):58:58 -> access$000
-    1:2:void lambda$dialog2Client$1(android.app.AlertDialog,android.content.Context,android.view.View):184:185 -> b
-    1:2:void lambda$dialog2Client$2(android.content.DialogInterface):189:190 -> c
-    1:1:boolean checkNotSet():157:157 -> checkNotSet
-    2:4:boolean checkNotSet():161:163 -> checkNotSet
+com.facepos.poweronoff_test.receiver.RebootReceiver -> com.facepos.poweronoff_test.receiver.RebootReceiver:
+    1:1:void <init>():9:9 -> <init>
+    1:1:void onReceive(android.content.Context,android.content.Intent):17:17 -> onReceive
+    2:3:void onReceive(android.content.Context,android.content.Intent):19:20 -> onReceive
+    4:6:void onReceive(android.content.Context,android.content.Intent):23:25 -> onReceive
+    7:8:void onReceive(android.content.Context,android.content.Intent):28:29 -> onReceive
+com.facepos.poweronoff_test.receiver.TimerPowerReceiver -> com.facepos.poweronoff_test.receiver.TimerPowerReceiver:
+    1:1:void <init>():60:60 -> <init>
+    2:2:void <init>():247:247 -> <init>
+    1:4:void PowerOn(android.content.Context,boolean):417:420 -> PowerOn
+    5:7:void PowerOn(android.content.Context,boolean):422:424 -> PowerOn
+    8:23:void PowerOn(android.content.Context,boolean):426:441 -> PowerOn
+    24:24:void PowerOn(android.content.Context,boolean):444:444 -> PowerOn
+    25:25:void PowerOn(android.content.Context,boolean):446:446 -> PowerOn
+    26:27:void PowerOn(android.content.Context,boolean):453:454 -> PowerOn
+    28:29:void PowerOn(android.content.Context,boolean):459:460 -> PowerOn
+    30:30:void PowerOn(android.content.Context,boolean):464:464 -> PowerOn
+    31:31:void PowerOn(android.content.Context,boolean):476:476 -> PowerOn
+    32:33:void PowerOn(android.content.Context,boolean):478:479 -> PowerOn
+    34:34:void PowerOn(android.content.Context,boolean):485:485 -> PowerOn
+    35:40:void PowerOn(android.content.Context,boolean):489:494 -> PowerOn
+    41:41:void PowerOn(android.content.Context,boolean):496:496 -> PowerOn
+    42:43:void PowerOn(android.content.Context,boolean):500:501 -> PowerOn
+    44:44:void PowerOn(android.content.Context,boolean):503:503 -> PowerOn
+    45:49:void PowerOn(android.content.Context,boolean):507:511 -> PowerOn
+    50:50:void PowerOn(android.content.Context,boolean):523:523 -> PowerOn
+    1:3:void ShutDown(android.content.Context,boolean):326:328 -> ShutDown
+    4:6:void ShutDown(android.content.Context,boolean):330:332 -> ShutDown
+    7:10:void ShutDown(android.content.Context,boolean):335:338 -> ShutDown
+    11:15:void ShutDown(android.content.Context,boolean):341:345 -> ShutDown
+    16:16:void ShutDown(android.content.Context,boolean):348:348 -> ShutDown
+    17:17:void ShutDown(android.content.Context,boolean):357:357 -> ShutDown
+    18:18:void ShutDown(android.content.Context,boolean):362:362 -> ShutDown
+    19:19:void ShutDown(android.content.Context,boolean):366:366 -> ShutDown
+    20:22:void ShutDown(android.content.Context,boolean):369:371 -> ShutDown
+    23:24:void ShutDown(android.content.Context,boolean):373:374 -> ShutDown
+    25:25:void ShutDown(android.content.Context,boolean):376:376 -> ShutDown
+    26:30:void ShutDown(android.content.Context,boolean):380:384 -> ShutDown
+    31:31:void ShutDown(android.content.Context,boolean):398:398 -> ShutDown
+    32:34:void ShutDown(android.content.Context,boolean):401:403 -> ShutDown
+    35:36:void ShutDown(android.content.Context,boolean):405:406 -> ShutDown
+    37:37:void ShutDown(android.content.Context,boolean):408:408 -> ShutDown
+    1:1:void lambda$dialog2Client$0(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):207:207 -> a
+    2:2:void lambda$dialog2Client$0(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):209:209 -> a
+    1:1:void access$000(com.facepos.poweronoff_test.receiver.TimerPowerReceiver,android.content.Context):60:60 -> access$000
+    1:2:void lambda$dialog2Client$1(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):212:213 -> b
+    1:2:void lambda$dialog2Client$2(android.content.DialogInterface):217:218 -> c
+    1:1:boolean checkNotSet():185:185 -> checkNotSet
+    2:4:boolean checkNotSet():189:191 -> checkNotSet
     void lambda$dialog2Client$2$TimerPowerReceiver(android.content.DialogInterface) -> d
-    1:1:void dialog2Client(android.content.Context):171:171 -> dialog2Client
-    2:6:void dialog2Client(android.content.Context):174:178 -> dialog2Client
-    7:7:void dialog2Client(android.content.Context):183:183 -> dialog2Client
-    8:9:void dialog2Client(android.content.Context):187:188 -> dialog2Client
-    10:10:void dialog2Client(android.content.Context):192:192 -> dialog2Client
-    1:3:void lambda$initDialog$3(android.app.AlertDialog,android.content.Context,android.view.View):234:236 -> e
-    4:5:void lambda$initDialog$3(android.app.AlertDialog,android.content.Context,android.view.View):238:239 -> e
-    void lambda$initDialog$3$TimerPowerReceiver(android.app.AlertDialog,android.content.Context,android.view.View) -> f
-    1:3:void lambda$initDialog$4(android.app.AlertDialog,android.content.Context,android.view.View):242:244 -> g
-    4:5:void lambda$initDialog$4(android.app.AlertDialog,android.content.Context,android.view.View):246:247 -> g
-    6:6:void lambda$initDialog$4(android.app.AlertDialog,android.content.Context,android.view.View):249:249 -> g
-    void lambda$initDialog$4$TimerPowerReceiver(android.app.AlertDialog,android.content.Context,android.view.View) -> h
-    1:3:void lambda$initDialog$5(android.app.AlertDialog,android.content.Context,android.view.View):254:256 -> i
-    4:5:void lambda$initDialog$5(android.app.AlertDialog,android.content.Context,android.view.View):258:259 -> i
-    1:3:void initDialog(android.content.Context):223:225 -> initDialog
-    4:8:void initDialog(android.content.Context):227:231 -> initDialog
-    9:9:void initDialog(android.content.Context):233:233 -> initDialog
-    10:10:void initDialog(android.content.Context):241:241 -> initDialog
-    11:11:void initDialog(android.content.Context):253:253 -> initDialog
-    12:12:void initDialog(android.content.Context):263:263 -> initDialog
-    13:15:void initDialog(android.content.Context):275:277 -> initDialog
-    void lambda$initDialog$5$TimerPowerReceiver(android.app.AlertDialog,android.content.Context,android.view.View) -> j
-    1:1:void off(android.content.Context):207:207 -> off
-    1:2:void onReceive(android.content.Context,android.content.Intent):70:71 -> onReceive
-    3:5:void onReceive(android.content.Context,android.content.Intent):74:76 -> onReceive
-    6:7:void onReceive(android.content.Context,android.content.Intent):78:79 -> onReceive
-    8:8:void onReceive(android.content.Context,android.content.Intent):81:81 -> onReceive
-    9:10:void onReceive(android.content.Context,android.content.Intent):83:84 -> onReceive
-    11:11:void onReceive(android.content.Context,android.content.Intent):86:86 -> onReceive
-    12:12:void onReceive(android.content.Context,android.content.Intent):88:88 -> onReceive
-    13:15:void onReceive(android.content.Context,android.content.Intent):90:92 -> onReceive
-    16:17:void onReceive(android.content.Context,android.content.Intent):94:95 -> onReceive
-    18:18:void onReceive(android.content.Context,android.content.Intent):97:97 -> onReceive
-    19:21:void onReceive(android.content.Context,android.content.Intent):99:101 -> onReceive
-    22:23:void onReceive(android.content.Context,android.content.Intent):104:105 -> onReceive
-    24:25:void onReceive(android.content.Context,android.content.Intent):108:109 -> onReceive
-    26:29:void onReceive(android.content.Context,android.content.Intent):111:114 -> onReceive
-    30:37:void onReceive(android.content.Context,android.content.Intent):116:123 -> onReceive
-    38:42:void onReceive(android.content.Context,android.content.Intent):125:129 -> onReceive
-    43:44:void onReceive(android.content.Context,android.content.Intent):131:132 -> onReceive
-    45:45:void onReceive(android.content.Context,android.content.Intent):134:134 -> onReceive
-    46:48:void onReceive(android.content.Context,android.content.Intent):137:139 -> onReceive
-    49:50:void onReceive(android.content.Context,android.content.Intent):141:142 -> onReceive
-    51:51:void onReceive(android.content.Context,android.content.Intent):144:144 -> onReceive
-    52:53:void onReceive(android.content.Context,android.content.Intent):147:148 -> onReceive
-    54:54:void onReceive(android.content.Context,android.content.Intent):150:150 -> onReceive
-    1:1:void sendOffBroadcast(android.content.Context,boolean):495:495 -> sendOffBroadcast
-    1:1:void sendOnBroadcast(android.content.Context,boolean):505:505 -> sendOnBroadcast
-    1:2:void timedSetAlarm(long):508:509 -> timedSetAlarm
-    3:4:void timedSetAlarm(long):516:517 -> timedSetAlarm
-    5:5:void timedSetAlarm(long):519:519 -> timedSetAlarm
-com.facepos.poweronoff.receiver.TimerPowerReceiver$1 -> com.facepos.poweronoff.receiver.TimerPowerReceiver$1:
-    1:1:void <init>(com.facepos.poweronoff.receiver.TimerPowerReceiver,long,long,android.widget.TextView,android.content.Context,android.app.AlertDialog):263:263 -> <init>
-    1:2:void onFinish():271:272 -> onFinish
-    1:1:void onTick(long):266:266 -> onTick
-com.facepos.poweronoff.utils.-$$Lambda$TimePickerUtils$u-2t0TnYtGLJ0G9wQPuVE9aiH58 -> com.facepos.poweronoff.utils.a:
-    com.facepos.poweronoff.utils.-$$Lambda$TimePickerUtils$u-2t0TnYtGLJ0G9wQPuVE9aiH58 INSTANCE -> a
-com.facepos.poweronoff.utils.AlarmConstant -> com.facepos.poweronoff.utils.AlarmConstant:
+    1:1:void dialog2Client(android.content.Context):199:199 -> dialog2Client
+    2:6:void dialog2Client(android.content.Context):202:206 -> dialog2Client
+    7:7:void dialog2Client(android.content.Context):211:211 -> dialog2Client
+    8:9:void dialog2Client(android.content.Context):215:216 -> dialog2Client
+    10:10:void dialog2Client(android.content.Context):220:220 -> dialog2Client
+    1:3:void lambda$initDialog$3(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):269:271 -> e
+    4:5:void lambda$initDialog$3(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):273:274 -> e
+    void lambda$initDialog$3$TimerPowerReceiver(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View) -> f
+    1:3:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):277:279 -> g
+    4:5:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):281:282 -> g
+    6:6:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):284:284 -> g
+    void lambda$initDialog$4$TimerPowerReceiver(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View) -> h
+    1:3:void lambda$initDialog$5(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):289:291 -> i
+    4:5:void lambda$initDialog$5(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):293:294 -> i
+    1:3:void initDialog(android.content.Context):251:253 -> initDialog
+    4:5:void initDialog(android.content.Context):256:257 -> initDialog
+    6:6:void initDialog(android.content.Context):259:259 -> initDialog
+    7:12:void initDialog(android.content.Context):261:266 -> initDialog
+    13:13:void initDialog(android.content.Context):268:268 -> initDialog
+    14:14:void initDialog(android.content.Context):276:276 -> initDialog
+    15:15:void initDialog(android.content.Context):288:288 -> initDialog
+    16:16:void initDialog(android.content.Context):298:298 -> initDialog
+    17:17:void initDialog(android.content.Context):310:310 -> initDialog
+    18:20:void initDialog(android.content.Context):312:314 -> initDialog
+    21:21:void initDialog(android.content.Context):316:316 -> initDialog
+    void lambda$initDialog$5$TimerPowerReceiver(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View) -> j
+    1:1:void off(android.content.Context):235:235 -> off
+    1:2:void onReceive(android.content.Context,android.content.Intent):72:73 -> onReceive
+    3:5:void onReceive(android.content.Context,android.content.Intent):76:78 -> onReceive
+    6:7:void onReceive(android.content.Context,android.content.Intent):80:81 -> onReceive
+    8:8:void onReceive(android.content.Context,android.content.Intent):83:83 -> onReceive
+    9:10:void onReceive(android.content.Context,android.content.Intent):85:86 -> onReceive
+    11:11:void onReceive(android.content.Context,android.content.Intent):88:88 -> onReceive
+    12:12:void onReceive(android.content.Context,android.content.Intent):90:90 -> onReceive
+    13:15:void onReceive(android.content.Context,android.content.Intent):92:94 -> onReceive
+    16:17:void onReceive(android.content.Context,android.content.Intent):96:97 -> onReceive
+    18:18:void onReceive(android.content.Context,android.content.Intent):99:99 -> onReceive
+    19:21:void onReceive(android.content.Context,android.content.Intent):101:103 -> onReceive
+    22:23:void onReceive(android.content.Context,android.content.Intent):106:107 -> onReceive
+    24:25:void onReceive(android.content.Context,android.content.Intent):110:111 -> onReceive
+    26:29:void onReceive(android.content.Context,android.content.Intent):113:116 -> onReceive
+    30:33:void onReceive(android.content.Context,android.content.Intent):118:121 -> onReceive
+    34:37:void onReceive(android.content.Context,android.content.Intent):123:126 -> onReceive
+    38:43:void onReceive(android.content.Context,android.content.Intent):129:134 -> onReceive
+    44:45:void onReceive(android.content.Context,android.content.Intent):136:137 -> onReceive
+    46:46:void onReceive(android.content.Context,android.content.Intent):139:139 -> onReceive
+    47:49:void onReceive(android.content.Context,android.content.Intent):142:144 -> onReceive
+    50:51:void onReceive(android.content.Context,android.content.Intent):146:147 -> onReceive
+    52:52:void onReceive(android.content.Context,android.content.Intent):149:149 -> onReceive
+    53:54:void onReceive(android.content.Context,android.content.Intent):152:153 -> onReceive
+    55:55:void onReceive(android.content.Context,android.content.Intent):155:155 -> onReceive
+    56:59:void onReceive(android.content.Context,android.content.Intent):159:162 -> onReceive
+    1:1:void sendOffBroadcast(android.content.Context,boolean):536:536 -> sendOffBroadcast
+    1:1:void sendOnBroadcast(android.content.Context,boolean):546:546 -> sendOnBroadcast
+    1:2:void timedSetAlarm(long):549:550 -> timedSetAlarm
+    3:4:void timedSetAlarm(long):557:558 -> timedSetAlarm
+    5:5:void timedSetAlarm(long):560:560 -> timedSetAlarm
+com.facepos.poweronoff_test.receiver.TimerPowerReceiver$1 -> com.facepos.poweronoff_test.receiver.TimerPowerReceiver$1:
+    1:1:void <init>(com.facepos.poweronoff_test.receiver.TimerPowerReceiver,long,long,android.widget.TextView,android.content.Context,androidx.appcompat.app.AlertDialog):298:298 -> <init>
+    1:2:void onFinish():306:307 -> onFinish
+    1:1:void onTick(long):301:301 -> onTick
+com.facepos.poweronoff_test.utils.-$$Lambda$TimePickerUtils$MG5rkScSAtts-nINzf1UhhBkD9c -> com.facepos.poweronoff_test.utils.a:
+    com.facepos.poweronoff_test.utils.-$$Lambda$TimePickerUtils$MG5rkScSAtts-nINzf1UhhBkD9c INSTANCE -> a
+com.facepos.poweronoff_test.utils.AlarmConstant -> com.facepos.poweronoff_test.utils.AlarmConstant:
     1:1:void <init>():20:20 -> <init>
-com.facepos.poweronoff.utils.BroadcastUtils -> com.facepos.poweronoff.utils.BroadcastUtils:
+com.facepos.poweronoff_test.utils.BroadcastUtils -> com.facepos.poweronoff_test.utils.BroadcastUtils:
     1:1:void <init>():7:7 -> <init>
     1:4:void poweroff(android.content.Context):20:23 -> poweroff
     5:5:void poweroff(android.content.Context):25:25 -> poweroff
     1:3:void sendDelayTipBroadcast(android.content.Context,boolean):11:13 -> sendDelayTipBroadcast
     1:5:void sendOffBroadcast(android.content.Context,boolean):31:35 -> sendOffBroadcast
     1:5:void sendOnBroadcast(android.content.Context,boolean):40:44 -> sendOnBroadcast
-com.facepos.poweronoff.utils.DataAndLogUtil -> com.facepos.poweronoff.utils.DataAndLogUtil:
+com.facepos.poweronoff_test.utils.DataAndLogUtil -> com.facepos.poweronoff_test.utils.DataAndLogUtil:
     1:4:void <init>(android.content.Context):34:37 -> <init>
     1:3:void clearTestResult(java.lang.String,android.widget.TextView):100:102 -> clearTestResult
     1:1:boolean getBoolean(java.lang.String,boolean):47:47 -> getBoolean
@@ -49787,7 +49830,7 @@ com.facepos.poweronoff.utils.DataAndLogUtil -> com.facepos.poweronoff.utils.Data
     6:6:int setTestResult(java.lang.String,boolean,android.widget.TextView):87:87 -> setTestResult
     7:8:int setTestResult(java.lang.String,boolean,android.widget.TextView):90:91 -> setTestResult
     9:9:int setTestResult(java.lang.String,boolean,android.widget.TextView):94:94 -> setTestResult
-com.facepos.poweronoff.utils.LogUtils -> com.facepos.poweronoff.utils.LogUtils:
+com.facepos.poweronoff_test.utils.LogUtils -> com.facepos.poweronoff_test.utils.LogUtils:
     1:1:void <init>():29:29 -> <init>
     1:2:void d(java.lang.String):49:50 -> d
     3:4:void d(java.lang.String,java.lang.String):59:60 -> d
@@ -49800,55 +49843,55 @@ com.facepos.poweronoff.utils.LogUtils -> com.facepos.poweronoff.utils.LogUtils:
     3:3:void v(java.lang.String,java.lang.String):130:130 -> v
     1:2:void w(java.lang.String):68:69 -> w
     3:4:void w(java.lang.String,java.lang.String):78:79 -> w
-com.facepos.poweronoff.utils.ScheduleUtiils -> com.facepos.poweronoff.utils.ScheduleUtiils:
+com.facepos.poweronoff_test.utils.ScheduleUtiils -> com.facepos.poweronoff_test.utils.ScheduleUtiils:
     1:1:void <init>():32:32 -> <init>
-    1:2:com.facepos.poweronoff.utils.ScheduleUtiils b():36:37 -> b
+    1:2:com.facepos.poweronoff_test.utils.ScheduleUtiils b():36:37 -> b
     1:3:void cancelReceiver(android.content.Context,int,android.content.Intent):79:81 -> cancelReceiver
     1:1:void cancelSettingTip(android.content.Context):54:54 -> cancelSettingTip
     1:1:void canceldelayTip(android.content.Context):49:49 -> canceldelayTip
     1:3:void scheduleReceiver(android.content.Context,int,android.content.Intent,int):66:68 -> scheduleReceiver
     1:3:void scheduleSettingTip(android.content.Context):59:59 -> scheduleSettingTip
     1:3:void scheduledelayTip(android.content.Context):42:42 -> scheduledelayTip
-com.facepos.poweronoff.utils.ShellUtils -> com.facepos.poweronoff.utils.ShellUtils:
+com.facepos.poweronoff_test.utils.ShellUtils -> com.facepos.poweronoff_test.utils.ShellUtils:
     1:2:void <init>():39:40 -> <init>
     1:1:boolean checkRootPermission():49:49 -> checkRootPermission
-    1:1:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String,boolean):61:61 -> execCommand
-    2:2:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.util.List,boolean):73:73 -> execCommand
-    3:3:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean):85:85 -> execCommand
-    4:4:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String,boolean,boolean):98:98 -> execCommand
-    5:5:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.util.List,boolean,boolean):111:111 -> execCommand
-    6:6:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):130:130 -> execCommand
-    7:9:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):142:144 -> execCommand
-    10:12:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):150:152 -> execCommand
-    13:14:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):154:155 -> execCommand
-    15:15:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):157:157 -> execCommand
-    16:19:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):160:163 -> execCommand
-    20:21:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):165:166 -> execCommand
-    22:23:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):168:169 -> execCommand
-    24:24:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
-    25:25:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
-    26:26:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
-    27:27:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
-    28:28:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):192:192 -> execCommand
-    29:29:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):175:175 -> execCommand
-    30:30:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
-    31:31:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
-    32:32:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
-    33:33:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
-    34:34:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):173:173 -> execCommand
-    35:35:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
-    36:36:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
-    37:37:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
-    38:38:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
-    39:39:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):192:192 -> execCommand
-    40:41:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):195:196 -> execCommand
-    42:42:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
-    43:43:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
-    44:44:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
-    45:45:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
-    46:46:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):192:192 -> execCommand
-    47:47:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):194:194 -> execCommand
-    48:48:com.facepos.poweronoff.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):131:131 -> execCommand
+    1:1:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String,boolean):61:61 -> execCommand
+    2:2:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.util.List,boolean):73:73 -> execCommand
+    3:3:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean):85:85 -> execCommand
+    4:4:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String,boolean,boolean):98:98 -> execCommand
+    5:5:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.util.List,boolean,boolean):111:111 -> execCommand
+    6:6:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):130:130 -> execCommand
+    7:9:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):142:144 -> execCommand
+    10:12:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):150:152 -> execCommand
+    13:14:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):154:155 -> execCommand
+    15:15:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):157:157 -> execCommand
+    16:19:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):160:163 -> execCommand
+    20:21:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):165:166 -> execCommand
+    22:23:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):168:169 -> execCommand
+    24:24:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
+    25:25:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
+    26:26:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
+    27:27:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
+    28:28:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):192:192 -> execCommand
+    29:29:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):175:175 -> execCommand
+    30:30:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
+    31:31:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
+    32:32:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
+    33:33:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
+    34:34:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):173:173 -> execCommand
+    35:35:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
+    36:36:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
+    37:37:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
+    38:38:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
+    39:39:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):192:192 -> execCommand
+    40:41:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):195:196 -> execCommand
+    42:42:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):179:179 -> execCommand
+    43:43:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):182:182 -> execCommand
+    44:44:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):185:185 -> execCommand
+    45:45:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):188:188 -> execCommand
+    46:46:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):192:192 -> execCommand
+    47:47:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):194:194 -> execCommand
+    48:48:com.facepos.poweronoff_test.utils.ShellUtils$CommandResult execCommand(java.lang.String[],boolean,boolean):131:131 -> execCommand
     1:3:java.lang.String retRootCommand(java.lang.String):233:235 -> retRootCommand
     4:6:java.lang.String retRootCommand(java.lang.String):237:239 -> retRootCommand
     7:7:java.lang.String retRootCommand(java.lang.String):241:241 -> retRootCommand
@@ -49857,31 +49900,38 @@ com.facepos.poweronoff.utils.ShellUtils -> com.facepos.poweronoff.utils.ShellUti
     11:13:java.lang.String retRootCommand(java.lang.String):250:252 -> retRootCommand
     14:14:java.lang.String retRootCommand(java.lang.String):254:254 -> retRootCommand
     15:15:java.lang.String retRootCommand(java.lang.String):256:256 -> retRootCommand
-com.facepos.poweronoff.utils.ShellUtils$CommandResult -> com.facepos.poweronoff.utils.ShellUtils$CommandResult:
+com.facepos.poweronoff_test.utils.ShellUtils$CommandResult -> com.facepos.poweronoff_test.utils.ShellUtils$CommandResult:
     1:2:void <init>(int):219:220 -> <init>
     3:6:void <init>(int,java.lang.String,java.lang.String):223:226 -> <init>
-com.facepos.poweronoff.utils.TimePickerUtils -> com.facepos.poweronoff.utils.TimePickerUtils:
-    1:1:void <init>():32:32 -> <init>
+com.facepos.poweronoff_test.utils.TimePickerHelper -> com.facepos.poweronoff_test.utils.TimePickerHelper:
+    1:1:void <init>():13:13 -> <init>
+    1:2:android.widget.TimePicker findTimePickerInViewGroup(android.view.ViewGroup):44:45 -> findTimePickerInViewGroup
+    3:4:android.widget.TimePicker findTimePickerInViewGroup(android.view.ViewGroup):48:49 -> findTimePickerInViewGroup
+    5:6:android.widget.TimePicker findTimePickerInViewGroup(android.view.ViewGroup):53:54 -> findTimePickerInViewGroup
+    1:2:android.widget.TimePicker getTimePicker(android.app.TimePickerDialog):27:28 -> getTimePicker
+    3:3:android.widget.TimePicker getTimePicker(android.app.TimePickerDialog):33:33 -> getTimePicker
+com.facepos.poweronoff_test.utils.TimePickerUtils -> com.facepos.poweronoff_test.utils.TimePickerUtils:
+    1:1:void <init>():31:31 -> <init>
     void lambda$resizeNumberPicker$0(android.widget.NumberPicker,int,int) -> a
-    1:1:java.util.List findNumberPicker(android.view.ViewGroup):51:51 -> findNumberPicker
-    2:8:java.util.List findNumberPicker(android.view.ViewGroup):54:60 -> findNumberPicker
-    9:10:java.util.List findNumberPicker(android.view.ViewGroup):63:64 -> findNumberPicker
-    1:10:void resizeNumberPicker(android.widget.NumberPicker):75:84 -> resizeNumberPicker
-    11:11:void resizeNumberPicker(android.widget.NumberPicker):87:87 -> resizeNumberPicker
-    1:3:void resizePicker(android.widget.FrameLayout):37:39 -> resizePicker
-    4:8:void resizePicker(android.widget.FrameLayout):41:45 -> resizePicker
-com.facepos.poweronoff.utils.sdkinit.-$$Lambda$XBasicLibInit$50KcC3skdqWM2R641Y36VfELnQs -> com.facepos.poweronoff.utils.sdkinit.a:
-    com.facepos.poweronoff.utils.sdkinit.-$$Lambda$XBasicLibInit$50KcC3skdqWM2R641Y36VfELnQs INSTANCE -> a
-com.facepos.poweronoff.utils.sdkinit.UMengInit -> com.facepos.poweronoff.utils.sdkinit.UMengInit:
-    1:2:void <init>():20:21 -> <init>
-    1:1:java.lang.String getChannel(android.content.Context):82:82 -> getChannel
-    1:3:void init(android.content.Context):30:32 -> init
-    4:4:void init(android.app.Application):41:41 -> init
-    5:5:void init(android.app.Application):44:44 -> init
-    6:7:void init(android.app.Application):47:48 -> init
-    1:1:void realInit(android.app.Application):65:65 -> realInit
-    2:3:void realInit(android.app.Application):74:75 -> realInit
-com.facepos.poweronoff.utils.sdkinit.XBasicLibInit -> com.facepos.poweronoff.utils.sdkinit.XBasicLibInit:
+    1:1:java.util.List findNumberPicker(android.view.ViewGroup):50:50 -> findNumberPicker
+    2:8:java.util.List findNumberPicker(android.view.ViewGroup):53:59 -> findNumberPicker
+    9:10:java.util.List findNumberPicker(android.view.ViewGroup):62:63 -> findNumberPicker
+    1:10:void resizeNumberPicker(android.widget.NumberPicker):74:83 -> resizeNumberPicker
+    11:11:void resizeNumberPicker(android.widget.NumberPicker):86:86 -> resizeNumberPicker
+    1:3:void resizePicker(android.widget.FrameLayout):36:38 -> resizePicker
+    4:8:void resizePicker(android.widget.FrameLayout):40:44 -> resizePicker
+com.facepos.poweronoff_test.utils.sdkinit.-$$Lambda$XBasicLibInit$Jbdf3miyrzAZqJNJYUUrBBA0dg4 -> com.facepos.poweronoff_test.utils.sdkinit.a:
+    com.facepos.poweronoff_test.utils.sdkinit.-$$Lambda$XBasicLibInit$Jbdf3miyrzAZqJNJYUUrBBA0dg4 INSTANCE -> a
+com.facepos.poweronoff_test.utils.sdkinit.UMengInit -> com.facepos.poweronoff_test.utils.sdkinit.UMengInit:
+    1:2:void <init>():19:20 -> <init>
+    1:1:java.lang.String getChannel(android.content.Context):81:81 -> getChannel
+    1:3:void init(android.content.Context):29:31 -> init
+    4:4:void init(android.app.Application):40:40 -> init
+    5:5:void init(android.app.Application):43:43 -> init
+    6:7:void init(android.app.Application):46:47 -> init
+    1:1:void realInit(android.app.Application):64:64 -> realInit
+    2:3:void realInit(android.app.Application):73:74 -> realInit
+com.facepos.poweronoff_test.utils.sdkinit.XBasicLibInit -> com.facepos.poweronoff_test.utils.sdkinit.XBasicLibInit:
     1:2:void <init>():23:24 -> <init>
     1:1:void lambda$initXAOP$0(java.util.List):72:72 -> a
     1:1:void init(android.app.Application):32:32 -> init
@@ -49896,57 +49946,56 @@ com.facepos.poweronoff.utils.sdkinit.XBasicLibInit -> com.facepos.poweronoff.uti
     1:4:void initXPage(android.app.Application):59:62 -> initXPage
     1:2:void initXUI(android.app.Application):79:80 -> initXUI
     1:2:void initXUtil(android.app.Application):51:52 -> initXUtil
-com.facepos.poweronoff.utils.service.JsonSerializationService -> com.facepos.poweronoff.utils.service.JsonSerializationService:
+com.facepos.poweronoff_test.utils.service.JsonSerializationService -> com.facepos.poweronoff_test.utils.service.JsonSerializationService:
     1:1:void <init>():14:14 -> <init>
     1:1:java.lang.String object2Json(java.lang.Object):23:23 -> object2Json
     1:1:java.lang.Object parseObject(java.lang.String,java.lang.reflect.Type):35:35 -> parseObject
-com.facepos.poweronoff.widget.-$$Lambda$MyTimePicker$-5nR8IL2_oM6JAaAvtGfllafYHs -> com.facepos.poweronoff.widget.a:
-    com.facepos.poweronoff.widget.MyTimePicker f$0 -> a
-com.facepos.poweronoff.widget.-$$Lambda$MyTimePicker$3fbKFY3F-Ostx80xrLXnOcyHXHs -> com.facepos.poweronoff.widget.b:
-    com.facepos.poweronoff.widget.MyTimePicker f$0 -> a
-com.facepos.poweronoff.widget.-$$Lambda$MyTimePicker$L3w3BAX_0qI9wCf9GWEiyEYVGoU -> com.facepos.poweronoff.widget.c:
-    com.facepos.poweronoff.widget.MyTimePicker f$0 -> a
-com.facepos.poweronoff.widget.-$$Lambda$MyTimePicker$pHSI_Xfs0rxyxxj35-NpWanhzD4 -> com.facepos.poweronoff.widget.d:
-    com.facepos.poweronoff.widget.MyTimePicker f$0 -> a
-com.facepos.poweronoff.widget.-$$Lambda$MyTimePicker$zCjjKdcwXxMOJEGggtkifS1QxyM -> com.facepos.poweronoff.widget.e:
-    com.facepos.poweronoff.widget.MyTimePicker f$0 -> a
-com.facepos.poweronoff.widget.-$$Lambda$MyTimePicker$zim-wW_HC81iXR6tNOorA6P1Iqw -> com.facepos.poweronoff.widget.f:
-    com.facepos.poweronoff.widget.MyTimePicker f$0 -> a
-com.facepos.poweronoff.widget.MyTimePicker -> com.facepos.poweronoff.widget.MyTimePicker:
-    1:6:void <init>(android.content.Context,int,int,com.facepos.poweronoff.widget.MyTimePicker$OnChangeListener):28:33 -> <init>
-    1:1:void lambda$init$0(android.widget.NumberPicker,int,int):50:50 -> a
+com.facepos.poweronoff_test.widget.-$$Lambda$MyTimePicker$9UvwjdGUxFRliJ9pOr4_ZqqOx_E -> com.facepos.poweronoff_test.widget.a:
+    com.facepos.poweronoff_test.widget.MyTimePicker f$0 -> a
+com.facepos.poweronoff_test.widget.-$$Lambda$MyTimePicker$RF7pGSI7eiW7WB5JTGaQlL1eQ7w -> com.facepos.poweronoff_test.widget.b:
+    com.facepos.poweronoff_test.widget.MyTimePicker f$0 -> a
+com.facepos.poweronoff_test.widget.-$$Lambda$MyTimePicker$fCt9rl31LuvgdlyQydlzkYacRuU -> com.facepos.poweronoff_test.widget.c:
+    com.facepos.poweronoff_test.widget.MyTimePicker f$0 -> a
+com.facepos.poweronoff_test.widget.-$$Lambda$MyTimePicker$j8gnrm7PQEiZRBRXTxw5bpNYJmE -> com.facepos.poweronoff_test.widget.d:
+    com.facepos.poweronoff_test.widget.MyTimePicker f$0 -> a
+com.facepos.poweronoff_test.widget.-$$Lambda$MyTimePicker$jNa6gh_bLqkoR8TpmLUmThv4VQw -> com.facepos.poweronoff_test.widget.e:
+    com.facepos.poweronoff_test.widget.MyTimePicker f$0 -> a
+com.facepos.poweronoff_test.widget.-$$Lambda$MyTimePicker$qTgzTN8eKHloWjtRGWdHlNMUk-g -> com.facepos.poweronoff_test.widget.f:
+    com.facepos.poweronoff_test.widget.MyTimePicker f$0 -> a
+com.facepos.poweronoff_test.widget.MyTimePicker -> com.facepos.poweronoff_test.widget.MyTimePicker:
+    1:6:void <init>(android.content.Context,int,int,com.facepos.poweronoff_test.widget.MyTimePicker$OnChangeListener):25:30 -> <init>
+    1:1:void lambda$init$0(android.widget.NumberPicker,int,int):47:47 -> a
     void lambda$init$0$MyTimePicker(android.widget.NumberPicker,int,int) -> b
-    1:1:void lambda$init$1(android.widget.NumberPicker,int,int):64:64 -> c
+    1:1:void lambda$init$1(android.widget.NumberPicker,int,int):61:61 -> c
     void lambda$init$1$MyTimePicker(android.widget.NumberPicker,int,int) -> d
-    1:2:void dismiss():96:97 -> dismiss
-    1:1:void lambda$init$2(android.view.View):70:70 -> e
+    1:2:void dismiss():93:94 -> dismiss
+    1:1:void lambda$init$2(android.view.View):67:67 -> e
     void lambda$init$2$MyTimePicker(android.view.View) -> f
-    1:2:void lambda$init$3(android.view.View):75:76 -> g
+    1:2:void lambda$init$3(android.view.View):72:73 -> g
     void lambda$init$3$MyTimePicker(android.view.View) -> h
-    1:2:void lambda$init$4(android.view.View):80:81 -> i
-    1:3:void init():37:39 -> init
-    4:4:void init():41:41 -> init
-    5:5:void init():43:43 -> init
-    6:6:void init():45:45 -> init
-    7:7:void init():47:47 -> init
-    8:8:void init():49:49 -> init
-    9:9:void init():53:53 -> init
-    10:10:void init():55:55 -> init
-    11:11:void init():57:57 -> init
-    12:12:void init():59:59 -> init
-    13:13:void init():61:61 -> init
-    14:14:void init():63:63 -> init
-    15:16:void init():66:67 -> init
-    17:17:void init():69:69 -> init
-    18:18:void init():74:74 -> init
-    19:19:void init():79:79 -> init
-    20:21:void init():83:84 -> init
+    1:2:void lambda$init$4(android.view.View):77:78 -> i
+    1:3:void init():34:36 -> init
+    4:4:void init():38:38 -> init
+    5:5:void init():40:40 -> init
+    6:6:void init():42:42 -> init
+    7:7:void init():44:44 -> init
+    8:8:void init():46:46 -> init
+    9:9:void init():50:50 -> init
+    10:10:void init():52:52 -> init
+    11:11:void init():54:54 -> init
+    12:12:void init():56:56 -> init
+    13:13:void init():58:58 -> init
+    14:14:void init():60:60 -> init
+    15:16:void init():63:64 -> init
+    17:17:void init():66:66 -> init
+    18:18:void init():71:71 -> init
+    19:19:void init():76:76 -> init
+    20:21:void init():80:81 -> init
     void lambda$init$4$MyTimePicker(android.view.View) -> j
-    1:1:void lambda$init$5(android.content.DialogInterface):85:85 -> k
+    1:1:void lambda$init$5(android.content.DialogInterface):82:82 -> k
     void lambda$init$5$MyTimePicker(android.content.DialogInterface) -> l
-    1:2:void setParams(android.widget.NumberPicker):102:103 -> setParams
-    3:8:void setParams(android.widget.NumberPicker):105:110 -> setParams
-    1:2:void show():90:91 -> show
+    1:9:void setParams(android.widget.NumberPicker):99:107 -> setParams
+    1:2:void show():87:88 -> show
 com.google.android.material.animation.AnimationUtils -> com.google.android.material.animation.AnimationUtils:
     1:2:void <clinit>():37:38 -> <clinit>
     3:3:void <clinit>():40:40 -> <clinit>

@@ -50,7 +50,7 @@ import com.facepos.poweronoff_test.utils.BroadcastUtils;
 import com.facepos.poweronoff_test.utils.DataAndLogUtil;
 import com.facepos.poweronoff_test.utils.LogUtils;
 import com.facepos.poweronoff_test.utils.ScheduleUtiils;
-import com.android.settings.RebootScheduler;
+import com.facepos.poweronoff_test.utils.RebootScheduler;
 
 import java.util.Calendar;
 import java.util.Objects;

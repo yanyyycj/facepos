@@ -1,4 +1,4 @@
-package com.android.settings;
+package com.facepos.poweronoff_test.utils;
 
 import android.app.AlarmManager;
 import android.app.PendingIntent;
