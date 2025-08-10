@@ -5,6 +5,11 @@ if (isNeedPackage.toBoolean() && isUseBooster.toBoolean()) {
     apply plugin: 'com.didiglobal.booster'
 }
 
+//构建时间
+def generateTime() {
+    return new Date().format("yyyy_MM_dd_HH_mm")
+}
+
 android {
     compileSdkVersion build_versions.target_sdk
     buildToolsVersion build_versions.build_tools
@@ -53,11 +58,25 @@ android {
         }
     }
 
+
+
+
     buildTypes {
         release {
             minifyEnabled true
             shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+            // 配置 APK 文件名
+            applicationVariants.all { variant ->
+                // 仅对当前 buildType（这里是 release）生效
+                if (variant.buildType.name == 'release') {
+                    variant.outputs.each { output ->
+                        // 文件名格式：前缀_构建类型_时间戳.apk
+                       	output.outputFileName = "GenerateAPK_${buildType.name}_v${versionName}_${generateTime()}.apk"
+                    }
+                }
+            }
             if (isNeedPackage.toBoolean()) {
                 signingConfig signingConfigs.release
 
@@ -97,6 +116,8 @@ android {
         buildConfig true
     }
 }
+
+
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
     testImplementation deps.junit
