@@ -163,17 +163,17 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
     public void onClick(View v) {
         switch (v.getId()){
             case R.id.ivSet:
+                //测试关机提醒60倒计时
+                showShutdownCountdownDialog();
                 if(!alarmData.isSetted()){//设置启用
                     if(settingCheck()) {
                         alarmData.setSetted(true);
                         saveSet();
                         freshSetUI();
                         sendAllRequest();
-                        //测试关机提醒60倒计时
-                       // showShutdownCountdownDialog();
+
                     }
                 }else {
-                  // showShutdownCountdownDialog();
                 }
                 break;
             case R.id.clBootTime:
@@ -261,7 +261,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
 
     //  测试关机倒计时60s 提醒弹窗
     private void showShutdownCountdownDialog() {
-        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip, null);
+        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip1, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText("60"); // 固定提示文字
 
@@ -280,7 +280,11 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
 
         mDialog.show();
         Window window = mDialog.getWindow();
-        window.setLayout(500,300);
+        WindowManager.LayoutParams p = window.getAttributes();
+        p.width = 600;
+        window.setAttributes(p);
+
+
     }
 
     //设置关机时间

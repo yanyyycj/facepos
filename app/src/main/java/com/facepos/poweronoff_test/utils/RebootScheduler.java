@@ -12,7 +12,11 @@ public class RebootScheduler {
     private static final boolean debug = true;
     private static final String TAG = "TZH " + RebootScheduler.class.getSimpleName();
 
-    public static void scheduleWeeklyReboot(Context context) {
+    public static void scheduleWeeklyReboot(Context context,int time) {
+        int week = time/10000;
+        int daytime = time%10000;
+        int h = daytime/100;
+        int m = daytime%100;
         try{
             AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
             Intent intent = new Intent(Intent.ACTION_REBOOT);

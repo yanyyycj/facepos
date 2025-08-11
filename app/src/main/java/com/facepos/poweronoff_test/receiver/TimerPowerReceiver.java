@@ -128,7 +128,6 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         }
         else if (intent.getAction().equals("com.tzh.timepoweroff.action.ACTION_SET_TIMER")) {//接收外部数据
             LogUtils.d(TAG, "onReceive: 其他应用设置定时关机或者开机");
-            MainActivity.toastShow(context,"收到广播了");
             if(intent.hasExtra(KEY_POWER_OFF)){
                 boolean powerOffChecked = intent.getBooleanExtra(KEY_POWER_OFF, false);
                 dataUtil.setBoolean(KEY_POWER_OFF, powerOffChecked);
@@ -157,9 +156,10 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 
         }
         else if (intent.getAction().equals("com.facepos.poweronoff.action.REBOOT")){
-            LogUtils.d(TAG, "设置每周一重启");
+            LogUtils.d(TAG, "设置每周按时重启");
             MainActivity.toastShow(context,"收到了重启广播");
-            RebootScheduler.scheduleWeeklyReboot(context);
+            int time = intent.getIntExtra("time",0);
+            RebootScheduler.scheduleWeeklyReboot(context,time);
 //            Calendar calendar = Calendar.getInstance();
 //            calendar.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY);
 //            calendar.set(Calendar.HOUR_OF_DAY, 16);
