@@ -28,14 +28,14 @@ public class RebootScheduler {
 
             // 设置每周一16:00触发
             Calendar calendar = Calendar.getInstance();
-            calendar.set(Calendar.HOUR_OF_DAY, 16);
-            calendar.set(Calendar.MINUTE, 0);
+            calendar.set(Calendar.HOUR_OF_DAY, h);
+            calendar.set(Calendar.MINUTE, m);
             calendar.set(Calendar.SECOND, 0);
             calendar.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY); // 设置周一
             if(debug)Log.d(TAG, " Calendartime: " + calendar.getTimeInMillis()+",cur:"+System.currentTimeMillis());
             // 若当前时间已过，则顺延到下一周
             if (calendar.getTimeInMillis() < System.currentTimeMillis()) {
-                calendar.add(Calendar.WEEK_OF_YEAR, 1);
+                calendar.add(Calendar.WEEK_OF_YEAR, week);
             }
 
             // 使用精确唤醒闹钟（适配 Android 14 的 Doze 模式）

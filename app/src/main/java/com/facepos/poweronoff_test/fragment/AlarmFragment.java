@@ -281,7 +281,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
-        p.width = 600;
+        p.width = 700;
         window.setAttributes(p);
 
 
