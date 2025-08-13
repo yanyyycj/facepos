@@ -1,12 +1,10 @@
 package com.facepos.poweronoff_test.fragment;
 
 import android.annotation.SuppressLint;
-import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
-import android.os.Build;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.LayoutInflater;
@@ -17,11 +15,9 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.widget.Button;
 import android.widget.ImageView;
-import android.widget.NumberPicker;
 import android.widget.TextView;
 import android.widget.TimePicker;
 import com.facepos.poweronoff_test.utils.TimePickerHelper;
-import com.facepos.poweronoff_test.BuildConfig;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -34,7 +30,6 @@ import com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding;
 import com.facepos.poweronoff_test.utils.AlarmConstant;
 import com.facepos.poweronoff_test.utils.BroadcastUtils;
 import com.facepos.poweronoff_test.utils.DataAndLogUtil;
-import com.facepos.poweronoff_test.utils.ScheduleUtiils;
 import com.facepos.poweronoff_test.utils.TimePickerUtils;
 import com.xuexiang.xpage.annotation.Page;
 import com.xuexiang.xpage.enums.CoreAnim;
@@ -42,11 +37,7 @@ import com.xuexiang.xui.widget.actionbar.TitleBar;
 import com.xuexiang.xutil.XUtil;
 import com.xuexiang.xutil.common.ClickUtils;
 
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
 import java.util.TreeSet;
-
-import me.jessyan.autosize.AutoAdaptStrategy;
 
 /**
  * @author xzl
@@ -83,6 +74,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         dataUtil.setBoolean(keyTimerSetttins, alarmData.isSetted());
         dataUtil.setIntFromSet(keyPowerCycle , alarmData.getCycleSet());
         dataUtil.setInt(keyPowerOnTime , alarmData.getBootTime());
+
         dataUtil.setInt(keyPowerOffTime , alarmData.getShutdownTime());
 
         toast(getString(R.string.timer_changed));
@@ -164,14 +156,13 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         switch (v.getId()){
             case R.id.ivSet:
                 //测试关机提醒60倒计时
-                showShutdownCountdownDialog();
+                //showShutdownCountdownDialog();
                 if(!alarmData.isSetted()){//设置启用
                     if(settingCheck()) {
                         alarmData.setSetted(true);
                         saveSet();
                         freshSetUI();
                         sendAllRequest();
-
                     }
                 }else {
                 }

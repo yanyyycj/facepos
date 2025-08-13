@@ -1,7 +1,7 @@
 # compiler: R8
 # compiler_version: 2.1.62
 # min_api: 19
-# pg_map_id: 3ec92a8
+# pg_map_id: c399e56
 # common_typos_disable
 android.support.v4.app.INotificationSideChannel$Default -> android.support.v4.app.INotificationSideChannel$Default:
     1:1:void <init>():14:14 -> <init>
@@ -43294,20 +43294,6 @@ androidx.viewpager2.widget.ViewPager2$SmoothScrollToPosition -> androidx.viewpag
 com.android.jni.ssrd.AlarmControl -> com.android.jni.ssrd.AlarmControl:
     1:1:void <clinit>():5:5 -> <clinit>
     1:1:void <init>():3:3 -> <init>
-com.android.settings.RebootScheduler -> com.android.settings.RebootScheduler:
-    1:1:void <clinit>():13:13 -> <clinit>
-    1:1:void <init>():11:11 -> <init>
-    1:6:void scheduleWeeklyReboot(android.content.Context):17:22 -> scheduleWeeklyReboot
-    7:12:void scheduleWeeklyReboot(android.content.Context):26:31 -> scheduleWeeklyReboot
-    13:14:void scheduleWeeklyReboot(android.content.Context):33:34 -> scheduleWeeklyReboot
-    15:15:void scheduleWeeklyReboot(android.content.Context):38:38 -> scheduleWeeklyReboot
-    16:16:void scheduleWeeklyReboot(android.content.Context):41:41 -> scheduleWeeklyReboot
-    17:17:void scheduleWeeklyReboot(android.content.Context):39:39 -> scheduleWeeklyReboot
-    18:18:void scheduleWeeklyReboot(android.content.Context):44:44 -> scheduleWeeklyReboot
-    19:19:void scheduleWeeklyReboot(android.content.Context):49:49 -> scheduleWeeklyReboot
-    20:20:void scheduleWeeklyReboot(android.content.Context):47:47 -> scheduleWeeklyReboot
-    21:21:void scheduleWeeklyReboot(android.content.Context):52:52 -> scheduleWeeklyReboot
-    22:22:void scheduleWeeklyReboot(android.content.Context):56:56 -> scheduleWeeklyReboot
 com.bumptech.glide.GeneratedAppGlideModule -> com.bumptech.glide.GeneratedAppGlideModule:
     1:1:void <init>():15:15 -> <init>
 com.bumptech.glide.GenericTransitionOptions -> com.bumptech.glide.GenericTransitionOptions:
@@ -49196,15 +49182,15 @@ com.facepos.poweronoff_test.MyApp -> com.facepos.poweronoff_test.MyApp:
     1:2:void initLibs():34:35 -> initLibs
     1:2:void onCreate():24:25 -> onCreate
 com.facepos.poweronoff_test.activity.MainActivity -> com.facepos.poweronoff_test.activity.MainActivity:
-    1:1:void <init>():27:27 -> <init>
-    2:2:void <init>():29:29 -> <init>
-    1:2:void fullScreen():79:80 -> fullScreen
-    1:2:void onAttachedToWindow():68:69 -> onAttachedToWindow
-    1:4:void onCreate(android.os.Bundle):33:36 -> onCreate
-    1:2:void onPostCreate(android.os.Bundle):62:63 -> onPostCreate
-    1:2:void onWindowFocusChanged(boolean):74:75 -> onWindowFocusChanged
-    1:10:void toastShow(android.content.Context,java.lang.String):42:51 -> toastShow
-    1:1:void toastShowDown(android.content.Context,java.lang.String):57:57 -> toastShowDown
+    1:1:void <init>():22:22 -> <init>
+    2:2:void <init>():24:24 -> <init>
+    1:2:void fullScreen():74:75 -> fullScreen
+    1:2:void onAttachedToWindow():63:64 -> onAttachedToWindow
+    1:4:void onCreate(android.os.Bundle):28:31 -> onCreate
+    1:2:void onPostCreate(android.os.Bundle):57:58 -> onPostCreate
+    1:2:void onWindowFocusChanged(boolean):69:70 -> onWindowFocusChanged
+    1:10:void toastShow(android.content.Context,java.lang.String):37:46 -> toastShow
+    1:1:void toastShowDown(android.content.Context,java.lang.String):52:52 -> toastShowDown
 com.facepos.poweronoff_test.core.-$$Lambda$BaseContainerFragment$xJ8uSjVNL96vBKR3HlhR01FkmpQ -> com.facepos.poweronoff_test.core.a:
     com.facepos.poweronoff_test.core.BaseContainerFragment f$0 -> a
 com.facepos.poweronoff_test.core.-$$Lambda$BaseFragment$Wo0Y2zKcuB5HoFuqwNl7o4Vi4Is -> com.facepos.poweronoff_test.core.b:
@@ -49455,6 +49441,21 @@ com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding -> com.facepos.
     2:2:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):62:62 -> inflate
     3:3:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):64:64 -> inflate
     4:4:com.facepos.poweronoff_test.databinding.LayoutPoweroffTipBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):66:66 -> inflate
+com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding -> com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding:
+    1:7:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.LinearLayout,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView):39:45 -> <init>
+    1:1:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):76:76 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):82:82 -> bind
+    3:3:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):88:88 -> bind
+    4:4:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):94:94 -> bind
+    5:5:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):100:100 -> bind
+    6:6:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):105:105 -> bind
+    7:8:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding bind(android.view.View):108:109 -> bind
+    1:1:android.view.View getRoot():18:18 -> getRoot
+    2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():51:51 -> getRoot
+    1:1:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding inflate(android.view.LayoutInflater):56:56 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):62:62 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):64:64 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.LayoutShutdownTip1Binding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):66:66 -> inflate
 com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding -> com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding:
     1:8:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.LinearLayout,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView,android.widget.TextView):42:49 -> <init>
     1:1:com.facepos.poweronoff_test.databinding.LayoutShutdownTipBinding bind(android.view.View):80:80 -> bind
@@ -49488,6 +49489,17 @@ com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding -> com.facepos.p
     2:2:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):71:71 -> inflate
     3:3:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):73:73 -> inflate
     4:4:com.facepos.poweronoff_test.databinding.LayoutTimePickerBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):75:75 -> inflate
+com.facepos.poweronoff_test.databinding.TestBinding -> com.facepos.poweronoff_test.databinding.TestBinding:
+    1:3:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.TextView):24:26 -> <init>
+    1:1:com.facepos.poweronoff_test.databinding.TestBinding bind(android.view.View):57:57 -> bind
+    2:2:com.facepos.poweronoff_test.databinding.TestBinding bind(android.view.View):62:62 -> bind
+    3:4:com.facepos.poweronoff_test.databinding.TestBinding bind(android.view.View):64:65 -> bind
+    1:1:android.view.View getRoot():17:17 -> getRoot
+    2:2:androidx.constraintlayout.widget.ConstraintLayout getRoot():32:32 -> getRoot
+    1:1:com.facepos.poweronoff_test.databinding.TestBinding inflate(android.view.LayoutInflater):37:37 -> inflate
+    2:2:com.facepos.poweronoff_test.databinding.TestBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):43:43 -> inflate
+    3:3:com.facepos.poweronoff_test.databinding.TestBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):45:45 -> inflate
+    4:4:com.facepos.poweronoff_test.databinding.TestBinding inflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):47:47 -> inflate
 com.facepos.poweronoff_test.databinding.TextlayoutBinding -> com.facepos.poweronoff_test.databinding.TextlayoutBinding:
     1:4:void <init>(androidx.constraintlayout.widget.ConstraintLayout,android.widget.TextView,android.widget.TextView):28:31 -> <init>
     1:1:com.facepos.poweronoff_test.databinding.TextlayoutBinding bind(android.view.View):62:62 -> bind
@@ -49525,119 +49537,119 @@ com.facepos.poweronoff_test.fragment.-$$Lambda$AlarmFragment$wQO0L5WwBe8wt3xvofV
 com.facepos.poweronoff_test.fragment.-$$Lambda$MainFragment$56jG1O6GBZ0WeMeDIJ12wqfovsY -> com.facepos.poweronoff_test.fragment.e:
     com.facepos.poweronoff_test.fragment.MainFragment f$0 -> a
 com.facepos.poweronoff_test.fragment.AlarmFragment -> com.facepos.poweronoff_test.fragment.AlarmFragment:
-    1:1:void <init>():56:56 -> <init>
-    2:4:void <init>():60:62 -> <init>
-    5:5:void <init>():64:64 -> <init>
-    6:6:void <init>():68:68 -> <init>
-    1:1:com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData access$000(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$000
-    1:1:void access$100(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$100
-    1:1:void access$200(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$200
-    1:1:void access$300(com.facepos.poweronoff_test.fragment.AlarmFragment):56:56 -> access$300
-    1:1:void lambda$initTitle$3(android.view.View):541:541 -> c
+    1:1:void <init>():47:47 -> <init>
+    2:4:void <init>():51:53 -> <init>
+    5:5:void <init>():55:55 -> <init>
+    6:6:void <init>():59:59 -> <init>
+    1:1:com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData access$000(com.facepos.poweronoff_test.fragment.AlarmFragment):47:47 -> access$000
+    1:1:void access$100(com.facepos.poweronoff_test.fragment.AlarmFragment):47:47 -> access$100
+    1:1:void access$200(com.facepos.poweronoff_test.fragment.AlarmFragment):47:47 -> access$200
+    1:1:void access$300(com.facepos.poweronoff_test.fragment.AlarmFragment):47:47 -> access$300
+    1:1:void lambda$initTitle$3(android.view.View):535:535 -> c
     void lambda$initTitle$3$AlarmFragment(android.view.View) -> d
-    1:3:void lambda$onClick$0(int,android.widget.TimePicker,int,int):185:187 -> e
-    4:8:void lambda$onClick$0(int,android.widget.TimePicker,int,int):190:194 -> e
+    1:3:void lambda$onClick$0(int,android.widget.TimePicker,int,int):175:177 -> e
+    4:8:void lambda$onClick$0(int,android.widget.TimePicker,int,int):180:184 -> e
     void lambda$onClick$0$AlarmFragment(int,android.widget.TimePicker,int,int) -> f
-    1:7:void freshSetUI():145:151 -> freshSetUI
-    8:9:void freshSetUI():153:154 -> freshSetUI
-    1:2:void freshWorkDays():331:332 -> freshWorkDays
-    1:6:void lambda$onClick$1(android.content.DialogInterface,int):198:203 -> g
+    1:7:void freshSetUI():136:142 -> freshSetUI
+    8:9:void freshSetUI():144:145 -> freshSetUI
+    1:2:void freshWorkDays():325:326 -> freshWorkDays
+    1:6:void lambda$onClick$1(android.content.DialogInterface,int):188:193 -> g
     void lambda$onClick$1$AlarmFragment(android.content.DialogInterface,int) -> h
-    1:3:void lambda$onClick$2(int,android.widget.TimePicker,int,int):216:218 -> i
-    4:8:void lambda$onClick$2(int,android.widget.TimePicker,int,int):221:225 -> i
-    1:4:void initAlarmData():337:340 -> initAlarmData
-    5:5:void initAlarmData():342:342 -> initAlarmData
-    6:7:void initAlarmData():344:345 -> initAlarmData
-    8:8:void initAlarmData():348:348 -> initAlarmData
-    9:10:void initAlarmData():351:352 -> initAlarmData
-    11:12:void initAlarmData():354:355 -> initAlarmData
-    13:14:void initAlarmData():357:358 -> initAlarmData
-    1:7:void initData():362:368 -> initData
-    1:4:com.xuexiang.xui.widget.actionbar.TitleBar initTitle():540:543 -> initTitle
-    1:1:void initViews():377:377 -> initViews
-    2:3:void initViews():379:380 -> initViews
-    4:5:void initViews():387:388 -> initViews
-    6:6:void initViews():410:410 -> initViews
-    7:7:void initViews():463:463 -> initViews
-    8:8:void initViews():465:465 -> initViews
+    1:3:void lambda$onClick$2(int,android.widget.TimePicker,int,int):206:208 -> i
+    4:8:void lambda$onClick$2(int,android.widget.TimePicker,int,int):211:215 -> i
+    1:4:void initAlarmData():331:334 -> initAlarmData
+    5:5:void initAlarmData():336:336 -> initAlarmData
+    6:7:void initAlarmData():338:339 -> initAlarmData
+    8:8:void initAlarmData():342:342 -> initAlarmData
+    9:10:void initAlarmData():345:346 -> initAlarmData
+    11:12:void initAlarmData():348:349 -> initAlarmData
+    13:14:void initAlarmData():351:352 -> initAlarmData
+    1:7:void initData():356:362 -> initData
+    1:4:com.xuexiang.xui.widget.actionbar.TitleBar initTitle():534:537 -> initTitle
+    1:1:void initViews():371:371 -> initViews
+    2:3:void initViews():373:374 -> initViews
+    4:5:void initViews():381:382 -> initViews
+    6:6:void initViews():404:404 -> initViews
+    7:7:void initViews():457:457 -> initViews
+    8:8:void initViews():459:459 -> initViews
     void lambda$onClick$2$AlarmFragment(int,android.widget.TimePicker,int,int) -> j
-    1:1:void onClick(android.view.View):164:164 -> onClick
-    2:2:void onClick(android.view.View):232:232 -> onClick
-    3:10:void onClick(android.view.View):234:241 -> onClick
-    11:13:void onClick(android.view.View):243:245 -> onClick
-    14:14:void onClick(android.view.View):247:247 -> onClick
-    15:16:void onClick(android.view.View):249:250 -> onClick
-    17:17:void onClick(android.view.View):252:252 -> onClick
-    18:18:void onClick(android.view.View):254:254 -> onClick
-    19:24:void onClick(android.view.View):166:171 -> onClick
-    25:28:void onClick(android.view.View):212:215 -> onClick
-    29:30:void onClick(android.view.View):228:229 -> onClick
-    31:33:void onClick(android.view.View):180:182 -> onClick
-    34:34:void onClick(android.view.View):184:184 -> onClick
-    35:35:void onClick(android.view.View):197:197 -> onClick
-    36:37:void onClick(android.view.View):207:208 -> onClick
-    1:1:void onExit():603:603 -> onExit
-    1:1:boolean onKeyDown(int,android.view.KeyEvent):587:587 -> onKeyDown
-    1:2:void onRetry():594:595 -> onRetry
-    3:3:void onRetry():597:597 -> onRetry
-    1:1:void requestPowerOff():530:530 -> requestPowerOff
-    1:1:void requestPowerOn():535:535 -> requestPowerOn
-    1:4:void saveSet():78:81 -> saveSet
-    5:8:void saveSet():83:86 -> saveSet
-    9:9:void saveSet():88:88 -> saveSet
-    1:1:void send2AppStore():101:101 -> send2AppStore
-    2:8:void send2AppStore():103:103 -> send2AppStore
-    1:2:void sendAllRequest():93:94 -> sendAllRequest
-    3:3:void sendAllRequest():96:96 -> sendAllRequest
-    1:2:void setBootTimeUI():299:300 -> setBootTimeUI
-    3:5:void setBootTimeUI():302:304 -> setBootTimeUI
-    6:6:void setBootTimeUI():306:306 -> setBootTimeUI
-    1:2:void setShutdownTimeUI():288:289 -> setShutdownTimeUI
-    3:5:void setShutdownTimeUI():291:293 -> setShutdownTimeUI
-    1:4:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):476:479 -> setTimerPickDialog
-    5:8:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):481:484 -> setTimerPickDialog
-    9:9:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):486:486 -> setTimerPickDialog
-    10:12:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):488:490 -> setTimerPickDialog
-    13:13:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):492:492 -> setTimerPickDialog
-    14:14:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):494:494 -> setTimerPickDialog
-    15:18:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):496:499 -> setTimerPickDialog
-    19:19:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):502:502 -> setTimerPickDialog
-    20:20:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):504:504 -> setTimerPickDialog
-    1:1:void setWeeksUI():312:312 -> setWeeksUI
-    2:4:void setWeeksUI():317:319 -> setWeeksUI
-    1:2:boolean settingCheck():114:115 -> settingCheck
-    3:4:boolean settingCheck():122:123 -> settingCheck
-    5:5:boolean settingCheck():127:127 -> settingCheck
-    1:3:void showShutdownCountdownDialog():264:266 -> showShutdownCountdownDialog
-    4:5:void showShutdownCountdownDialog():269:270 -> showShutdownCountdownDialog
-    6:6:void showShutdownCountdownDialog():272:272 -> showShutdownCountdownDialog
-    7:12:void showShutdownCountdownDialog():274:279 -> showShutdownCountdownDialog
-    13:15:void showShutdownCountdownDialog():281:283 -> showShutdownCountdownDialog
-    1:2:boolean spaceTimeShort():133:134 -> spaceTimeShort
-    3:3:boolean spaceTimeShort():136:136 -> spaceTimeShort
-    1:1:void toast(java.lang.String):159:159 -> toast
-    1:1:androidx.viewbinding.ViewBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):55:55 -> viewBindingInflate
-    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):72:72 -> viewBindingInflate
+    1:1:void onClick(android.view.View):155:155 -> onClick
+    2:2:void onClick(android.view.View):222:222 -> onClick
+    3:10:void onClick(android.view.View):224:231 -> onClick
+    11:13:void onClick(android.view.View):233:235 -> onClick
+    14:14:void onClick(android.view.View):237:237 -> onClick
+    15:16:void onClick(android.view.View):239:240 -> onClick
+    17:17:void onClick(android.view.View):242:242 -> onClick
+    18:18:void onClick(android.view.View):244:244 -> onClick
+    19:24:void onClick(android.view.View):159:164 -> onClick
+    25:28:void onClick(android.view.View):202:205 -> onClick
+    29:30:void onClick(android.view.View):218:219 -> onClick
+    31:33:void onClick(android.view.View):170:172 -> onClick
+    34:34:void onClick(android.view.View):174:174 -> onClick
+    35:35:void onClick(android.view.View):187:187 -> onClick
+    36:37:void onClick(android.view.View):197:198 -> onClick
+    1:1:void onExit():597:597 -> onExit
+    1:1:boolean onKeyDown(int,android.view.KeyEvent):581:581 -> onKeyDown
+    1:2:void onRetry():588:589 -> onRetry
+    3:3:void onRetry():591:591 -> onRetry
+    1:1:void requestPowerOff():524:524 -> requestPowerOff
+    1:1:void requestPowerOn():529:529 -> requestPowerOn
+    1:4:void saveSet():69:72 -> saveSet
+    5:8:void saveSet():74:77 -> saveSet
+    9:9:void saveSet():79:79 -> saveSet
+    1:1:void send2AppStore():92:92 -> send2AppStore
+    2:8:void send2AppStore():94:94 -> send2AppStore
+    1:2:void sendAllRequest():84:85 -> sendAllRequest
+    3:3:void sendAllRequest():87:87 -> sendAllRequest
+    1:2:void setBootTimeUI():293:294 -> setBootTimeUI
+    3:5:void setBootTimeUI():296:298 -> setBootTimeUI
+    6:6:void setBootTimeUI():300:300 -> setBootTimeUI
+    1:2:void setShutdownTimeUI():282:283 -> setShutdownTimeUI
+    3:5:void setShutdownTimeUI():285:287 -> setShutdownTimeUI
+    1:4:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):470:473 -> setTimerPickDialog
+    5:8:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):475:478 -> setTimerPickDialog
+    9:9:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):480:480 -> setTimerPickDialog
+    10:12:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):482:484 -> setTimerPickDialog
+    13:13:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):486:486 -> setTimerPickDialog
+    14:14:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):488:488 -> setTimerPickDialog
+    15:18:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):490:493 -> setTimerPickDialog
+    19:19:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):496:496 -> setTimerPickDialog
+    20:20:void setTimerPickDialog(android.app.TimePickerDialog,java.lang.String):498:498 -> setTimerPickDialog
+    1:1:void setWeeksUI():306:306 -> setWeeksUI
+    2:4:void setWeeksUI():311:313 -> setWeeksUI
+    1:2:boolean settingCheck():105:106 -> settingCheck
+    3:4:boolean settingCheck():113:114 -> settingCheck
+    5:5:boolean settingCheck():118:118 -> settingCheck
+    1:3:void showShutdownCountdownDialog():254:256 -> showShutdownCountdownDialog
+    4:5:void showShutdownCountdownDialog():259:260 -> showShutdownCountdownDialog
+    6:6:void showShutdownCountdownDialog():262:262 -> showShutdownCountdownDialog
+    7:12:void showShutdownCountdownDialog():264:269 -> showShutdownCountdownDialog
+    13:17:void showShutdownCountdownDialog():271:275 -> showShutdownCountdownDialog
+    1:2:boolean spaceTimeShort():124:125 -> spaceTimeShort
+    3:3:boolean spaceTimeShort():127:127 -> spaceTimeShort
+    1:1:void toast(java.lang.String):150:150 -> toast
+    1:1:androidx.viewbinding.ViewBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):46:46 -> viewBindingInflate
+    2:2:com.facepos.poweronoff_test.databinding.FragmentAlarm2Binding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):63:63 -> viewBindingInflate
 com.facepos.poweronoff_test.fragment.AlarmFragment$1 -> com.facepos.poweronoff_test.fragment.AlarmFragment$1:
-    1:3:void <init>(com.facepos.poweronoff_test.fragment.AlarmFragment):410:412 -> <init>
-    1:4:boolean onTouch(android.view.View,android.view.MotionEvent):431:434 -> onTouch
-    5:14:boolean onTouch(android.view.View,android.view.MotionEvent):442:451 -> onTouch
+    1:3:void <init>(com.facepos.poweronoff_test.fragment.AlarmFragment):404:406 -> <init>
+    1:4:boolean onTouch(android.view.View,android.view.MotionEvent):425:428 -> onTouch
+    5:14:boolean onTouch(android.view.View,android.view.MotionEvent):436:445 -> onTouch
 com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData -> com.facepos.poweronoff_test.fragment.AlarmFragment$AlarmData:
-    1:1:void <init>():623:623 -> <init>
-    2:2:void <init>():609:609 -> <init>
-    3:3:void <init>(int,int,int):626:626 -> <init>
-    4:4:void <init>(int,int,int):609:609 -> <init>
-    5:7:void <init>(int,int,int):627:629 -> <init>
-    1:1:int getBootTime():665:665 -> getBootTime
-    1:1:int getCycle():649:649 -> getCycle
-    1:1:java.util.TreeSet getCycleSet():641:641 -> getCycleSet
-    1:1:int getShutdownTime():657:657 -> getShutdownTime
-    1:1:boolean isSetted():633:633 -> isSetted
-    1:1:void setBootTime(int):669:669 -> setBootTime
-    1:1:void setCycle(int):653:653 -> setCycle
-    1:1:void setCycleSet(java.util.TreeSet):645:645 -> setCycleSet
-    1:1:void setSetted(boolean):637:637 -> setSetted
-    1:1:void setShutdownTime(int):661:661 -> setShutdownTime
+    1:1:void <init>():617:617 -> <init>
+    2:2:void <init>():603:603 -> <init>
+    3:3:void <init>(int,int,int):620:620 -> <init>
+    4:4:void <init>(int,int,int):603:603 -> <init>
+    5:7:void <init>(int,int,int):621:623 -> <init>
+    1:1:int getBootTime():659:659 -> getBootTime
+    1:1:int getCycle():643:643 -> getCycle
+    1:1:java.util.TreeSet getCycleSet():635:635 -> getCycleSet
+    1:1:int getShutdownTime():651:651 -> getShutdownTime
+    1:1:boolean isSetted():627:627 -> isSetted
+    1:1:void setBootTime(int):663:663 -> setBootTime
+    1:1:void setCycle(int):647:647 -> setCycle
+    1:1:void setCycleSet(java.util.TreeSet):639:639 -> setCycleSet
+    1:1:void setSetted(boolean):631:631 -> setSetted
+    1:1:void setShutdownTime(int):655:655 -> setShutdownTime
 com.facepos.poweronoff_test.fragment.EmptyFragment -> com.facepos.poweronoff_test.fragment.EmptyFragment:
     1:1:void <init>():18:18 -> <init>
     1:1:androidx.viewbinding.ViewBinding viewBindingInflate(android.view.LayoutInflater,android.view.ViewGroup,boolean):17:17 -> viewBindingInflate
@@ -49689,110 +49701,114 @@ com.facepos.poweronoff_test.receiver.RebootReceiver -> com.facepos.poweronoff_te
     4:6:void onReceive(android.content.Context,android.content.Intent):23:25 -> onReceive
     7:8:void onReceive(android.content.Context,android.content.Intent):28:29 -> onReceive
 com.facepos.poweronoff_test.receiver.TimerPowerReceiver -> com.facepos.poweronoff_test.receiver.TimerPowerReceiver:
-    1:1:void <init>():60:60 -> <init>
-    2:2:void <init>():247:247 -> <init>
-    1:4:void PowerOn(android.content.Context,boolean):417:420 -> PowerOn
-    5:7:void PowerOn(android.content.Context,boolean):422:424 -> PowerOn
-    8:23:void PowerOn(android.content.Context,boolean):426:441 -> PowerOn
-    24:24:void PowerOn(android.content.Context,boolean):444:444 -> PowerOn
-    25:25:void PowerOn(android.content.Context,boolean):446:446 -> PowerOn
-    26:27:void PowerOn(android.content.Context,boolean):453:454 -> PowerOn
-    28:29:void PowerOn(android.content.Context,boolean):459:460 -> PowerOn
-    30:30:void PowerOn(android.content.Context,boolean):464:464 -> PowerOn
-    31:31:void PowerOn(android.content.Context,boolean):476:476 -> PowerOn
-    32:33:void PowerOn(android.content.Context,boolean):478:479 -> PowerOn
-    34:34:void PowerOn(android.content.Context,boolean):485:485 -> PowerOn
-    35:40:void PowerOn(android.content.Context,boolean):489:494 -> PowerOn
-    41:41:void PowerOn(android.content.Context,boolean):496:496 -> PowerOn
-    42:43:void PowerOn(android.content.Context,boolean):500:501 -> PowerOn
-    44:44:void PowerOn(android.content.Context,boolean):503:503 -> PowerOn
-    45:49:void PowerOn(android.content.Context,boolean):507:511 -> PowerOn
-    50:50:void PowerOn(android.content.Context,boolean):523:523 -> PowerOn
-    1:3:void ShutDown(android.content.Context,boolean):326:328 -> ShutDown
-    4:6:void ShutDown(android.content.Context,boolean):330:332 -> ShutDown
-    7:10:void ShutDown(android.content.Context,boolean):335:338 -> ShutDown
-    11:15:void ShutDown(android.content.Context,boolean):341:345 -> ShutDown
-    16:16:void ShutDown(android.content.Context,boolean):348:348 -> ShutDown
-    17:17:void ShutDown(android.content.Context,boolean):357:357 -> ShutDown
-    18:18:void ShutDown(android.content.Context,boolean):362:362 -> ShutDown
-    19:19:void ShutDown(android.content.Context,boolean):366:366 -> ShutDown
-    20:22:void ShutDown(android.content.Context,boolean):369:371 -> ShutDown
-    23:24:void ShutDown(android.content.Context,boolean):373:374 -> ShutDown
-    25:25:void ShutDown(android.content.Context,boolean):376:376 -> ShutDown
-    26:30:void ShutDown(android.content.Context,boolean):380:384 -> ShutDown
-    31:31:void ShutDown(android.content.Context,boolean):398:398 -> ShutDown
-    32:34:void ShutDown(android.content.Context,boolean):401:403 -> ShutDown
-    35:36:void ShutDown(android.content.Context,boolean):405:406 -> ShutDown
-    37:37:void ShutDown(android.content.Context,boolean):408:408 -> ShutDown
-    1:1:void lambda$dialog2Client$0(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):207:207 -> a
-    2:2:void lambda$dialog2Client$0(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):209:209 -> a
-    1:1:void access$000(com.facepos.poweronoff_test.receiver.TimerPowerReceiver,android.content.Context):60:60 -> access$000
-    1:2:void lambda$dialog2Client$1(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):212:213 -> b
-    1:2:void lambda$dialog2Client$2(android.content.DialogInterface):217:218 -> c
-    1:1:boolean checkNotSet():185:185 -> checkNotSet
-    2:4:boolean checkNotSet():189:191 -> checkNotSet
+    1:1:void <init>():63:63 -> <init>
+    2:2:void <init>():258:258 -> <init>
+    1:4:void PowerOn(android.content.Context,boolean):427:430 -> PowerOn
+    5:7:void PowerOn(android.content.Context,boolean):432:434 -> PowerOn
+    8:23:void PowerOn(android.content.Context,boolean):436:451 -> PowerOn
+    24:24:void PowerOn(android.content.Context,boolean):454:454 -> PowerOn
+    25:25:void PowerOn(android.content.Context,boolean):456:456 -> PowerOn
+    26:27:void PowerOn(android.content.Context,boolean):463:464 -> PowerOn
+    28:29:void PowerOn(android.content.Context,boolean):469:470 -> PowerOn
+    30:30:void PowerOn(android.content.Context,boolean):474:474 -> PowerOn
+    31:31:void PowerOn(android.content.Context,boolean):486:486 -> PowerOn
+    32:33:void PowerOn(android.content.Context,boolean):488:489 -> PowerOn
+    34:34:void PowerOn(android.content.Context,boolean):495:495 -> PowerOn
+    35:40:void PowerOn(android.content.Context,boolean):499:504 -> PowerOn
+    41:41:void PowerOn(android.content.Context,boolean):506:506 -> PowerOn
+    42:43:void PowerOn(android.content.Context,boolean):510:511 -> PowerOn
+    44:44:void PowerOn(android.content.Context,boolean):513:513 -> PowerOn
+    45:49:void PowerOn(android.content.Context,boolean):517:521 -> PowerOn
+    50:50:void PowerOn(android.content.Context,boolean):533:533 -> PowerOn
+    1:3:void ShutDown(android.content.Context,boolean):336:338 -> ShutDown
+    4:6:void ShutDown(android.content.Context,boolean):340:342 -> ShutDown
+    7:10:void ShutDown(android.content.Context,boolean):345:348 -> ShutDown
+    11:15:void ShutDown(android.content.Context,boolean):351:355 -> ShutDown
+    16:16:void ShutDown(android.content.Context,boolean):358:358 -> ShutDown
+    17:17:void ShutDown(android.content.Context,boolean):367:367 -> ShutDown
+    18:18:void ShutDown(android.content.Context,boolean):372:372 -> ShutDown
+    19:19:void ShutDown(android.content.Context,boolean):376:376 -> ShutDown
+    20:22:void ShutDown(android.content.Context,boolean):379:381 -> ShutDown
+    23:24:void ShutDown(android.content.Context,boolean):383:384 -> ShutDown
+    25:25:void ShutDown(android.content.Context,boolean):386:386 -> ShutDown
+    26:30:void ShutDown(android.content.Context,boolean):390:394 -> ShutDown
+    31:31:void ShutDown(android.content.Context,boolean):408:408 -> ShutDown
+    32:34:void ShutDown(android.content.Context,boolean):411:413 -> ShutDown
+    35:36:void ShutDown(android.content.Context,boolean):415:416 -> ShutDown
+    37:37:void ShutDown(android.content.Context,boolean):418:418 -> ShutDown
+    1:1:void lambda$dialog2Client$0(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):218:218 -> a
+    2:2:void lambda$dialog2Client$0(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):220:220 -> a
+    1:1:void access$000(com.facepos.poweronoff_test.receiver.TimerPowerReceiver,android.content.Context):63:63 -> access$000
+    1:2:void lambda$dialog2Client$1(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):223:224 -> b
+    1:2:void lambda$dialog2Client$2(android.content.DialogInterface):228:229 -> c
+    1:1:boolean checkNotSet():196:196 -> checkNotSet
+    2:4:boolean checkNotSet():200:202 -> checkNotSet
     void lambda$dialog2Client$2$TimerPowerReceiver(android.content.DialogInterface) -> d
-    1:1:void dialog2Client(android.content.Context):199:199 -> dialog2Client
-    2:6:void dialog2Client(android.content.Context):202:206 -> dialog2Client
-    7:7:void dialog2Client(android.content.Context):211:211 -> dialog2Client
-    8:9:void dialog2Client(android.content.Context):215:216 -> dialog2Client
-    10:10:void dialog2Client(android.content.Context):220:220 -> dialog2Client
-    1:3:void lambda$initDialog$3(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):269:271 -> e
-    4:5:void lambda$initDialog$3(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):273:274 -> e
+    1:1:void dialog2Client(android.content.Context):210:210 -> dialog2Client
+    2:6:void dialog2Client(android.content.Context):213:217 -> dialog2Client
+    7:7:void dialog2Client(android.content.Context):222:222 -> dialog2Client
+    8:9:void dialog2Client(android.content.Context):226:227 -> dialog2Client
+    10:10:void dialog2Client(android.content.Context):231:231 -> dialog2Client
+    1:3:void lambda$initDialog$3(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):280:282 -> e
+    4:5:void lambda$initDialog$3(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):284:285 -> e
     void lambda$initDialog$3$TimerPowerReceiver(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View) -> f
-    1:3:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):277:279 -> g
-    4:5:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):281:282 -> g
-    6:6:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):284:284 -> g
+    1:3:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):288:290 -> g
+    4:5:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):292:293 -> g
+    6:6:void lambda$initDialog$4(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):295:295 -> g
     void lambda$initDialog$4$TimerPowerReceiver(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View) -> h
-    1:3:void lambda$initDialog$5(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):289:291 -> i
-    4:5:void lambda$initDialog$5(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):293:294 -> i
-    1:3:void initDialog(android.content.Context):251:253 -> initDialog
-    4:5:void initDialog(android.content.Context):256:257 -> initDialog
-    6:6:void initDialog(android.content.Context):259:259 -> initDialog
-    7:12:void initDialog(android.content.Context):261:266 -> initDialog
-    13:13:void initDialog(android.content.Context):268:268 -> initDialog
-    14:14:void initDialog(android.content.Context):276:276 -> initDialog
-    15:15:void initDialog(android.content.Context):288:288 -> initDialog
-    16:16:void initDialog(android.content.Context):298:298 -> initDialog
-    17:17:void initDialog(android.content.Context):310:310 -> initDialog
-    18:20:void initDialog(android.content.Context):312:314 -> initDialog
-    21:21:void initDialog(android.content.Context):316:316 -> initDialog
+    1:3:void lambda$initDialog$5(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):300:302 -> i
+    4:5:void lambda$initDialog$5(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View):304:305 -> i
+    1:3:void initDialog(android.content.Context):262:264 -> initDialog
+    4:5:void initDialog(android.content.Context):267:268 -> initDialog
+    6:6:void initDialog(android.content.Context):270:270 -> initDialog
+    7:12:void initDialog(android.content.Context):272:277 -> initDialog
+    13:13:void initDialog(android.content.Context):279:279 -> initDialog
+    14:14:void initDialog(android.content.Context):287:287 -> initDialog
+    15:15:void initDialog(android.content.Context):299:299 -> initDialog
+    16:16:void initDialog(android.content.Context):309:309 -> initDialog
+    17:17:void initDialog(android.content.Context):321:321 -> initDialog
+    18:21:void initDialog(android.content.Context):323:326 -> initDialog
     void lambda$initDialog$5$TimerPowerReceiver(androidx.appcompat.app.AlertDialog,android.content.Context,android.view.View) -> j
-    1:1:void off(android.content.Context):235:235 -> off
-    1:2:void onReceive(android.content.Context,android.content.Intent):72:73 -> onReceive
-    3:5:void onReceive(android.content.Context,android.content.Intent):76:78 -> onReceive
-    6:7:void onReceive(android.content.Context,android.content.Intent):80:81 -> onReceive
-    8:8:void onReceive(android.content.Context,android.content.Intent):83:83 -> onReceive
-    9:10:void onReceive(android.content.Context,android.content.Intent):85:86 -> onReceive
-    11:11:void onReceive(android.content.Context,android.content.Intent):88:88 -> onReceive
-    12:12:void onReceive(android.content.Context,android.content.Intent):90:90 -> onReceive
-    13:15:void onReceive(android.content.Context,android.content.Intent):92:94 -> onReceive
-    16:17:void onReceive(android.content.Context,android.content.Intent):96:97 -> onReceive
-    18:18:void onReceive(android.content.Context,android.content.Intent):99:99 -> onReceive
-    19:21:void onReceive(android.content.Context,android.content.Intent):101:103 -> onReceive
-    22:23:void onReceive(android.content.Context,android.content.Intent):106:107 -> onReceive
-    24:25:void onReceive(android.content.Context,android.content.Intent):110:111 -> onReceive
-    26:29:void onReceive(android.content.Context,android.content.Intent):113:116 -> onReceive
-    30:33:void onReceive(android.content.Context,android.content.Intent):118:121 -> onReceive
-    34:37:void onReceive(android.content.Context,android.content.Intent):123:126 -> onReceive
-    38:43:void onReceive(android.content.Context,android.content.Intent):129:134 -> onReceive
-    44:45:void onReceive(android.content.Context,android.content.Intent):136:137 -> onReceive
-    46:46:void onReceive(android.content.Context,android.content.Intent):139:139 -> onReceive
-    47:49:void onReceive(android.content.Context,android.content.Intent):142:144 -> onReceive
-    50:51:void onReceive(android.content.Context,android.content.Intent):146:147 -> onReceive
-    52:52:void onReceive(android.content.Context,android.content.Intent):149:149 -> onReceive
-    53:54:void onReceive(android.content.Context,android.content.Intent):152:153 -> onReceive
-    55:55:void onReceive(android.content.Context,android.content.Intent):155:155 -> onReceive
-    56:59:void onReceive(android.content.Context,android.content.Intent):159:162 -> onReceive
-    1:1:void sendOffBroadcast(android.content.Context,boolean):536:536 -> sendOffBroadcast
-    1:1:void sendOnBroadcast(android.content.Context,boolean):546:546 -> sendOnBroadcast
-    1:2:void timedSetAlarm(long):549:550 -> timedSetAlarm
-    3:4:void timedSetAlarm(long):557:558 -> timedSetAlarm
-    5:5:void timedSetAlarm(long):560:560 -> timedSetAlarm
+    1:1:void off(android.content.Context):246:246 -> off
+    1:2:void onReceive(android.content.Context,android.content.Intent):75:76 -> onReceive
+    3:5:void onReceive(android.content.Context,android.content.Intent):79:81 -> onReceive
+    6:7:void onReceive(android.content.Context,android.content.Intent):83:84 -> onReceive
+    8:8:void onReceive(android.content.Context,android.content.Intent):86:86 -> onReceive
+    9:9:void onReceive(android.content.Context,android.content.Intent):88:88 -> onReceive
+    10:10:void onReceive(android.content.Context,android.content.Intent):90:90 -> onReceive
+    11:11:void onReceive(android.content.Context,android.content.Intent):92:92 -> onReceive
+    12:12:void onReceive(android.content.Context,android.content.Intent):94:94 -> onReceive
+    13:13:void onReceive(android.content.Context,android.content.Intent):96:96 -> onReceive
+    14:14:void onReceive(android.content.Context,android.content.Intent):98:98 -> onReceive
+    15:15:void onReceive(android.content.Context,android.content.Intent):100:100 -> onReceive
+    16:18:void onReceive(android.content.Context,android.content.Intent):102:104 -> onReceive
+    19:20:void onReceive(android.content.Context,android.content.Intent):106:107 -> onReceive
+    21:21:void onReceive(android.content.Context,android.content.Intent):109:109 -> onReceive
+    22:24:void onReceive(android.content.Context,android.content.Intent):111:113 -> onReceive
+    25:26:void onReceive(android.content.Context,android.content.Intent):116:117 -> onReceive
+    27:28:void onReceive(android.content.Context,android.content.Intent):120:121 -> onReceive
+    29:32:void onReceive(android.content.Context,android.content.Intent):123:126 -> onReceive
+    33:36:void onReceive(android.content.Context,android.content.Intent):128:131 -> onReceive
+    37:40:void onReceive(android.content.Context,android.content.Intent):133:136 -> onReceive
+    41:45:void onReceive(android.content.Context,android.content.Intent):139:143 -> onReceive
+    46:47:void onReceive(android.content.Context,android.content.Intent):145:146 -> onReceive
+    48:48:void onReceive(android.content.Context,android.content.Intent):148:148 -> onReceive
+    49:51:void onReceive(android.content.Context,android.content.Intent):151:153 -> onReceive
+    52:53:void onReceive(android.content.Context,android.content.Intent):155:156 -> onReceive
+    54:54:void onReceive(android.content.Context,android.content.Intent):158:158 -> onReceive
+    55:56:void onReceive(android.content.Context,android.content.Intent):161:162 -> onReceive
+    57:57:void onReceive(android.content.Context,android.content.Intent):164:164 -> onReceive
+    58:60:void onReceive(android.content.Context,android.content.Intent):168:170 -> onReceive
+    61:62:void onReceive(android.content.Context,android.content.Intent):172:173 -> onReceive
+    1:1:void sendOffBroadcast(android.content.Context,boolean):546:546 -> sendOffBroadcast
+    1:1:void sendOnBroadcast(android.content.Context,boolean):556:556 -> sendOnBroadcast
+    1:2:void timedSetAlarm(long):559:560 -> timedSetAlarm
+    3:4:void timedSetAlarm(long):567:568 -> timedSetAlarm
+    5:5:void timedSetAlarm(long):570:570 -> timedSetAlarm
 com.facepos.poweronoff_test.receiver.TimerPowerReceiver$1 -> com.facepos.poweronoff_test.receiver.TimerPowerReceiver$1:
-    1:1:void <init>(com.facepos.poweronoff_test.receiver.TimerPowerReceiver,long,long,android.widget.TextView,android.content.Context,androidx.appcompat.app.AlertDialog):298:298 -> <init>
-    1:2:void onFinish():306:307 -> onFinish
-    1:1:void onTick(long):301:301 -> onTick
+    1:1:void <init>(com.facepos.poweronoff_test.receiver.TimerPowerReceiver,long,long,android.widget.TextView,android.content.Context,androidx.appcompat.app.AlertDialog):309:309 -> <init>
+    1:2:void onFinish():317:318 -> onFinish
+    1:1:void onTick(long):312:312 -> onTick
 com.facepos.poweronoff_test.utils.-$$Lambda$TimePickerUtils$MG5rkScSAtts-nINzf1UhhBkD9c -> com.facepos.poweronoff_test.utils.a:
     com.facepos.poweronoff_test.utils.-$$Lambda$TimePickerUtils$MG5rkScSAtts-nINzf1UhhBkD9c INSTANCE -> a
 com.facepos.poweronoff_test.utils.AlarmConstant -> com.facepos.poweronoff_test.utils.AlarmConstant:
@@ -49843,6 +49859,27 @@ com.facepos.poweronoff_test.utils.LogUtils -> com.facepos.poweronoff_test.utils.
     3:3:void v(java.lang.String,java.lang.String):130:130 -> v
     1:2:void w(java.lang.String):68:69 -> w
     3:4:void w(java.lang.String,java.lang.String):78:79 -> w
+com.facepos.poweronoff_test.utils.RebootScheduler -> com.facepos.poweronoff_test.utils.RebootScheduler:
+    1:1:void <clinit>():13:13 -> <clinit>
+    1:1:void <init>():11:11 -> <init>
+    1:4:void scheduleWeeklyReboot(android.content.Context,int):21:24 -> scheduleWeeklyReboot
+    5:5:void scheduleWeeklyReboot(android.content.Context,int):26:26 -> scheduleWeeklyReboot
+    6:10:void scheduleWeeklyReboot(android.content.Context,int):29:33 -> scheduleWeeklyReboot
+    11:12:void scheduleWeeklyReboot(android.content.Context,int):35:36 -> scheduleWeeklyReboot
+    13:13:void scheduleWeeklyReboot(android.content.Context,int):38:38 -> scheduleWeeklyReboot
+    14:15:void scheduleWeeklyReboot(android.content.Context,int):41:42 -> scheduleWeeklyReboot
+    16:16:void scheduleWeeklyReboot(android.content.Context,int):45:45 -> scheduleWeeklyReboot
+    17:17:void scheduleWeeklyReboot(android.content.Context,int):47:47 -> scheduleWeeklyReboot
+    18:18:void scheduleWeeklyReboot(android.content.Context,int):49:49 -> scheduleWeeklyReboot
+    19:21:void scheduleWeeklyReboot(android.content.Context,int):53:55 -> scheduleWeeklyReboot
+    22:23:void scheduleWeeklyReboot(android.content.Context,int):62:63 -> scheduleWeeklyReboot
+    24:24:void scheduleWeeklyReboot(android.content.Context,int):69:69 -> scheduleWeeklyReboot
+    25:25:void scheduleWeeklyReboot(android.content.Context,int):71:71 -> scheduleWeeklyReboot
+    26:30:void scheduleWeeklyReboot(android.content.Context,int):74:78 -> scheduleWeeklyReboot
+    31:31:void scheduleWeeklyReboot(android.content.Context,int):82:82 -> scheduleWeeklyReboot
+    32:32:void scheduleWeeklyReboot(android.content.Context,int):87:87 -> scheduleWeeklyReboot
+    33:34:void scheduleWeeklyReboot(android.content.Context,int):89:90 -> scheduleWeeklyReboot
+    35:35:void scheduleWeeklyReboot(android.content.Context,int):93:93 -> scheduleWeeklyReboot
 com.facepos.poweronoff_test.utils.ScheduleUtiils -> com.facepos.poweronoff_test.utils.ScheduleUtiils:
     1:1:void <init>():32:32 -> <init>
     1:2:com.facepos.poweronoff_test.utils.ScheduleUtiils b():36:37 -> b

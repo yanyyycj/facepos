@@ -23,6 +23,7 @@ import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON_CYCLE;
 import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_ON_TIME;
+//import static com.facepos.poweronoff_test.utils.RebootScheduler.keyPowerOffTime;
 
 import android.annotation.SuppressLint;
 import android.app.AlarmManager;
@@ -52,7 +53,10 @@ import com.facepos.poweronoff_test.utils.LogUtils;
 import com.facepos.poweronoff_test.utils.ScheduleUtiils;
 import com.facepos.poweronoff_test.utils.RebootScheduler;
 
+import java.text.SimpleDateFormat;
 import java.util.Calendar;
+import java.util.Date;
+import java.util.Locale;
 import java.util.Objects;
 import java.util.TimeZone;
 
@@ -65,6 +69,8 @@ public class TimerPowerReceiver extends BroadcastReceiver {
     // Extra key to set the global broadcast id.
     private static final String ALARM_GLOBAL_ID_EXTRA = "intent.extra.alarm.global.id";
     public static final String CHANGE_STATE_ACTION = "com.android.deskclock.change_state";
+
+    public static final String keyPowerOffTime = AlarmConstant.KEY_POWER_OFF_TIME;
     private DataAndLogUtil dataUtil;
     @SuppressLint({"LongLogTag", "NewApi"})
     @Override
@@ -158,25 +164,13 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         else if (intent.getAction().equals("com.facepos.poweronoff.action.REBOOT")){
             LogUtils.d(TAG, "设置每周按时重启");
             MainActivity.toastShow(context,"收到了重启广播");
-            int time = intent.getIntExtra("time",0);
+            //time为5位数  11600表述周一16:00
+            int time = intent.getIntExtra("time",-1);
+            if(time==-1){
+                time = 11600;
+            }
+            dataUtil.setInt(keyPowerOffTime , time%10000);
             RebootScheduler.scheduleWeeklyReboot(context,time);
-//            Calendar calendar = Calendar.getInstance();
-//            calendar.set(Calendar.DAY_OF_WEEK, Calendar.MONDAY);
-//            calendar.set(Calendar.HOUR_OF_DAY, 16);
-//            calendar.set(Calendar.MINUTE, 0);
-//            calendar.set(Calendar.SECOND, 0);
-//
-//            if (calendar.getTimeInMillis() < System.currentTimeMillis()) {
-//                calendar.add(Calendar.WEEK_OF_YEAR, 1);
-//            }
-//
-//            int flags = PendingIntent.FLAG_UPDATE_CURRENT;
-//            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-//                flags |= PendingIntent.FLAG_IMMUTABLE;
-//            }
-//            PendingIntent pi = PendingIntent.getBroadcast(context, 0, intent, flags);
-//            AlarmManager am = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
-//            am.setRepeating(AlarmManager.RTC_WAKEUP, calendar.getTimeInMillis(), 7 * 24 * 60 * 60 * 1000, pi);
         }
 
     }
@@ -248,7 +242,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
     @SuppressLint({"LongLogTag", "HandlerLeak"})
     private void initDialog(final Context context) {
         int delayMillis = 60000;
-        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip, null);
+        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip1, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_shutdown) , delayMillis));
 
@@ -310,10 +304,9 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         cdt.start();
 
         Window window = mDialog.getWindow();
-        window.setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
-        mDialog.show();
-
-        window.setLayout(500,300);
+        WindowManager.LayoutParams p = window.getAttributes();
+        p.width = 700;
+        window.setAttributes(p);
 
 
     }

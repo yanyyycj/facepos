@@ -50,6 +50,9 @@ android {
             }
         }
 
+
+
+
         debug {
             storeFile file(app_release.storeFile)
             storePassword app_release.storePassword
@@ -59,7 +62,14 @@ android {
     }
 
 
-
+//     signingConfigs {
+//                 release {
+//                     storeFile file("keystore/platform.jks") // JKS文件路径（相对路径）
+//                     storePassword "123456" // 与转换时的JKS密码一致
+//                     keyAlias "platform"    // 与转换时的alias一致
+//                     keyPassword "123456"   // 与storePassword一致（或自定义，需记录）
+//                 }
+//             }
 
     buildTypes {
         release {

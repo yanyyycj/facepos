@@ -1,13 +1,8 @@
 package com.facepos.poweronoff_test.activity;
 
-import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
-
-import android.app.AlertDialog;
 import android.content.Context;
-import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
-import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.TextView;
 import android.widget.Toast;
