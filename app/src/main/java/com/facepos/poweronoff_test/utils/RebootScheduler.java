@@ -59,7 +59,7 @@ public class RebootScheduler {
 
             LogUtils.i(TAG, "ShutDown: 距离关机剩余时间ms " + useTime);
 
-            Intent shutdownInten = new Intent(AlarmConstant.ACTION_TIMER_POWER_OFF);
+            Intent shutdownInten = new Intent(AlarmConstant.ACTION_TIMER_REBOOT);
             shutdownInten.addFlags(Intent.FLAG_ACTIVITY_PREVIOUS_IS_TOP);
             PendingIntent pendingIntent = PendingIntent.getBroadcast(context, 0, shutdownInten, PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 

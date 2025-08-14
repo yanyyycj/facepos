@@ -43,4 +43,7 @@ public class BroadcastUtils {
         context.sendBroadcast(requestPowerOnIntent);
         LogUtils.d(TAG, "发送开机广播");
     }
+
+    public static void reboot(Context context) {
+    }
 }

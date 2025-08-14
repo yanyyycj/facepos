@@ -72,6 +72,8 @@
                 <action android:name="com.android.jni.ssrd.REQUEST_DELAY_TIP" />
                 <!--              定时重启  -->
                 <action android:name="com.facepos.poweronoff.action.REBOOT" />
+                <!--                重启倒计时弹窗-->
+                <action android:name="com.facepos.poweronoff.action.TIMER_REBOOT" />
             </intent-filter>
         </receiver>
 

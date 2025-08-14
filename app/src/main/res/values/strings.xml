@@ -13,6 +13,7 @@
     <string name="scheduled_warn">The time to turn on and the time to turn off should be at least 3 minutes!</string>
     <string name="power_on_timer_alarm">Timed power on</string>
     <string name="power_off_timer_alarm">Timed shutdown</string>
+    <string name="reboot_timer_alarm">Timed reboot</string>
     <string name="timer_alarm_open">Open</string>
     <string name="timer_alarm_close">Close</string>
     <string name="open_machine_time">Boot time</string>

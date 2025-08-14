@@ -53,10 +53,7 @@ import com.facepos.poweronoff_test.utils.LogUtils;
 import com.facepos.poweronoff_test.utils.ScheduleUtiils;
 import com.facepos.poweronoff_test.utils.RebootScheduler;
 
-import java.text.SimpleDateFormat;
 import java.util.Calendar;
-import java.util.Date;
-import java.util.Locale;
 import java.util.Objects;
 import java.util.TimeZone;
 
@@ -92,6 +89,12 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             Log.i(TAG, "com.android.jni.ssrd.TIMER_POWER_OFF");
             //显示倒计时弹窗
             initDialog(context);
+
+        } else if (intent.getAction().equals(AlarmConstant.ACTION_TIMER_REBOOT)) {
+            Log.d(TAG, "收到重启弹窗广播");
+            //显示重启倒计时弹窗
+
+            initRebootDialog(context);
 
         } else if(intent.getAction().equals(AlarmConstant.ACTION_REQUEST_DELAY_TIP)){ //延迟30分钟
             //initDialog(context);
@@ -169,9 +172,10 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             if(time==-1){
                 time = 11600;
             }
-            dataUtil.setInt(keyPowerOffTime , time%10000);
+           // dataUtil.setInt(keyPowerOffTime , time%10000);
             RebootScheduler.scheduleWeeklyReboot(context,time);
         }
+
 
     }
 
@@ -238,6 +242,10 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 //        }
     }
 
+    private void reboot(Context context){
+        BroadcastUtils.reboot(context);
+    }
+
     CountDownTimer cdt = null;
     @SuppressLint({"LongLogTag", "HandlerLeak"})
     private void initDialog(final Context context) {
@@ -302,13 +310,82 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             }
         };
         cdt.start();
-
+        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
         p.width = 700;
         window.setAttributes(p);
 
 
+    }
+
+
+    @SuppressLint({"LongLogTag", "HandlerLeak"})
+    private void initRebootDialog(final Context context) {
+        int delayMillis = 60000;
+        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip1, null);
+        TextView tvTitle = root.findViewById(R.id.tvTitle);
+        tvTitle.setText(String.format(context.getString(R.string.second_shutdown), delayMillis));
+        TextView cancle =  root.findViewById(R.id.tvSetting);
+        cancle.setText("取消");
+
+        // 加载自定义标题布局
+        TextView customTitle = (TextView) LayoutInflater.from(context)
+                .inflate(R.layout.dialog_title, null);
+        // 设置标题文本
+        customTitle.setText(R.string.reboot_timer_alarm);
+
+        AlertDialog mDialog = new AlertDialog.Builder(context)
+                .setCustomTitle(customTitle)    //设置自定义
+                .setTitle(R.string.reboot_timer_alarm)
+                .setCancelable(false)
+                .setView(root)
+                .create();
+
+        mDialog.show();
+        Window window = mDialog.getWindow();
+        WindowManager.LayoutParams p = window.getAttributes();
+        p.width = 700;
+        window.setAttributes(p);
+
+//        root.findViewById(R.id.tvNow).setOnClickListener(v -> { //立即关机
+//            if (cdt != null) {
+//                Log.i(TAG, "取消关机倒计时");
+//                cdt.cancel();
+//            }
+//            mDialog.dismiss();
+//            //off(context);
+//            reboot(context);
+//        });
+//
+//        root.findViewById(R.id.tvSetting).setOnClickListener(v -> { //取消
+//            if (cdt != null) {
+//                Log.i(TAG, "取消关机倒计时");
+//                cdt.cancel();
+//            }
+//            mDialog.dismiss();
+//        });
+//
+//        //增加倒计时
+//        cdt = new CountDownTimer(delayMillis, 1000) {
+//            @Override
+//            public void onTick(long millisUntilFinished) {
+//                tvTitle.setText(String.format(context.getString(R.string.second_shutdown), millisUntilFinished / 1000));
+//            }
+//
+//            @Override
+//            public void onFinish() { //倒计时结束,关机
+//                mDialog.dismiss();
+//                off(context);
+//            }
+//        };
+//        cdt.start();
+
+//        Window window = mDialog.getWindow();
+//        WindowManager.LayoutParams p = window.getAttributes();
+//        p.width = 700;
+//        window.setAttributes(p);
     }
 
     //设置关机

@@ -31,6 +31,9 @@ public class AlarmConstant {
     //关机60秒提醒
     public static final String ACTION_TIMER_POWER_OFF = "com.android.jni.ssrd.TIMER_POWER_OFF";
 
+    //重启60秒提醒
+    public static final String ACTION_TIMER_REBOOT = "com.facepos.poweronoff.action.TIMER_REBOOT";
+
     //开机设置广播
     public static final String ACTION_REQUEST_TIMER_POWER_ON = "com.android.jni.ssrd.REQUEST_TIMER_POWER_ON";
 
