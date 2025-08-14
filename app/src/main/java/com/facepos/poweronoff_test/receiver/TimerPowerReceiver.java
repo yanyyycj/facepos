@@ -324,30 +324,31 @@ public class TimerPowerReceiver extends BroadcastReceiver {
     @SuppressLint({"LongLogTag", "HandlerLeak"})
     private void initRebootDialog(final Context context) {
         int delayMillis = 60000;
+
         View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip1, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
-        tvTitle.setText(String.format(context.getString(R.string.second_shutdown), delayMillis));
+        tvTitle.setText(String.format(context.getString(R.string.second_reboot), delayMillis/1000));
         TextView cancle =  root.findViewById(R.id.tvSetting);
         cancle.setText("取消");
+        TextView rightNow = root.findViewById(R.id.tvNow);
+        rightNow.setText("立即重启");
+        rightNow.setVisibility(View.VISIBLE);
+        TextView deley = root.findViewById(R.id.tvDelay);
+        deley.setVisibility(View.GONE);
 
         // 加载自定义标题布局
+        // TextView customTitle = (TextView) LayoutInflater.from(context)
         TextView customTitle = (TextView) LayoutInflater.from(context)
                 .inflate(R.layout.dialog_title, null);
-        // 设置标题文本
+//        // 设置标题文本
         customTitle.setText(R.string.reboot_timer_alarm);
 
-        AlertDialog mDialog = new AlertDialog.Builder(context)
+        // AlertDialog mDialog = new AlertDialog.Builder(context)
+        androidx.appcompat.app.AlertDialog mDialog = new androidx.appcompat.app.AlertDialog.Builder(context)
                 .setCustomTitle(customTitle)    //设置自定义
-                .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
                 .create();
-
-        mDialog.show();
-        Window window = mDialog.getWindow();
-        WindowManager.LayoutParams p = window.getAttributes();
-        p.width = 700;
-        window.setAttributes(p);
 
 //        root.findViewById(R.id.tvNow).setOnClickListener(v -> { //立即关机
 //            if (cdt != null) {
@@ -380,12 +381,28 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 //                off(context);
 //            }
 //        };
-//        cdt.start();
 
-//        Window window = mDialog.getWindow();
-//        WindowManager.LayoutParams p = window.getAttributes();
-//        p.width = 700;
-//        window.setAttributes(p);
+        //增加倒计时
+        cdt = new CountDownTimer(delayMillis , 1000) {
+            @Override
+            public void onTick(long millisUntilFinished) {
+                tvTitle.setText(String.format(context.getString(R.string.second_reboot) ,millisUntilFinished / 1000));
+            }
+
+            @Override
+            public void onFinish() { //倒计时结束,关机
+                mDialog.dismiss();
+            }
+        }
+;
+
+        cdt.start();
+        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        mDialog.show();
+        Window window = mDialog.getWindow();
+        WindowManager.LayoutParams p = window.getAttributes();
+        p.width = 700;
+        window.setAttributes(p);
     }
 
     //设置关机

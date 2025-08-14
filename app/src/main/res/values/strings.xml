@@ -35,6 +35,7 @@
     <string name="alarm_summary">Note: This module is used for timing power on and off testing\n</string>
     <string name="non_choise_repeat_date">No recurrence date is selected</string>
     <string name="second_shutdown">The system will shut down after %d seconds！</string>
+    <string name="second_reboot">The system will reboot after %d seconds！</string>
     <string name="sure">sure</string>
     <string name="cancel">cancel</string>
     <string name="non_choise_shutdown_data">No scheduled shutdown date is selected！</string>

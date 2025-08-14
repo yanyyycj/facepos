@@ -29,6 +29,7 @@
     <string name="alarm_summary">说明:本模块用于定时开关机测试\n</string>
     <string name="non_choise_repeat_date">未选择重复日期</string>
     <string name="second_shutdown">%d秒后系统将关机！</string>
+    <string name="second_reboot">%d秒后系统将重启！</string>
     <string name="sure">确定</string>
     <string name="cancel">取消</string>
     <string name="non_choise_shutdown_data">未选择定时关机日期！</string>

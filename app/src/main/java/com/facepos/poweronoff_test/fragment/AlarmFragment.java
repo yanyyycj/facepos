@@ -1,10 +1,13 @@
 package com.facepos.poweronoff_test.fragment;
 
+import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
+
 import android.annotation.SuppressLint;
 import android.app.AlertDialog;
 import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
+import android.os.CountDownTimer;
 import android.util.Log;
 import android.view.KeyEvent;
 import android.view.LayoutInflater;
@@ -17,6 +20,8 @@ import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.TimePicker;
+
+import com.facepos.poweronoff_test.utils.ScheduleUtiils;
 import com.facepos.poweronoff_test.utils.TimePickerHelper;
 
 import androidx.annotation.NonNull;
@@ -156,7 +161,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         switch (v.getId()){
             case R.id.ivSet:
                 //测试关机提醒60倒计时
-                //showShutdownCountdownDialog();
+                showShutdownCountdownDialog();
                 if(!alarmData.isSetted()){//设置启用
                     if(settingCheck()) {
                         alarmData.setSetted(true);
@@ -250,31 +255,61 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
     }
 
 
+    CountDownTimer cdt = null;
+
     //  测试关机倒计时60s 提醒弹窗
     private void showShutdownCountdownDialog() {
+        int delayMillis = 60000;
+
+
+        // 使用 ContextThemeWrapper 包装 Context，确保使用 AppCompat 主题
+//        Context themedContext = new android.view.ContextThemeWrapper(context, R.style.RebootDialogTheme);
+//        View root = LayoutInflater.from(themedContext).inflate(R.layout.layout_shutdown_tip1, null);
+
         View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip1, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
-        tvTitle.setText("60"); // 固定提示文字
+        tvTitle.setText(String.format(requireContext().getString(R.string.second_reboot), delayMillis/1000));
+        TextView cancle =  root.findViewById(R.id.tvSetting);
+        cancle.setText("取消");
+        TextView rightNow = root.findViewById(R.id.tvNow);
+        rightNow.setText("立即重启");
+        rightNow.setVisibility(View.VISIBLE);
+        TextView deley = root.findViewById(R.id.tvDelay);
+        deley.setVisibility(View.GONE);
 
         // 加载自定义标题布局
+        // TextView customTitle = (TextView) LayoutInflater.from(context)
         TextView customTitle = (TextView) LayoutInflater.from(requireContext())
                 .inflate(R.layout.dialog_title, null);
-        // 设置标题文本
-        customTitle.setText(R.string.power_off_timer_alarm);
+//        // 设置标题文本
+        customTitle.setText(R.string.reboot_timer_alarm);
 
-        AlertDialog mDialog = new AlertDialog.Builder(requireContext())
-                .setCustomTitle(customTitle)
-                .setTitle(R.string.power_off_timer_alarm)
+        // AlertDialog mDialog = new AlertDialog.Builder(context)
+        androidx.appcompat.app.AlertDialog mDialog = new androidx.appcompat.app.AlertDialog.Builder(requireContext() )
+                .setCustomTitle(customTitle)    //设置自定义
                 .setCancelable(false)
                 .setView(root)
                 .create();
+
+        //增加倒计时
+        cdt = new CountDownTimer(delayMillis , 1000) {
+            @Override
+            public void onTick(long millisUntilFinished) {
+                tvTitle.setText(String.format(requireContext().getString(R.string.second_reboot) ,millisUntilFinished / 1000));
+            }
+
+            @Override
+            public void onFinish() { //倒计时结束,关机
+                mDialog.dismiss();
+            }
+        };
+        cdt.start();
 
         mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
         p.width = 700;
         window.setAttributes(p);
-
 
     }
 
