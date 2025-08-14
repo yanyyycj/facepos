@@ -340,7 +340,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         // TextView customTitle = (TextView) LayoutInflater.from(context)
         TextView customTitle = (TextView) LayoutInflater.from(context)
                 .inflate(R.layout.dialog_title, null);
-//        // 设置标题文本
+        // 设置标题文本
         customTitle.setText(R.string.reboot_timer_alarm);
 
         // AlertDialog mDialog = new AlertDialog.Builder(context)
@@ -350,37 +350,36 @@ public class TimerPowerReceiver extends BroadcastReceiver {
                 .setView(root)
                 .create();
 
-//        root.findViewById(R.id.tvNow).setOnClickListener(v -> { //立即关机
-//            if (cdt != null) {
-//                Log.i(TAG, "取消关机倒计时");
-//                cdt.cancel();
-//            }
-//            mDialog.dismiss();
-//            //off(context);
-//            reboot(context);
-//        });
-//
-//        root.findViewById(R.id.tvSetting).setOnClickListener(v -> { //取消
-//            if (cdt != null) {
-//                Log.i(TAG, "取消关机倒计时");
-//                cdt.cancel();
-//            }
-//            mDialog.dismiss();
-//        });
-//
-//        //增加倒计时
-//        cdt = new CountDownTimer(delayMillis, 1000) {
-//            @Override
-//            public void onTick(long millisUntilFinished) {
-//                tvTitle.setText(String.format(context.getString(R.string.second_shutdown), millisUntilFinished / 1000));
-//            }
-//
-//            @Override
-//            public void onFinish() { //倒计时结束,关机
-//                mDialog.dismiss();
-//                off(context);
-//            }
-//        };
+        root.findViewById(R.id.tvNow).setOnClickListener(v -> { //立即重启
+            if (cdt != null) {
+                Log.i(TAG, "取消关机倒计时");
+                cdt.cancel();
+            }
+            mDialog.dismiss();
+            reboot(context);
+        });
+
+        root.findViewById(R.id.tvSetting).setOnClickListener(v -> { //取消
+            if (cdt != null) {
+                Log.i(TAG, "取消重启倒计时");
+                cdt.cancel();
+            }
+            mDialog.dismiss();
+        });
+
+        //增加倒计时
+        cdt = new CountDownTimer(delayMillis, 1000) {
+            @Override
+            public void onTick(long millisUntilFinished) {
+                tvTitle.setText(String.format(context.getString(R.string.second_shutdown), millisUntilFinished / 1000));
+            }
+
+            @Override
+            public void onFinish() { //倒计时结束,重启
+                mDialog.dismiss();
+                reboot(context);
+            }
+        };
 
         //增加倒计时
         cdt = new CountDownTimer(delayMillis , 1000) {
