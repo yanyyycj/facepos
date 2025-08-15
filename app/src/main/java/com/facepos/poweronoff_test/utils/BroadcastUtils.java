@@ -44,7 +44,18 @@ public class BroadcastUtils {
         LogUtils.d(TAG, "发送开机广播");
     }
 
+
+    //发送重启广播
     public static void reboot(Context context) {
+        try{
+            Intent reboot = new Intent(AlarmConstant.ACTION_REQUEST_REBOOT);
+            reboot.putExtra("nowait", 1);
+            reboot.putExtra("interval", 1);
+            reboot.putExtra("window", 0);
+            context.startActivity(reboot);
+        }catch (Exception e){
+            e.printStackTrace();
+        }
 
     }
 }

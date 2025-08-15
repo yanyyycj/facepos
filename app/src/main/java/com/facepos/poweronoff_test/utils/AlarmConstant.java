@@ -43,6 +43,9 @@ public class AlarmConstant {
     //系统关机
     public static final String ACTION_REQUEST_SHUTDOWN = "com.android.internal.intent.action.REQUEST_SHUTDOWN";
 
+    //系统重启
+    public static final String ACTION_REQUEST_REBOOT = "android.intent.action.REBOOT";
+
     // ------------------
 
     //是否提示过
