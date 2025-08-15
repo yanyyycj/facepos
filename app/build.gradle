@@ -51,8 +51,6 @@ android {
         }
 
 
-
-
         debug {
             storeFile file(app_release.storeFile)
             storePassword app_release.storePassword

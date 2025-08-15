@@ -88,13 +88,25 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         } else if (intent.getAction().equals(AlarmConstant.ACTION_TIMER_POWER_OFF)) {
             Log.i(TAG, "com.android.jni.ssrd.TIMER_POWER_OFF");
             //显示倒计时弹窗
-            initDialog(context);
+            //initDialog(context);
+
+            context.startActivity(
+                    new Intent(context, com.facepos.poweronoff_test.activity.DialogActivity.class)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            .putExtra(com.facepos.poweronoff_test.activity.DialogActivity.EXTRA_TYPE, "powor_off")
+                            .putExtra(com.facepos.poweronoff_test.activity.DialogActivity.EXTRA_DELAY, 60000L));
 
         } else if (intent.getAction().equals(AlarmConstant.ACTION_TIMER_REBOOT)) {
             Log.d(TAG, "收到重启弹窗广播");
             //显示重启倒计时弹窗
+            //initRebootDialog(context);
 
-            initRebootDialog(context);
+            //结局主题不匹配的弹窗问题
+            context.startActivity(
+                    new Intent(context, com.facepos.poweronoff_test.activity.DialogActivity.class)
+                            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            .putExtra(com.facepos.poweronoff_test.activity.DialogActivity.EXTRA_TYPE, "reboot")
+                            .putExtra(com.facepos.poweronoff_test.activity.DialogActivity.EXTRA_DELAY, 60000L));
 
         } else if(intent.getAction().equals(AlarmConstant.ACTION_REQUEST_DELAY_TIP)){ //延迟30分钟
             //initDialog(context);

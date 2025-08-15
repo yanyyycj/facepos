@@ -69,26 +69,6 @@ public class RebootScheduler {
             }
 
 
-
-//            // 3) 安排实际重启
-//            Intent intent = new Intent(Intent.ACTION_REBOOT);
-//            intent.putExtra("nowait", 1);
-//            intent.putExtra("interval", 1);
-//            intent.putExtra("window", 0);
-//            PendingIntent pendingIntent = PendingIntent.getBroadcast(
-//                    context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
-//
-//            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-//                alarmManager.setExactAndAllowWhileIdle(
-//                        AlarmManager.RTC_WAKEUP,
-//                        rebootAt,
-//                        pendingIntent
-//                );
-//                Log.d(TAG, "set reboot at: " + rebootAt);
-//            } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
-//                alarmManager.setExact(AlarmManager.RTC_WAKEUP, rebootAt, pendingIntent);
-//                if(debug) Log.d(TAG, "setExact reboot at: " + rebootAt);
-//            }
         } catch (Exception e) {
             e.printStackTrace();
         }

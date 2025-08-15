@@ -1,6 +1,5 @@
 package com.facepos.poweronoff_test.fragment;
 
-import static com.facepos.poweronoff_test.utils.AlarmConstant.KEY_POWER_OFF_TIME;
 import static com.facepos.poweronoff_test.utils.BroadcastUtils.reboot;
 
 import android.annotation.SuppressLint;
@@ -22,7 +21,6 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.TimePicker;
 
-import com.facepos.poweronoff_test.utils.ScheduleUtiils;
 import com.facepos.poweronoff_test.utils.TimePickerHelper;
 
 import androidx.annotation.NonNull;
@@ -162,7 +160,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         switch (v.getId()){
             case R.id.ivSet:
                 //测试关机提醒60倒计时
-                showShutdownCountdownDialog();
+                //showShutdownCountdownDialog();
                 if(!alarmData.isSetted()){//设置启用
                     if(settingCheck()) {
                         alarmData.setSetted(true);
