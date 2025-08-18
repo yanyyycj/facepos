@@ -1,4 +1,4 @@
-package com.facepos.poweronoff_test;
+package com.facepos.poweronoff;
 
 import org.junit.Test;
 

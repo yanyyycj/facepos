@@ -15,7 +15,7 @@ android {
     buildToolsVersion build_versions.build_tools
 
     defaultConfig {
-        applicationId "com.facepos.poweronoff_test"
+        applicationId "com.facepos.poweronoff"
         minSdkVersion 19
         targetSdkVersion build_versions.target_sdk
         versionCode 102

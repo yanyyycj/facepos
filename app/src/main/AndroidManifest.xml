@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.facepos.poweronoff_test">
-    <!-- android:sharedUserId="android.uid.system"> -->
-    <uses-sdk tools:overrideLibrary="com.loper7.date_time_picker" />
+    package="com.facepos.poweronoff">
+<!--     android:sharedUserId="android.uid.system">-->
 
-    <uses-permission android:name="com.facepos.poweronoff_test.RECEIVE_BROADCAST" /> <!-- 进程杀死 -->
+
+    <uses-sdk tools:overrideLibrary="com.loper7.date_time_picker" />
+    <uses-permission android:name="com.facepos.poweronoff.RECEIVE_BROADCAST" />
+    <!-- 进程杀死 -->
     <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
     <uses-permission android:name="android.permission.POWER_OFF_ALARM" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
     <uses-permission
         android:name="android.permission.USE_EXACT_ALARM"
         tools:ignore="ExactAlarm" />
@@ -22,7 +25,7 @@
         tools:ignore="ProtectedPermissions" />
 
     <application
-        android:name=".MyApp"
+        android:name="com.facepos.poweronoff.MyApp"
         android:allowBackup="false"
         android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
         android:icon="@drawable/clocktimer_icon"
@@ -33,10 +36,10 @@
         android:windowSoftInputMode="adjustPan|stateHidden"
         tools:ignore="LockedOrientationActivity">
         <activity
-            android:name=".activity.DialogActivity"
+            android:name="com.facepos.poweronoff.activity.DialogActivity"
             android:exported="false" />
         <activity
-            android:name=".activity.MainActivity"
+            android:name="com.facepos.poweronoff.activity.MainActivity"
             android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
             android:exported="true"
             android:launchMode="singleInstance"
@@ -49,13 +52,13 @@
             </intent-filter>
         </activity> <!-- fragment的页面容器 -->
         <activity
-            android:name=".core.BaseActivity"
+            android:name="com.facepos.poweronoff.core.BaseActivity"
             android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
             android:exported="true"
             android:screenOrientation="landscape"
             android:windowSoftInputMode="adjustPan|stateHidden" /> <!-- 监听广播申明 -->
         <receiver
-            android:name=".receiver.TimerPowerReceiver"
+            android:name="com.facepos.poweronoff.receiver.TimerPowerReceiver"
             android:enabled="true"
             android:exported="true">
             <intent-filter android:priority="999">
@@ -79,7 +82,7 @@
             </intent-filter>
         </receiver>
         <receiver
-            android:name=".receiver.RebootReceiver"
+            android:name="com.facepos.poweronoff.receiver.RebootReceiver"
             android:enabled="true"
             android:exported="true">
             <intent-filter>
