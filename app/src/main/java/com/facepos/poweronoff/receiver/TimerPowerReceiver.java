@@ -266,13 +266,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_shutdown) , delayMillis));
 
-//        // 加载自定义标题布局
-//        TextView customTitle = (TextView) LayoutInflater.from(context)
-//                .inflate(R.layout.dialog_title, null);
-//        // 设置标题文本
-//        customTitle.setText(R.string.power_off_timer_alarm);
-
-        AlertDialog mDialog = new AlertDialog.Builder(context)
+        android.app.AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
                 .setTitle(R.string.power_off_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
@@ -321,14 +315,12 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             }
         };
         cdt.start();
-        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        //mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
         p.width = 700;
         window.setAttributes(p);
-
-
     }
 
 
@@ -408,7 +400,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 ;
 
         cdt.start();
-        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+       // mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
