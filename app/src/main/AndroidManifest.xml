@@ -81,14 +81,7 @@
                 <action android:name="com.facepos.poweronoff.action.TIMER_REBOOT" />
             </intent-filter>
         </receiver>
-        <receiver
-            android:name="com.facepos.poweronoff.receiver.RebootReceiver"
-            android:enabled="true"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="666" />
-            </intent-filter>
-        </receiver> <!-- 屏幕自适应设计图 -->
+    <!-- 屏幕自适应设计图 -->
         <meta-data
             android:name="design_width_in_dp"
             android:value="1500" />
