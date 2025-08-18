@@ -42,7 +42,7 @@ import android.view.WindowManager;
 import android.widget.TextView;
 
 import androidx.annotation.RequiresApi;
-import androidx.appcompat.app.AlertDialog;
+import android.app.AlertDialog;
 
 import com.facepos.poweronoff.R;
 import com.facepos.poweronoff.activity.MainActivity;
@@ -266,7 +266,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_shutdown) , delayMillis));
 
-        android.app.AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
+        AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
                 .setTitle(R.string.power_off_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
@@ -347,7 +347,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 //        customTitle.setText(R.string.reboot_timer_alarm);
 
         // AlertDialog mDialog = new AlertDialog.Builder(context)
-        androidx.appcompat.app.AlertDialog mDialog = new androidx.appcompat.app.AlertDialog.Builder(context)
+        AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
 //                .setCustomTitle(customTitle)    //设置自定义
                 .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
