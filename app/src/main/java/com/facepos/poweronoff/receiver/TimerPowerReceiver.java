@@ -270,7 +270,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         TextView customTitle = (TextView) LayoutInflater.from(context)
                 .inflate(R.layout.dialog_title, null);
         // 设置标题文本
-        customTitle.setText(R.string.reboot_timer_alarm);
+        customTitle.setText(R.string.power_off_timer_alarm);
 
         AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
 //                .setTitle(R.string.power_off_timer_alarm)
