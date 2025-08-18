@@ -354,7 +354,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 
         AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
                 .setCustomTitle(customTitle)    //设置自定义
-                .setTitle(R.string.reboot_timer_alarm)
+//                .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
                 .create();
