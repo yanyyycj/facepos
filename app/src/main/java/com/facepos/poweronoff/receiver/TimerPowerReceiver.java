@@ -266,8 +266,15 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_shutdown) , delayMillis));
 
+        // 加载自定义标题布局
+        TextView customTitle = (TextView) LayoutInflater.from(context)
+                .inflate(R.layout.dialog_title, null);
+        // 设置标题文本
+        customTitle.setText(R.string.reboot_timer_alarm);
+
         AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
-                .setTitle(R.string.power_off_timer_alarm)
+//                .setTitle(R.string.power_off_timer_alarm)
+                .setCustomTitle(customTitle)
                 .setCancelable(false)
                 .setView(root)
                 .create();
@@ -315,7 +322,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
             }
         };
         cdt.start();
-        //mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
@@ -339,16 +346,14 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         TextView deley = root.findViewById(R.id.tvDelay);
         deley.setVisibility(View.GONE);
 
-//        // 加载自定义标题布局
-//        // TextView customTitle = (TextView) LayoutInflater.from(context)
-//        TextView customTitle = (TextView) LayoutInflater.from(context)
-//                .inflate(R.layout.dialog_title, null);
-//        // 设置标题文本
-//        customTitle.setText(R.string.reboot_timer_alarm);
+        // 加载自定义标题布局
+        TextView customTitle = (TextView) LayoutInflater.from(context)
+                .inflate(R.layout.dialog_title, null);
+        // 设置标题文本
+        customTitle.setText(R.string.reboot_timer_alarm);
 
-        // AlertDialog mDialog = new AlertDialog.Builder(context)
         AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
-//                .setCustomTitle(customTitle)    //设置自定义
+                .setCustomTitle(customTitle)    //设置自定义
                 .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
@@ -400,7 +405,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
 ;
 
         cdt.start();
-       // mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
         WindowManager.LayoutParams p = window.getAttributes();
