@@ -160,7 +160,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         switch (v.getId()){
             case R.id.ivSet:
                 //测试关机提醒60倒计时
-                showShutdownCountdownDialog();
+                //showShutdownCountdownDialog();
                 if(!alarmData.isSetted()){//设置启用
                     if(settingCheck()) {
                         alarmData.setSetted(true);
@@ -323,10 +323,10 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
 
         cdt.start();
         mDialog.show();
-        Window window = mDialog.getWindow();
-        WindowManager.LayoutParams p = window.getAttributes();
-        p.width = 700;
-        window.setAttributes(p);
+//        Window window = mDialog.getWindow();
+//        WindowManager.LayoutParams p = window.getAttributes();
+//        p.width = 700;
+//        window.setAttributes(p);
 
     }
 

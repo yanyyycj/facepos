@@ -144,7 +144,7 @@ public class DialogActivity extends AppCompatActivity {
 
         dialog.show();
         WindowManager.LayoutParams p = dialog.getWindow().getAttributes();
-       //dialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
+        dialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         p.width = 700;
         dialog.getWindow().setAttributes(p);
     }
