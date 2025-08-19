@@ -36,9 +36,6 @@
         android:windowSoftInputMode="adjustPan|stateHidden"
         tools:ignore="LockedOrientationActivity">
         <activity
-            android:name="com.facepos.poweronoff.activity.DialogActivity"
-            android:exported="false" />
-        <activity
             android:name="com.facepos.poweronoff.activity.MainActivity"
             android:configChanges="screenSize|keyboardHidden|orientation|keyboard"
             android:exported="true"

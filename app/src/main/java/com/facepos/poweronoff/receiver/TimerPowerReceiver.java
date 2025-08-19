@@ -94,7 +94,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         } else if (intent.getAction().equals(AlarmConstant.ACTION_TIMER_REBOOT)) {
             Log.d(TAG, "收到重启弹窗广播");
             //显示重启倒计时弹窗
-            //initRebootDialog(context);
+            initRebootDialog(context);
 
 
         } else if(intent.getAction().equals(AlarmConstant.ACTION_REQUEST_DELAY_TIP)){ //延迟30分钟

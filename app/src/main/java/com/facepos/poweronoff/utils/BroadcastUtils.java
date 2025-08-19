@@ -13,6 +13,22 @@ public class BroadcastUtils {
         LogUtils.d(TAG, "发送关机广播");
     }
 
+
+    //发送重启广播
+    public static void reboot(Context context) {
+        try{
+            Intent reboot = new Intent(AlarmConstant.ACTION_REQUEST_REBOOT);
+            reboot.putExtra("nowait", 1);
+            reboot.putExtra("interval", 1);
+            reboot.putExtra("window", 0);
+            reboot.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            context.startActivity(reboot);
+        }catch (Exception e){
+            e.printStackTrace();
+        }
+
+    }
+
     //系统关机广播
     public static void poweroff(Context context) {
         try {
@@ -45,17 +61,4 @@ public class BroadcastUtils {
     }
 
 
-    //发送重启广播
-    public static void reboot(Context context) {
-        try{
-            Intent reboot = new Intent(AlarmConstant.ACTION_REQUEST_REBOOT);
-            reboot.putExtra("nowait", 1);
-            reboot.putExtra("interval", 1);
-            reboot.putExtra("window", 0);
-            context.startActivity(reboot);
-        }catch (Exception e){
-            e.printStackTrace();
-        }
-
-    }
 }

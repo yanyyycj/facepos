@@ -276,16 +276,15 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         TextView deley = root.findViewById(R.id.tvDelay);
         deley.setVisibility(View.GONE);
 
-//        // 加载自定义标题布局
-//        // TextView customTitle = (TextView) LayoutInflater.from(context)
-//        TextView customTitle = (TextView) LayoutInflater.from(requireContext())
-//                .inflate(R.layout.dialog_title, null);
-////        // 设置标题文本
-//        customTitle.setText(R.string.reboot_timer_alarm);
+        // 加载自定义标题布局
+        TextView customTitle = (TextView) LayoutInflater.from(requireContext())
+                .inflate(R.layout.dialog_title, null);
+        // 设置标题文本
+        customTitle.setText(R.string.reboot_timer_alarm);
 
-        // AlertDialog mDialog = new AlertDialog.Builder(context)
-        androidx.appcompat.app.AlertDialog mDialog = new androidx.appcompat.app.AlertDialog.Builder(requireContext() )
-                .setTitle(R.string.power_off_timer_alarm)
+        AlertDialog mDialog = new android.app.AlertDialog.Builder(requireContext())
+                .setCustomTitle(customTitle)    //设置自定义
+//                .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
                 .create();
@@ -322,11 +321,12 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         };
 
         cdt.start();
+       // mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
-//        Window window = mDialog.getWindow();
-//        WindowManager.LayoutParams p = window.getAttributes();
-//        p.width = 700;
-//        window.setAttributes(p);
+        Window window = mDialog.getWindow();
+        WindowManager.LayoutParams p = window.getAttributes();
+        p.width = 700;
+        window.setAttributes(p);
 
     }
 
