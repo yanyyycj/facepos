@@ -1,7 +1,7 @@
 # compiler: R8
 # compiler_version: 2.1.62
 # min_api: 19
-# pg_map_id: 91a8df0
+# pg_map_id: 373b133
 # common_typos_disable
 android.support.v4.app.INotificationSideChannel$Default -> android.support.v4.app.INotificationSideChannel$Default:
     1:1:void <init>():14:14 -> <init>
@@ -49755,8 +49755,8 @@ com.facepos.poweronoff.fragment.AlarmFragment -> com.facepos.poweronoff.fragment
     1:10:void showShutdownCountdownDialog():268:277 -> showShutdownCountdownDialog
     11:12:void showShutdownCountdownDialog():280:281 -> showShutdownCountdownDialog
     13:13:void showShutdownCountdownDialog():283:283 -> showShutdownCountdownDialog
-    14:15:void showShutdownCountdownDialog():285:286 -> showShutdownCountdownDialog
-    16:18:void showShutdownCountdownDialog():288:290 -> showShutdownCountdownDialog
+    14:14:void showShutdownCountdownDialog():285:285 -> showShutdownCountdownDialog
+    15:18:void showShutdownCountdownDialog():287:290 -> showShutdownCountdownDialog
     19:19:void showShutdownCountdownDialog():292:292 -> showShutdownCountdownDialog
     20:20:void showShutdownCountdownDialog():301:301 -> showShutdownCountdownDialog
     21:21:void showShutdownCountdownDialog():310:310 -> showShutdownCountdownDialog
@@ -49911,8 +49911,8 @@ com.facepos.poweronoff.receiver.TimerPowerReceiver -> com.facepos.poweronoff.rec
     1:3:void initDialog(android.content.Context):254:256 -> initDialog
     4:5:void initDialog(android.content.Context):259:260 -> initDialog
     6:6:void initDialog(android.content.Context):262:262 -> initDialog
-    7:7:void initDialog(android.content.Context):264:264 -> initDialog
-    8:11:void initDialog(android.content.Context):266:269 -> initDialog
+    7:8:void initDialog(android.content.Context):264:265 -> initDialog
+    9:11:void initDialog(android.content.Context):267:269 -> initDialog
     12:12:void initDialog(android.content.Context):271:271 -> initDialog
     13:13:void initDialog(android.content.Context):279:279 -> initDialog
     14:14:void initDialog(android.content.Context):291:291 -> initDialog
@@ -49921,8 +49921,8 @@ com.facepos.poweronoff.receiver.TimerPowerReceiver -> com.facepos.poweronoff.rec
     1:10:void initRebootDialog(android.content.Context):327:336 -> initRebootDialog
     11:12:void initRebootDialog(android.content.Context):339:340 -> initRebootDialog
     13:13:void initRebootDialog(android.content.Context):342:342 -> initRebootDialog
-    14:15:void initRebootDialog(android.content.Context):344:345 -> initRebootDialog
-    16:18:void initRebootDialog(android.content.Context):347:349 -> initRebootDialog
+    14:14:void initRebootDialog(android.content.Context):344:344 -> initRebootDialog
+    15:18:void initRebootDialog(android.content.Context):346:349 -> initRebootDialog
     19:19:void initRebootDialog(android.content.Context):351:351 -> initRebootDialog
     20:20:void initRebootDialog(android.content.Context):360:360 -> initRebootDialog
     21:21:void initRebootDialog(android.content.Context):369:369 -> initRebootDialog
@@ -49943,27 +49943,28 @@ com.facepos.poweronoff.receiver.TimerPowerReceiver -> com.facepos.poweronoff.rec
     9:10:void onReceive(android.content.Context,android.content.Intent):88:89 -> onReceive
     11:11:void onReceive(android.content.Context,android.content.Intent):91:91 -> onReceive
     12:13:void onReceive(android.content.Context,android.content.Intent):94:95 -> onReceive
-    14:14:void onReceive(android.content.Context,android.content.Intent):100:100 -> onReceive
-    15:17:void onReceive(android.content.Context,android.content.Intent):102:104 -> onReceive
-    18:19:void onReceive(android.content.Context,android.content.Intent):106:107 -> onReceive
-    20:20:void onReceive(android.content.Context,android.content.Intent):109:109 -> onReceive
-    21:23:void onReceive(android.content.Context,android.content.Intent):111:113 -> onReceive
-    24:25:void onReceive(android.content.Context,android.content.Intent):116:117 -> onReceive
-    26:27:void onReceive(android.content.Context,android.content.Intent):120:121 -> onReceive
-    28:31:void onReceive(android.content.Context,android.content.Intent):123:126 -> onReceive
-    32:35:void onReceive(android.content.Context,android.content.Intent):128:131 -> onReceive
-    36:39:void onReceive(android.content.Context,android.content.Intent):133:136 -> onReceive
-    40:44:void onReceive(android.content.Context,android.content.Intent):139:143 -> onReceive
-    45:46:void onReceive(android.content.Context,android.content.Intent):145:146 -> onReceive
-    47:47:void onReceive(android.content.Context,android.content.Intent):148:148 -> onReceive
-    48:50:void onReceive(android.content.Context,android.content.Intent):151:153 -> onReceive
-    51:52:void onReceive(android.content.Context,android.content.Intent):155:156 -> onReceive
-    53:53:void onReceive(android.content.Context,android.content.Intent):158:158 -> onReceive
-    54:55:void onReceive(android.content.Context,android.content.Intent):161:162 -> onReceive
-    56:56:void onReceive(android.content.Context,android.content.Intent):164:164 -> onReceive
-    57:58:void onReceive(android.content.Context,android.content.Intent):168:169 -> onReceive
-    59:59:void onReceive(android.content.Context,android.content.Intent):172:172 -> onReceive
-    60:60:void onReceive(android.content.Context,android.content.Intent):177:177 -> onReceive
+    14:14:void onReceive(android.content.Context,android.content.Intent):97:97 -> onReceive
+    15:15:void onReceive(android.content.Context,android.content.Intent):100:100 -> onReceive
+    16:18:void onReceive(android.content.Context,android.content.Intent):102:104 -> onReceive
+    19:20:void onReceive(android.content.Context,android.content.Intent):106:107 -> onReceive
+    21:21:void onReceive(android.content.Context,android.content.Intent):109:109 -> onReceive
+    22:24:void onReceive(android.content.Context,android.content.Intent):111:113 -> onReceive
+    25:26:void onReceive(android.content.Context,android.content.Intent):116:117 -> onReceive
+    27:28:void onReceive(android.content.Context,android.content.Intent):120:121 -> onReceive
+    29:32:void onReceive(android.content.Context,android.content.Intent):123:126 -> onReceive
+    33:36:void onReceive(android.content.Context,android.content.Intent):128:131 -> onReceive
+    37:40:void onReceive(android.content.Context,android.content.Intent):133:136 -> onReceive
+    41:45:void onReceive(android.content.Context,android.content.Intent):139:143 -> onReceive
+    46:47:void onReceive(android.content.Context,android.content.Intent):145:146 -> onReceive
+    48:48:void onReceive(android.content.Context,android.content.Intent):148:148 -> onReceive
+    49:51:void onReceive(android.content.Context,android.content.Intent):151:153 -> onReceive
+    52:53:void onReceive(android.content.Context,android.content.Intent):155:156 -> onReceive
+    54:54:void onReceive(android.content.Context,android.content.Intent):158:158 -> onReceive
+    55:56:void onReceive(android.content.Context,android.content.Intent):161:162 -> onReceive
+    57:57:void onReceive(android.content.Context,android.content.Intent):164:164 -> onReceive
+    58:59:void onReceive(android.content.Context,android.content.Intent):168:169 -> onReceive
+    60:60:void onReceive(android.content.Context,android.content.Intent):172:172 -> onReceive
+    61:61:void onReceive(android.content.Context,android.content.Intent):177:177 -> onReceive
     1:1:void reboot(android.content.Context):247:247 -> reboot
     1:1:void sendOffBroadcast(android.content.Context,boolean):620:620 -> sendOffBroadcast
     1:1:void sendOnBroadcast(android.content.Context,boolean):630:630 -> sendOnBroadcast

@@ -62,7 +62,7 @@
             android:gravity="center"
             android:text="@string/shutdown_now"
             android:textColor="@color/white"
-            android:textSize="60sp" />
+            android:textSize="45sp" />
         <!--延迟30分钟-->
         <TextView
             android:id="@+id/tvDelay"
