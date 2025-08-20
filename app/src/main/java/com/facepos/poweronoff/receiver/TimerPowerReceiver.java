@@ -251,7 +251,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
     @SuppressLint({"LongLogTag", "HandlerLeak"})
     private void initDialog(final Context context) {
         int delayMillis = 60000;
-        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip1, null);
+        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_shutdown) , delayMillis));
 
@@ -262,8 +262,8 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         customTitle.setText(R.string.power_off_timer_alarm);
 
         AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
-//                .setTitle(R.string.power_off_timer_alarm)
-                .setCustomTitle(customTitle)
+                .setTitle(R.string.power_off_timer_alarm)
+                //.setCustomTitle(customTitle)
                 .setCancelable(false)
                 .setView(root)
                 .create();
@@ -324,7 +324,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
     private void initRebootDialog(final Context context) {
         int delayMillis = 60000;
 
-        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip1, null);
+        View root = LayoutInflater.from(context).inflate(R.layout.layout_shutdown_tip, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(context.getString(R.string.second_reboot), delayMillis/1000));
         TextView cancle =  root.findViewById(R.id.tvSetting);
@@ -342,8 +342,8 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         customTitle.setText(R.string.reboot_timer_alarm);
 
         AlertDialog mDialog = new android.app.AlertDialog.Builder(context)
-                .setCustomTitle(customTitle)    //设置自定义
-//                .setTitle(R.string.reboot_timer_alarm)
+               // .setCustomTitle(customTitle)    //设置自定义
+                .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
                 .create();

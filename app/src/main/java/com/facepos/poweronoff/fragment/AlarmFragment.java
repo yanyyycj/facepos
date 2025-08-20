@@ -283,8 +283,8 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         customTitle.setText(R.string.reboot_timer_alarm);
 
         AlertDialog mDialog = new android.app.AlertDialog.Builder(requireContext())
-                .setCustomTitle(customTitle)    //设置自定义
-//                .setTitle(R.string.reboot_timer_alarm)
+//                .setCustomTitle(customTitle)    //设置自定义
+                .setTitle(R.string.reboot_timer_alarm)
                 .setCancelable(false)
                 .setView(root)
                 .create();
