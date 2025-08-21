@@ -7,6 +7,9 @@ import android.app.AlertDialog;
 import android.app.TimePickerDialog;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
+import android.os.Build;
 import android.os.CountDownTimer;
 import android.util.Log;
 import android.view.KeyEvent;
@@ -42,6 +45,8 @@ import com.xuexiang.xutil.XUtil;
 import com.xuexiang.xutil.common.ClickUtils;
 
 import java.util.TreeSet;
+
+import kotlin.contracts.Returns;
 
 /**
  * @author xzl
@@ -160,7 +165,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         switch (v.getId()){
             case R.id.ivSet:
                 //测试关机提醒60倒计时
-                //showShutdownCountdownDialog();
+                showShutdownCountdownDialog();
                 if(!alarmData.isSetted()){//设置启用
                     if(settingCheck()) {
                         alarmData.setSetted(true);
@@ -256,6 +261,18 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
 
     CountDownTimer cdt = null;
 
+    //获取sn
+    private String getsn(){
+        String SN;
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+           SN = Build.getSerial();
+        } else {
+            // 低版本直接获取
+            SN =  Build.SERIAL;
+        }
+        return SN;
+    }
+
     //  测试关机倒计时60s 提醒弹窗
     private void showShutdownCountdownDialog() {
         int delayMillis = 60000;
@@ -265,7 +282,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
 //        Context themedContext = new android.view.ContextThemeWrapper(context, R.style.RebootDialogTheme);
 //        View root = LayoutInflater.from(themedContext).inflate(R.layout.layout_shutdown_tip1, null);
 
-        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip1, null);
+        View root = LayoutInflater.from(requireContext()).inflate(R.layout.layout_shutdown_tip, null);
         TextView tvTitle = root.findViewById(R.id.tvTitle);
         tvTitle.setText(String.format(requireContext().getString(R.string.second_reboot), delayMillis/1000));
         TextView cancle =  root.findViewById(R.id.tvSetting);
@@ -276,15 +293,15 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         TextView deley = root.findViewById(R.id.tvDelay);
         deley.setVisibility(View.GONE);
 
-        // 加载自定义标题布局
-        TextView customTitle = (TextView) LayoutInflater.from(requireContext())
-                .inflate(R.layout.dialog_title, null);
-        // 设置标题文本
-        customTitle.setText(R.string.reboot_timer_alarm);
+//        // 加载自定义标题布局
+//        TextView customTitle = (TextView) LayoutInflater.from(requireContext())
+//                .inflate(R.layout.dialog_title, null);
+//        // 设置标题文本
+//        customTitle.setText(R.string.reboot_timer_alarm);
 
         AlertDialog mDialog = new android.app.AlertDialog.Builder(requireContext())
 //                .setCustomTitle(customTitle)    //设置自定义
-                .setTitle(R.string.reboot_timer_alarm)
+                .setTitle(getsn())
                 .setCancelable(false)
                 .setView(root)
                 .create();
@@ -324,6 +341,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
        // mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
+        //window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
         WindowManager.LayoutParams p = window.getAttributes();
         p.width = 700;
         window.setAttributes(p);

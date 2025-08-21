@@ -2,6 +2,8 @@ package com.facepos.poweronoff;
 
 import android.app.Application;
 import android.content.Context;
+import android.os.Build;
+
 import androidx.multidex.MultiDex;
 import com.facepos.poweronoff.utils.sdkinit.UMengInit;
 import com.facepos.poweronoff.utils.sdkinit.XBasicLibInit;
@@ -15,6 +17,7 @@ public class MyApp extends Application {
     @Override
     protected void attachBaseContext(Context base) {
         super.attachBaseContext(base);
+
         //解决4.x运行崩溃的问题
         MultiDex.install(this);
     }

@@ -32,6 +32,8 @@ import android.app.PendingIntent;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
+import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
 import android.os.Build;
 import android.os.CountDownTimer;
 import android.util.Log;
@@ -314,6 +316,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
+        //window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
         WindowManager.LayoutParams p = window.getAttributes();
         p.width = 700;
         window.setAttributes(p);
@@ -397,6 +400,7 @@ public class TimerPowerReceiver extends BroadcastReceiver {
         mDialog.getWindow().setType(WindowManager.LayoutParams.TYPE_SYSTEM_ALERT);
         mDialog.show();
         Window window = mDialog.getWindow();
+        //window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
         WindowManager.LayoutParams p = window.getAttributes();
         p.width = 700;
         window.setAttributes(p);

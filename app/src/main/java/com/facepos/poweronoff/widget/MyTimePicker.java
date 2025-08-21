@@ -2,10 +2,13 @@ package com.facepos.poweronoff.widget;
 
 import android.app.AlertDialog;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.os.Build;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.WindowManager;
+import android.widget.LinearLayout;
 import android.widget.NumberPicker;
 
 import androidx.constraintlayout.widget.ConstraintLayout;
@@ -98,13 +101,13 @@ public class MyTimePicker {
     private void setParams(NumberPicker np){
         ConstraintLayout.LayoutParams params = new ConstraintLayout.LayoutParams(100, ViewGroup.LayoutParams.WRAP_CONTENT);
         params.setMargins(10,20,10,20);
-        params.width = 200;
+//        params.width = 200;
         params.height = 300;
         np.setLayoutParams(params);
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             np.setSelectionDividerHeight(1);
             np.setDividerPadding(0);
-            np.setTextSize(60f);
+            np.setTextSize(40f);
         }
     }
 
