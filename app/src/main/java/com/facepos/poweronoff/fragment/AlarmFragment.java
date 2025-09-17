@@ -343,7 +343,7 @@ public class AlarmFragment extends BaseFragment<FragmentAlarm2Binding> implement
         Window window = mDialog.getWindow();
         //window.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
         WindowManager.LayoutParams p = window.getAttributes();
-        p.width = 700;
+        p.width = 660;
         window.setAttributes(p);
 
     }

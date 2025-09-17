@@ -14,6 +14,7 @@ import com.facepos.poweronoff.utils.sdkinit.XBasicLibInit;
  */
 public class MyApp extends Application {
 
+
     @Override
     protected void attachBaseContext(Context base) {
         super.attachBaseContext(base);

@@ -28,7 +28,6 @@ public class RebootScheduler {
 
         try{
   //          AlarmManager alarmManager = (AlarmManager) context.getSystemService(Context.ALARM_SERVICE);
-
             // 1) 计算计划重启时间
             Calendar calendar = Calendar.getInstance();
             calendar.set(Calendar.HOUR_OF_DAY, h);
